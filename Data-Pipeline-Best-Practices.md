@@ -2,6 +2,7 @@
 * [Laverage data catalog to load asset](#Laverage-data-catalog-to-load-asset)
 * [Pipeline should declare assets it depend on](#Pipeline-should-declare-assets-it-depend-on)
 
+
 # Laverage data catalog to load asset
 
 You should not load asset from physical path, such as code below. This make your pipeline deeply coupled with the physical storage location and layouer.
@@ -19,3 +20,9 @@ df = catalog_client.load_asset("daily_trading:1.0:0:/2020-11-05")
 # Pipeline should declare assets it depend on
 
 Your ETL pipeline in general might depend on some input datasets, except it is a pipeline for data ingestion. It is always a good idea to declare the assets you needed to run the pipeline, so the pipeline can be scheduled in the appropriate time.
+
+# You need to revision your asset
+
+Everyone make mistakes. If you found a data bug in an asset, you should not delete it and replace it with the correct one. Your catalog service should allow you to submit a new revision, so you can:
+* Those pipeline who consumes the old revision assets should `re-run` and consume the new revision of the assets
+	* If the pipeline need to update the output, it should also bump the output asset revision, so the system can trigger other pipelines, until no assets was computed from the source asset that is out-dated.

@@ -3,7 +3,7 @@
 * [Pipeline should declare assets it depend on](#Pipeline-should-declare-assets-it-depend-on)
 * [Try to building your pipeline using SQL language as much as possible](#Try-to-building-your-pipeline-using-SQL-language-as-much-as-possible)
 * [Your pipeline should be idempotent](#Your-pipeline-should-be-idempotent)
-* Write reusable, general purpose Data Application using spark-etl package
+* [Write reusable general purpose Data Applications](#Write-reusable-general-purpose-Data-Applications)
 
 # Laverage data catalog to load asset
 
@@ -42,7 +42,9 @@ User should feel safe to re-run your pipeline to recover from an incident withou
 
 The output of your pipeline should not change if the input of the pipeline is not changing, unless you fix a bug in the pipeline, in that case, it is literally a `new` pipline.
 
-# Write reusable, general purpose Data Application using [spark-etl](https://github.com/stonezhong/spark_etl) package
+# Write reusable general purpose Data Applications
+
+I suggest you to use the  [spark-etl](https://github.com/stonezhong/spark_etl) package.
 
 Do not write too many one-time data application, try to find a pattern and write reusable, general purpose Data Application that is well tested, document it well so everyone can use these data applications.
 

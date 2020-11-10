@@ -1,5 +1,5 @@
 # Index
-* [Laverage data catalog to load asset](#Laverage_data_catalog_to_load_asset)
+* [Laverage data catalog to load asset](#Laverage-data-catalog-to-load-asset)
 
 
 # Laverage data catalog to load asset

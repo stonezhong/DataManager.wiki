@@ -3,6 +3,7 @@
 * [Pipeline should declare assets it depend on](#Pipeline-should-declare-assets-it-depend-on)
 * [Try to building your pipeline using SQL language as much as possible](#Try-to-building-your-pipeline-using-SQL-language-as-much-as-possible)
 * [Your pipeline should be idempotent](#Your-pipeline-should-be-idempotent)
+* Write reusable, general purpose Data Application using spark-etl package
 
 # Laverage data catalog to load asset
 
@@ -40,3 +41,11 @@ Custom build data applications always bring in extra complexity. Having your pip
 User should feel safe to re-run your pipeline to recover from an incident without any side effect.
 
 The output of your pipeline should not change if the input of the pipeline is not changing, unless you fix a bug in the pipeline, in that case, it is literally a `new` pipline.
+
+# Write reusable, general purpose Data Application using [spark-etl](https://github.com/stonezhong/spark_etl) package
+
+Do not write too many one-time data application, try to find a pattern and write reusable, general purpose Data Application that is well tested, document it well so everyone can use these data applications.
+
+You can also use spark-etl package to develop your data application, the benefits are:
+* You are not vendor locked-in, you can deploy your application in your own spark clsuter, or in OCI Dataflow
+	* You can even test your data application using pyspark package and test it in your dev machine with small scale data.

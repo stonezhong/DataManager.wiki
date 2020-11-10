@@ -7,7 +7,7 @@
 You should not load asset from physical path, such as code below. This make your pipeline deeply coupled with the physical storage location and layouer.
 ```
 # Do not do this!
-df = spark.read.parquet("hdfs://mycluster/foo/bar.parquet"
+df = spark.read.parquet("hdfs://mycluster/foo/bar.parquet")
 ```
 Instead, you should do things like below, you have benefits like:
 * If you decide to change the data location, your pipeline stay unbroken

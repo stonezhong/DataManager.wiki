@@ -1,6 +1,6 @@
 # Index
 * [Laverage data catalog to load asset](#Laverage-data-catalog-to-load-asset)
-
+* [Pipeline should declare assets it depend on](#Pipeline-should-declare-assets-it-depend-on)
 
 # Laverage data catalog to load asset
 
@@ -15,3 +15,7 @@ Instead, you should do things like below, you have benefits like:
 ```
 df = catalog_client.load_asset("daily_trading:1.0:0:/2020-11-05")
 ```
+
+# Pipeline should declare assets it depend on
+
+Your ETL pipeline in general might depend on some input datasets, except it is a pipeline for data ingestion. It is always a good idea to declare the assets you needed to run the pipeline, so the pipeline can be scheduled in the appropriate time.

@@ -1,7 +1,7 @@
 # Index
 * [Laverage data catalog to load asset](#Laverage-data-catalog-to-load-asset)
 * [Pipeline should declare assets it depend on](#Pipeline-should-declare-assets-it-depend-on)
-
+* [Try to building your pipeline using SQL language as much as possible](#Try-to-building-your-pipeline-using-SQL-language-as-much-as-possible)
 
 # Laverage data catalog to load asset
 
@@ -26,3 +26,10 @@ Your ETL pipeline in general might depend on some input datasets, except it is a
 Everyone make mistakes. If you found a data bug in an asset, you should not delete it and replace it with the correct one. Your catalog service should allow you to submit a new revision, so you can:
 * Those pipeline who consumes the old revision assets should `re-run` and consume the new revision of the assets
 	* If the pipeline need to update the output, it should also bump the output asset revision, so the system can trigger other pipelines, until no assets was computed from the source asset that is out-dated.
+
+# Try to building your pipeline using SQL language as much as possible
+
+Custom build data applications always bring in extra complexity. Having your pipeline implemented in SQL language, you have the following benefit:
+
+* You have the flexibility to move your pipeline to other platform, since most of those platform support SQL, such as Apache Spark, Snowflake, Apache Hive, Presto, Apache Presto, RDBMS, etc. (although they are not 100% compatible, but the migration cost is still significant lower)
+* It is easier to code review your pipeline in SQL than in customized scala or pyspark code.

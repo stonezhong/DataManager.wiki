@@ -1,8 +1,8 @@
 # Index
-* [Laverage catalog to load asset](#Laverage_catalog_to_load_asset)
+* [Laverage data catalog to load asset](#Laverage_data_catalog_to_load_asset)
 
 
-# Laverage catalog to load asset
+# Laverage data catalog to load asset
 
 You should not load asset from physical path, such as code below. This make your pipeline deeply coupled with the physical storage location and layouer.
 ```

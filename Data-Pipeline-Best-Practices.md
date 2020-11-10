@@ -2,6 +2,7 @@
 * [Laverage data catalog to load asset](#Laverage-data-catalog-to-load-asset)
 * [Pipeline should declare assets it depend on](#Pipeline-should-declare-assets-it-depend-on)
 * [Try to building your pipeline using SQL language as much as possible](#Try-to-building-your-pipeline-using-SQL-language-as-much-as-possible)
+* [Your pipeline should be idempotent](#Your-pipeline-should-be-idempotent)
 
 # Laverage data catalog to load asset
 
@@ -33,3 +34,9 @@ Custom build data applications always bring in extra complexity. Having your pip
 
 * You have the flexibility to move your pipeline to other platform, since most of those platform support SQL, such as Apache Spark, Snowflake, Apache Hive, Presto, Apache Presto, RDBMS, etc. (although they are not 100% compatible, but the migration cost is still significant lower)
 * It is easier to code review your pipeline in SQL than in customized scala or pyspark code.
+
+# Your pipeline should be idempotent
+
+User should feel safe to re-run your pipeline to recover from an incident without any side effect.
+
+The output of your pipeline should not change if the input of the pipeline is not changing, unless you fix a bug in the pipeline, in that case, it is literally a `new` pipline.

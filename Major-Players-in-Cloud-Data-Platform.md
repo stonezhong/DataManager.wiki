@@ -2,6 +2,8 @@
 
 * Creator of Apache Spark
 * Owns the cloud data platform Databricks
+	* Availabe on Amazon AWS, MSFT's Azure
+	* Most recent version of DeltaLake is not available in Open Source Project!
 
 # [Snowflake](https://www.snowflake.com/)
 

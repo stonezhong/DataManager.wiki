@@ -12,3 +12,6 @@
 
 # [informatica](https://www.informatica.com/)
 * Role: Integration and solution provide
+
+# [Fivetran](https://fivetran.com/)
+* Role: Integration and solution provide

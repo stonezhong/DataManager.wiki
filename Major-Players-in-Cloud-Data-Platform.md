@@ -21,3 +21,7 @@
 
 # [Matillion](https://www.matillion.com/)
 * Role: Integration and solution provide
+* [Company Profile](https://www.glassdoor.com/Overview/Working-at-Matillion-EI_IE1721701.11,20.htm)
+	* Revenue: $10M to $25M
+	* Employees: 250 to 500
+

@@ -11,4 +11,4 @@
 
 
 # [informatica](https://www.informatica.com/)
-* product: Data Catalog
+* Role: Integration and solution provide

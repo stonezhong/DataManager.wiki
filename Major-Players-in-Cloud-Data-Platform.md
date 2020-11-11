@@ -6,5 +6,7 @@
 	* Most recent version of DeltaLake is not available in Open Source Project!
 
 # [Snowflake](https://www.snowflake.com/)
+* Owns the cloud data platform Snowflake
+	* Availabe on Amazon AWS, MSFT's Azure and Google's GCP
 
 

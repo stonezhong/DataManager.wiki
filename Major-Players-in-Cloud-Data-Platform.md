@@ -27,3 +27,8 @@
 
 # [Stitch](https://www.stitchdata.com/)
 * [Company Profile](https://www.glassdoor.com/Overview/Working-at-Stitch-EI_IE1357956.11,17.htm)
+
+# [CHARTIO](#https://chartio.com/)
+* Role: visualization solution
+* [Company Profile](https://www.glassdoor.com/Overview/Working-at-Chartio-EI_IE824233.11,18.htm)
+*

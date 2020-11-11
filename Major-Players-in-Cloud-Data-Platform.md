@@ -26,4 +26,4 @@
 	* Employees: 250 to 500
 
 # [Stitch](https://www.stitchdata.com/)
-
+* [Company Profile](https://www.glassdoor.com/Overview/Working-at-Stitch-EI_IE1357956.11,17.htm)

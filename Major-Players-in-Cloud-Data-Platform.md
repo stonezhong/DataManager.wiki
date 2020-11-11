@@ -10,3 +10,5 @@
 	* Availabe on Amazon AWS, MSFT's Azure and Google's GCP
 
 
+# [informatica](https://www.informatica.com/)
+* product: [Data Catalog]

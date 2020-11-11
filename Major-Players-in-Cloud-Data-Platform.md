@@ -15,3 +15,6 @@
 
 # [Fivetran](https://fivetran.com/)
 * Role: Integration and solution provide
+
+# [Rivery](https://rivery.io/)
+* Role: Integration and solution provide

@@ -25,3 +25,5 @@
 	* Revenue: $10M to $25M
 	* Employees: 250 to 500
 
+# [Stitch](https://www.stitchdata.com/)
+

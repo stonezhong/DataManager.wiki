@@ -1,6 +1,7 @@
 * [dataset](#dataset)
 * [asset](#asset)
 * [data application](#data-application)
+* [pipeline](#pipeline)
 
 # dataset
 The same as what [wiki's definition](https://en.wikipedia.org/wiki/Data_set), however, our dataset has extra attributes:
@@ -22,5 +23,7 @@ Any asset belongs to a dataset.
 Data Application manipulates assets, it usually take zero or more assets as input and produces zero or more assets.
 
 Data Application is usually located at [data-apps directory](https://github.com/stonezhong/DataManager/blob/master/data-apps/README.md), and
-* You can use `etl.py` to build and deploy and run the app
+* You can use `etl.py` to build and deploy and run a Data Application
 * Data Application is compatible cross all platforms, so you can easily migrate your data lake from one platform to other.
+
+# Pipeline

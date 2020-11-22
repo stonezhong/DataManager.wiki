@@ -2,6 +2,8 @@
 * [asset](#asset)
 * [data application](#data-application)
 * [pipeline](#pipeline)
+* [Schedule](#schedule)
+* [Execution)(#execution)
 
 # dataset
 The same as what [wiki's definition](https://en.wikipedia.org/wiki/Data_set), however, our dataset has extra attributes:
@@ -26,6 +28,8 @@ Data Application is usually located at [data-apps directory](https://github.com/
 * You can use `etl.py` to build and deploy and run a Data Application
 * Data Application is compatible cross all platforms, so you can easily migrate your data lake from one platform to other.
 
+You can register a data application after you have it deployed. Once a data application is registered to Data Manager, you can use the Data Application when building the ETL pipeline.
+
 # Pipeline
 A pipeline contains bunch of related tasks where the relationship can be expressed by a [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph).
 
@@ -35,3 +39,17 @@ There are 3 types of tasks:
 * Dummy: this type of task is in a "glue" to stitch other tasks together.
 
 A pipeline can declare "required" assets, so the system won't invoke a pipeline until the required assets are present in the system.
+
+Data Manager leverage Airflow to manages the pipeline, it creates an airflow DAG for any pipeline you defined, and let airflow to manage the runtime status of a pipeline.
+
+# Schedule
+You create schedule, the schedule support various frequency, such as daily, hourly, monthly, etc.
+
+Once a schedule is due, it will create an "execution", the "execution" will invoke all the pipeline which is interested in the category of the schedule.
+
+# Execution
+When a schedule is due, it will create a "execution". The execution will trigger all pipeline that is interested in schedule (by matching the category).
+
+Here are some rules:
+* it will only invoke pipeline that is not "paused"
+* if all the pipeline invoked are done, the "execution" is marked as "finished"

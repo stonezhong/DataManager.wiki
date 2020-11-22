@@ -1,4 +1,4 @@
-Welcome to the DataManager wiki!
+# Welcome to the Data Manager wiki!
 
 * [Data Manager Concepts](Data-Manager-Concepts)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)

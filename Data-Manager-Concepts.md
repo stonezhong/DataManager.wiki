@@ -27,3 +27,11 @@ Data Application is usually located at [data-apps directory](https://github.com/
 * Data Application is compatible cross all platforms, so you can easily migrate your data lake from one platform to other.
 
 # Pipeline
+A pipeline contains bunch of related tasks where the relationship can be expressed by a [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph).
+
+There are 3 types of tasks:
+* Other: this type of task is simply invoking a data application
+* SparkSQL: this type of task is simply run a sequence of SparkSQL statements, with the option of saving the query result to asset
+* Dummy: this type of task is in a "glue" to stitch other tasks together.
+
+A pipeline can declare "required" assets, so the system won't invoke a pipeline until the required assets are present in the system.

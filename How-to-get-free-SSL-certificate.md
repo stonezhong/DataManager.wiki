@@ -9,7 +9,7 @@ from django.urls import path
 from django.contrib import admin
 from django.shortcuts import redirect
 
-# from explorer import views
+from explorer import views
 
 urlpatterns = [
     path('', lambda req: redirect('/explorer/datasets')),  # hack, avoid extra redirect
@@ -17,6 +17,15 @@ urlpatterns = [
     url(r'^api/', include('main.urls')),
     url(r'^api-auth/', include('rest_framework.urls', namespace='rest_framework')),
     url(r'^explorer/', include('explorer.urls')),
-#    path('.well-known/acme-challenge/mlhSihbAVhD1xOT4H8RsFj5cVLepXtkG3Xc82plLLZQ', views.letsencrypt, name='letsencrypt'),
+    path('.well-known/acme-challenge/mlhSihbAVhD1xOT4H8RsFj5cVLepXtkG3Xc82plLLZQ', views.letsencrypt, name='letsencrypt'),
 ]
+```
+
+so the last line with `name='letsencrypt'` will create a top level URL
+
+# Update the view file: `server/explorer/views.py`
+```
+def letsencrypt(request):
+    return HttpResponse("mlhSihbAVhD1xOT4H8RsFj5cVLepXtkG3Xc82plLLZQ.sywOEQ5dSXlmO1xrkMppiEh2IRAjylAg7cjNfrLejj0")
+
 ```

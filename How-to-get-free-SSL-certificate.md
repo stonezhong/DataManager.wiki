@@ -29,3 +29,10 @@ def letsencrypt(request):
     return HttpResponse("mlhSihbAVhD1xOT4H8RsFj5cVLepXtkG3Xc82plLLZQ.sywOEQ5dSXlmO1xrkMppiEh2IRAjylAg7cjNfrLejj0")
 
 ```
+# copy the certs from dhmost to reverse proxy
+```
+scp dmhost:/etc/letsencrypt/live/demo.dmbricks.com/privkey.pem    demo_server.key
+scp dmhost:/etc/letsencrypt/live/demo.dmbricks.com/fullchain.pem  demo_server.crt
+scp demo_server.key gw:/etc/ssl/certs/demo_server.key
+scp demo_server.crt gw:/etc/ssl/certs/demo_server.crt
+```

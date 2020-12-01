@@ -5,3 +5,4 @@
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)
 * [Debug JavaScript](Debug-JavaScript)
 * [How to get free SSL certificate](How-to-get-free-SSL-certificate)
+* [HTTP Patch Method](HTTP-Patch-Method)

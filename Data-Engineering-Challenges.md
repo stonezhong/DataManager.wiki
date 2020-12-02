@@ -17,7 +17,7 @@ Any asset should have revision, and user should feel comfortable to cache an ass
 
 # Asset dependency (data lineage)
 Your data platform should manage assert dependency, it helps in two ways:
-* You know if your asset is stale
+* You know if your asset is stale by looking at dependency.
 * You know how the asset was built upon, it helps you to understand the asset better
 
 For example, table1(revision1) depends on table2(revision1), and latter, someone found a bug in ETL pipeline and fixed the table2, so

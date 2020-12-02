@@ -18,11 +18,14 @@ The same as what [wiki's definition](https://en.wikipedia.org/wiki/Data_set), ho
 # asset
 Any asset belongs to a dataset. 
 
-* asset is immutable. You cannot change the content of an asset.
+* asset has `revision` field.
+* asset is immutable. The data content of an asset for a given revision is not suppose to change.
 * Within a dataset, asset is uniquely identified by path and revision
     * We usually uses <code>asset path</code> to represent an asset, for example, <code>tradings:1.0:1:/foo/bar</code> is an asset path, it represent an asset belongs to dataset <code>tradings</code>, where <code>major vesion</code> is 1.0 and <code>minor version</code> is 1, and the asset path is <code>/foo/bar.parquet</code>
 * asset has revision. It allows user to fix an asset by re-publish it, when doing so, it automatically bumps the revision, and put the old asset in "deleted" status.
 * for all asset belongs to the same dataset, same path, only 1 revision is active, all other revisions should be marked as "deleted" status
+
+`DELETE` an an asset is just put an `deleted_time` field in the asset. This way, we never publish the same asset, same revision more than once.
 
 # Data Application
 Data Application manipulates assets, it usually take zero or more assets as input and produces zero or more assets.

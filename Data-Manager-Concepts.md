@@ -25,7 +25,9 @@ Any asset belongs to a dataset.
 * asset has revision. It allows user to fix an asset by re-publish it, when doing so, it automatically bumps the revision, and put the old asset in "deleted" status.
 * for all asset belongs to the same dataset, same path, only 1 revision is active, all other revisions should be marked as "deleted" status
 
-`DELETE` an an asset is just put an `deleted_time` field in the asset. This way, we never publish the same asset, same revision more than once.
+About delete asset
+* `DELETE` an asset is just put an `deleted_time` field in the asset. This way, we never publish the same asset, same revision more than once.
+* When you `DELETE` an asset, Data Manager does not delete the underlying data in storage.
 
 # Data Application
 Data Application manipulates assets, it usually take zero or more assets as input and produces zero or more assets.

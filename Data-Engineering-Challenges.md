@@ -6,7 +6,7 @@ When you publishing your assets, you need to have clear description about your a
 
 Having a good catalog **boost the value of your data**!.
 
-# UI for ETL Pipeline
+# ETL Pipeline self-serviceable
 You need a UI to allow user to create, schedule ETL pipeline, 95% of ETL pipeline can be written in SQL statement. Such UI enables non-engineer to be able to create ETL pipeline, so data engineer no longer the bottleneck. 
 
 # Pipeline / Asset dependency

@@ -1,5 +1,5 @@
 # Index
-* [Setup environment variables](Setup-environment-variables)
+* [Setup environment variables](#Setup-environment-variables)
 
 # Setup environment variables
 modify `~/.bashrc` and set:

@@ -2,7 +2,8 @@
 * [Setup environment variables](#Setup-environment-variables)
 * [Install OS packages](#Install-OS-packages)
 * [Install python virtual environments](#Install-python-virtual-environments)
-
+* [config airflow](#config-airflow)
+    * [Change airflow.cfg](#Change-airflow.cfg)
 
 # Setup environment variables
 modify `~/.bashrc` and set:

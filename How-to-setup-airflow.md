@@ -1,7 +1,7 @@
 # Index
 * [Setup environment variables](#Setup-environment-variables)
 * [Install OS packages](#Install-OS-packages)
-* [Install python virtual environments](Install-python-virtual-environments)
+* [Install python virtual environments](#Install-python-virtual-environments)
 
 
 # Setup environment variables

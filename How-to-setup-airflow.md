@@ -45,3 +45,8 @@ load_examples = False
 dags_are_paused_at_creation = False
 auth_backend = airflow.api.auth.backend.default
 ```
+
+## Initialize airflow db
+```
+airflow initdb
+```

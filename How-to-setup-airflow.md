@@ -60,3 +60,8 @@ airflow scheduler -D
 # start web
 airflow webserver -D -p 8080
 ```
+
+# Create DAG folder
+```bash
+mkdir $AIRFLOW_HOME/dags
+```

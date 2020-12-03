@@ -47,6 +47,7 @@ load_examples = False
 dags_are_paused_at_creation = False
 auth_backend = airflow.api.auth.backend.default
 min_file_process_interval = 30
+dag_dir_list_interval = 30
 ```
 
 ## Initialize airflow db

@@ -21,5 +21,12 @@ pip install \
     apache-airflow[mysql]==1.10.12 \
     apache-airflow[password]==1.10.12 \
     --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-1.10.12/constraints-3.6.txt"
+```
+
+# config airflow
+```
+cd $AIRFLOW_HOME
+source ~/.venvs/airflow/bin/activate
+airflow        # it will fail but drop a airflow.cfg in $AIRFLOW_HOME
 
 ```

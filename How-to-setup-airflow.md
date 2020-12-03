@@ -32,7 +32,7 @@ airflow        # it will fail but drop a airflow.cfg in $AIRFLOW_HOME
 
 ## Change airflow.cfg
 ```
-sql_alchemy_conn =
+sql_alchemy_conn = mysql://<MySQLUsername>:<MySQLPassword>@<MySQLHostName>:3306/<airflow_db_name>?charset=utf8mb4&binary_prefix=true
 executor = LocalExecutor
 load_examples = False
 dags_are_paused_at_creation = False

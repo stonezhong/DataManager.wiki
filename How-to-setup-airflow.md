@@ -47,6 +47,15 @@ auth_backend = airflow.api.auth.backend.default
 ```
 
 ## Initialize airflow db
-```
+```bash
+source ~/.venvs/airflow/bin/activate
 airflow initdb
+```
+# Start and Stop
+```bash
+source ~/.venvs/airflow/bin/activate
+# start scheduler
+airflow scheduler -D
+# start web
+airflow webserver -D -p 8080
 ```

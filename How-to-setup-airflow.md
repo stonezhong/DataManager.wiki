@@ -17,4 +17,6 @@ python3 -m venv ~/.venvs/airflow
 source ~/.venvs/airflow/bin/activate
 pip install pip setuptools --upgrade
 pip install wheel
+pip install apache-airflow[mysql] apache-airflow[password]
+
 ```

@@ -19,6 +19,7 @@ pip install pip setuptools --upgrade
 pip install wheel
 pip install \
     apache-airflow[mysql]==1.10.12 \
+    apache-airflow[password]==1.10.12 \
     --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-1.10.12/constraints-3.6.txt"
 
 ```

@@ -6,3 +6,7 @@
 * [Debug JavaScript](Debug-JavaScript)
 * [How to get free SSL certificate](How-to-get-free-SSL-certificate)
 * [HTTP Patch Method](HTTP-Patch-Method)
+
+<br />
+* Howtos
+    * [How to setup airflow](How-to-setup-airflow)

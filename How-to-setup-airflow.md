@@ -28,5 +28,13 @@ pip install \
 cd $AIRFLOW_HOME
 source ~/.venvs/airflow/bin/activate
 airflow        # it will fail but drop a airflow.cfg in $AIRFLOW_HOME
+```
 
+## Change airflow.cfg
+```
+sql_alchemy_conn =
+executor = LocalExecutor
+load_examples = False
+dags_are_paused_at_creation = False
+auth_backend = airflow.api.auth.backend.default
 ```

@@ -7,7 +7,6 @@ export AIRFLOW_HOME=$HOME/airflow/home
 # Install OS packages
 ```
 sudo yum install mysql-devel
-# You can use the alternative mariadb-devel as well
 ```
 
 # Install python virtual environments

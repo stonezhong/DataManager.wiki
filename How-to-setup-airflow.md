@@ -17,6 +17,8 @@ python3 -m venv ~/.venvs/airflow
 source ~/.venvs/airflow/bin/activate
 pip install pip setuptools --upgrade
 pip install wheel
-pip install apache-airflow[mysql] apache-airflow[password]
+pip install \
+    apache-airflow[mysql]==1.10.12 \
+    --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-1.10.12/constraints-3.6.txt"
 
 ```

@@ -5,6 +5,7 @@
 * [config airflow](#config-airflow)
     * [Change airflow.cfg](#Change-airflowcfg)
 * [Start and Stop](#Start-and-Stop)
+* [Create DAG folder](#Create-DAG-folder)
 
 # Setup environment variables
 modify `~/.bashrc` and set:

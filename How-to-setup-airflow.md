@@ -6,7 +6,7 @@
     * [Change airflow.cfg](#Change-airflowcfg)
 * [Start and Stop](#Start-and-Stop)
 * [Create DAG folder](#Create-DAG-folder)
-* [Setup Configs](#Setup-Configs]
+* [Setup Configs](#Setup-Configs)
 
 # Setup environment variables
 modify `~/.bashrc` and set:
@@ -69,3 +69,5 @@ airflow webserver -D -p 8080
 ```bash
 mkdir $AIRFLOW_HOME/dags
 ```
+
+# Setup Configs

@@ -33,6 +33,11 @@ pip install \
     --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-1.10.12/constraints-3.6.txt"
 ```
 
+## Install some additional packages
+```bash
+pip install -r $ENV_HOME/airflow_requirements.txt
+```
+
 # config airflow
 ```bash
 cd $AIRFLOW_HOME

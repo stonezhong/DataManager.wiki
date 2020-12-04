@@ -7,7 +7,8 @@
 # Applications
 ```
 Name:        Import Trading Data
-description: Import daily trading data.
+Description: Import daily trading data.
+Team:        trading
 Location:    hdfs:////etl/apps/generate_trading_samples/1.0.0.0
 ```
 
@@ -16,7 +17,7 @@ Location:    hdfs:////etl/apps/generate_trading_samples/1.0.0.0
 Name:     daily-trading
 Category: daily-trading
 Context:  {"dt": "{{due.strftime('%Y-%m-%d')}}"}
-Team:     Trading
+Team:     trading
 Interval: 1 DAY
 Start:    2020-12-02 00:00:00
 ```

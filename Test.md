@@ -5,6 +5,16 @@ description: Import daily trading data.
 Location:    hdfs:////etl/apps/generate_trading_samples/1.0.0.0
 ```
 
+# Schedulers
+```
+Name:     daily-trading
+Category: daily-trading
+Context:  {"dt": "{{due.strftime('%Y-%m-%d')}}"}
+Team:     Trading
+Interval: 1 DAY
+Start:    2020-12-02 00:00:00
+```
+
 # Pipeline
 ## task: import-trading-data-nasdaq
 ```

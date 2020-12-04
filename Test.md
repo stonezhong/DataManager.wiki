@@ -1,8 +1,10 @@
 # Indexes
 
-* [Application](#Application)
+* [Applications](#Applications)
+* [Schedulers](#Schedulers)
+* [Pipelines](#Pipelines)
 
-# Application
+# Applications
 ```
 Name:        Import Trading Data
 description: Import daily trading data.
@@ -19,7 +21,7 @@ Interval: 1 DAY
 Start:    2020-12-02 00:00:00
 ```
 
-# Pipeline
+# Pipelines
 ## task: import-trading-data-nasdaq
 ```
 name: import-trading-data-nasdaq

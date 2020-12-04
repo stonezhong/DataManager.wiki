@@ -113,7 +113,7 @@ This file specify where is the execute_sql is deployed, below is an example:
 
 ## spark_etl.json
 This file specify the deployer and job_submitter for the spark_etl. Below is an example:
-```
+```json
 {
     "deployer": {
         "class": "spark_etl.deployers.HDFSDeployer",

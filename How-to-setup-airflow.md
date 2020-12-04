@@ -71,7 +71,8 @@ mkdir $AIRFLOW_HOME/dags
 ```
 
 # Setup Configs
-We need the following config file in `$AIRFLOW_HOME/configs directory`.
+We need the following config files in `$AIRFLOW_HOME/configs` directory.
+
 ```bash
 # First, create the configs directory
 mkdir $AIRFLOW_HOME/configs

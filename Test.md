@@ -29,3 +29,32 @@ type: other
 Application: Import Trading Data
 Task Arguments: {"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///data"}
 ```
+
+## task: import-trading-data-nyse
+```
+name: import-trading-data-nyse
+type: other
+Application: Import Trading Data
+Task Arguments: {"action": "import-data", "market": "NYSE", "data_root":"hdfs:///data"}
+```
+
+## task: create-view
+```
+name: create-view
+type: other
+Application: Import Trading Data
+Task Arguments: 
+{
+    "action": "create-view", 
+    "loader": {
+        "name": "union",
+        "args": {
+            "dsi_paths": [
+                "tradings:1.0:1:/{{dt}}_NASDAQ",
+                "tradings:1.0:1:/{{dt}}_NYSE"
+            ]
+        }
+    }
+}
+```
+

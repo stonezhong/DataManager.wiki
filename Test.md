@@ -1,4 +1,12 @@
-# import-trading-data-nasdaq
+# Application
+```
+Name:        Import Trading Data
+description: Import daily trading data.
+Location:    hdfs:////etl/apps/generate_trading_samples/1.0.0.0
+```
+
+# Pipeline
+## task: import-trading-data-nasdaq
 ```
 name: import-trading-data-nasdaq
 type: other

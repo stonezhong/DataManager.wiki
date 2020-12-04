@@ -73,6 +73,7 @@ mkdir $AIRFLOW_HOME/dags
 # Setup Configs
 We need the following config file in `$AIRFLOW_HOME/configs directory`.
 ```
+# First, create the configs directory
 mkdir $AIRFLOW_HOME/configs
 ```
 

@@ -35,7 +35,7 @@ pip install \
 
 ## Install some additional packages
 ```bash
-pip install -r $ENV_HOME/airflow_requirements.txt
+pip install -r $ENV_HOME/apps/dm/current/airflow_requirements.txt
 ```
 
 # config airflow

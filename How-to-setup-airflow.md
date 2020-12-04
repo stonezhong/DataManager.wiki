@@ -71,3 +71,32 @@ mkdir $AIRFLOW_HOME/dags
 ```
 
 # Setup Configs
+We need the following config file in `$AIRFLOW_HOME/configs directory`.
+```
+spark_env.json
+spark_etl_hdfs.json
+spark_etl.json
+spark_etl_local.json
+```
+
+## dc_config.json
+* This file specify the Data Manager API endpoint, username and password. Below is an example
+```
+{
+    "url_base": "http://dmhost:8888/api",
+    "username": "stonezhong",
+    "password": "password"
+}
+```
+
+## mysql.json
+This file specify the mysql db for the DataManager. Below is an example:
+```
+{
+    "hostname": "mysql1",
+    "username": "stonezhong",
+    "password": "password",
+    "db"      : "dm-beta",
+    "charset" : "utf8"
+}
+```

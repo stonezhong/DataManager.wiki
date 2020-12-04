@@ -23,6 +23,13 @@ Start:    2020-12-02 00:00:00
 ```
 
 # Pipelines
+```
+name    : import-trading-data
+team    : trading
+category: daily-trading
+type    : simple-flow
+```
+
 ## task: import-trading-data-nasdaq
 ```
 name: import-trading-data-nasdaq

@@ -73,10 +73,7 @@ mkdir $AIRFLOW_HOME/dags
 # Setup Configs
 We need the following config file in `$AIRFLOW_HOME/configs directory`.
 ```
-spark_env.json
-spark_etl_hdfs.json
-spark_etl.json
-spark_etl_local.json
+mkdir $AIRFLOW_HOME/configs
 ```
 
 ## dc_config.json
@@ -98,5 +95,52 @@ This file specify the mysql db for the DataManager. Below is an example:
     "password": "password",
     "db"      : "dm-beta",
     "charset" : "utf8"
+}
+```
+
+## spark_env.json
+This file specify where is the execute_sql is deployed, below is an example:
+```
+{
+    "apps": {
+        "execute_sql": {
+            "appLocation": "hdfs:///etl/apps/execute_sql/1.0.0.0"
+        }
+    }
+}
+```
+
+## spark_etl.json
+This file specify the deployer and job_submitter for the spark_etl. Below is an example:
+```
+{
+    "deployer": {
+        "class": "spark_etl.deployers.HDFSDeployer",
+        "args": [
+            {
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage"
+            }
+        ]
+    },
+    "job_submitter": {
+        "class": "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter",
+        "args": [
+            {
+                "service_url": "http://10.0.0.18:60008/",
+                "username": "root",
+                "password": "changeme",
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage",
+                "run_dir": "hdfs:///etl/runs"
+            }
+        ]
+    },
+    "job_run_options": {
+        "conf": {
+            "spark.yarn.appMasterEnv.PYSPARK_PYTHON": "python3",
+            "spark.executorEnv.PYSPARK_PYTHON": "python3"
+        }
+    }
 }
 ```

@@ -1,0 +1,7 @@
+# import-trading-data-nasdaq
+```
+name: import-trading-data-nasdaq
+type: other
+Application: Import Trading Data
+Task Arguments: {"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///data"}
+```

@@ -10,17 +10,17 @@
 
 # Setup environment variables
 modify `~/.bashrc` and set:
-```
+```bash
 export AIRFLOW_HOME=$HOME/airflow/home
 ```
 
 # Install OS packages
-```
+```bash
 sudo yum install mysql-devel
 ```
 
 # Install python virtual environments
-```
+```bash
 mkdir -p $AIRFLOW_HOME
 mkdir -p ~/.venvs/airflow
 python3 -m venv ~/.venvs/airflow
@@ -34,7 +34,7 @@ pip install \
 ```
 
 # config airflow
-```
+```bash
 cd $AIRFLOW_HOME
 source ~/.venvs/airflow/bin/activate
 airflow        # it will fail but drop a airflow.cfg in $AIRFLOW_HOME
@@ -72,14 +72,14 @@ mkdir $AIRFLOW_HOME/dags
 
 # Setup Configs
 We need the following config file in `$AIRFLOW_HOME/configs directory`.
-```
+```bash
 # First, create the configs directory
 mkdir $AIRFLOW_HOME/configs
 ```
 
 ## dc_config.json
 * This file specify the Data Manager API endpoint, username and password. Below is an example
-```
+```json
 {
     "url_base": "http://dmhost:8888/api",
     "username": "stonezhong",
@@ -89,7 +89,7 @@ mkdir $AIRFLOW_HOME/configs
 
 ## mysql.json
 This file specify the mysql db for the DataManager. Below is an example:
-```
+```json
 {
     "hostname": "mysql1",
     "username": "stonezhong",
@@ -101,7 +101,7 @@ This file specify the mysql db for the DataManager. Below is an example:
 
 ## spark_env.json
 This file specify where is the execute_sql is deployed, below is an example:
-```
+```json
 {
     "apps": {
         "execute_sql": {

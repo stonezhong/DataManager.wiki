@@ -1,11 +1,13 @@
 # Indexes
 
 * [Applications](#Applications)
+    * [Import Trading Data](#Import-Trading-Data)
 * [Schedulers](#Schedulers)
 * [Pipelines](#Pipelines)
     * [Import Trading Data](#Import-Trading-Data)
 
 # Applications
+## Import Trading Data
 ```
 Name:        Import Trading Data
 Description: Import daily trading data.

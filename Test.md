@@ -3,6 +3,7 @@
 * [Applications](#Applications)
     * [Import Trading Data](#Import-Trading-Data)
 * [Schedulers](#Schedulers)
+    * [daily-trading](#daily-trading)
 * [Pipelines](#Pipelines)
     * [Import Trading Data](#Import-Trading-Data)
 
@@ -16,6 +17,7 @@ Location:    hdfs:////etl/apps/generate_trading_samples/1.0.0.0
 ```
 
 # Schedulers
+## daily-trading
 ```
 Name:     daily-trading
 Category: daily-trading

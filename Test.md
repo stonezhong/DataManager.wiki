@@ -62,8 +62,8 @@ Task Arguments:
         "name": "union",
         "args": {
             "dsi_paths": [
-                "{{xcom['import-trading-data-nasdaq'].dsi_path"}},
-                "{{xcom['import-trading-data-nyse'].dsi_path"}}
+                "{{xcom['import-trading-data-nasdaq'].dsi_path}}",
+                "{{xcom['import-trading-data-nyse'].dsi_path}}"
             ]
         }
     }

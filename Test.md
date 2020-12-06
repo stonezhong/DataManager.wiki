@@ -29,30 +29,28 @@ Start:    2020-12-02 00:00:00
 
 # Pipelines
 ## import-trading-data
+Pipeline settings:
 ```
 name    : import-trading-data
 team    : trading
 category: daily-trading
 type    : simple-flow
 ```
-
-## task: import-trading-data-nasdaq
+task: import-trading-data-nasdaq
 ```
 name: import-trading-data-nasdaq
 type: other
 Application: Import Trading Data
 Task Arguments: {"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///data"}
 ```
-
-## task: import-trading-data-nyse
+task: import-trading-data-nyse
 ```
 name: import-trading-data-nyse
 type: other
 Application: Import Trading Data
 Task Arguments: {"action": "import-data", "market": "NYSE", "data_root":"hdfs:///data"}
 ```
-
-## task: create-view
+task: create-view
 ```
 name: create-view
 type: other
@@ -71,4 +69,3 @@ Task Arguments:
     }
 }
 ```
-

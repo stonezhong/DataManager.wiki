@@ -16,6 +16,7 @@ Team:        admins
 Description: System Application for Executing SQL statements
 Location:    hdfs:///etl/apps/execute_sql/1.0.0.0
 ```
+Then replace the sys_app_id to 1 in MySQL client.
 
 ## Import Trading Data
 ```

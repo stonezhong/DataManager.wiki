@@ -1,6 +1,7 @@
 # Indexes
 
 * [Applications](#Applications)
+    * [Execute SQL](#Execute-SQL)
     * [Import Trading Data](#Import-Trading-Data)
 * [Schedulers](#Schedulers)
     * [daily-trading](#daily-trading)
@@ -8,6 +9,10 @@
     * [Import Trading Data](#Import-Trading-Data)
 
 # Applications
+## Execute SQL
+```
+```
+
 ## Import Trading Data
 ```
 Name:        Import Trading Data

@@ -11,6 +11,10 @@
 # Applications
 ## Execute SQL
 ```
+Name:        Execute SQL
+Team:        admins
+Description: System Application for Executing SQL statements
+Location:    hdfs:///etl/apps/execute_sql/1.0.0.0
 ```
 
 ## Import Trading Data

@@ -79,3 +79,11 @@ Task Arguments:
     }
 }
 ```
+
+## get-top-picks
+```
+Name:        get-top-picks
+Team:        trading
+category:    daily-trading
+type:        Spark-SQL
+```

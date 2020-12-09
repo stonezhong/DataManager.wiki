@@ -73,7 +73,7 @@ airflow webserver -D -p 8080
 # Create DAG folder
 ```bash
 mkdir $AIRFLOW_HOME/dags
-ln -s $ENV_HOME/apps/dm/current/airflow/daglib $AIRFLOW_HOME/dags/dagslib
+ln -s $ENV_HOME/apps/dm/current/airflow/daglib $AIRFLOW_HOME/dags/daglib
 ```
 
 # Setup Configs

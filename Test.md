@@ -6,7 +6,7 @@
 * [Schedulers](#Schedulers)
     * [daily-trading](#daily-trading)
 * [Pipelines](#Pipelines)
-    * [Import Trading Data](#Import-Trading-Data)
+    * [import-trading-data](#import-trading-data)
 
 # Applications
 ## Execute SQL

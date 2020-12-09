@@ -112,7 +112,7 @@ Write Output: Yes
 Location: hdfs:///data/top_picks/{{dt}}.parquet
 Type: parquet
 Asset Path: top_picks:1.0:1:/{{dt}}
-Data Time: {{dt}}
+Data Time: {{dt}} 00:00:00
 
 
 ```

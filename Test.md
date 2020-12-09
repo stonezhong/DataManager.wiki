@@ -86,5 +86,19 @@ Task Arguments:
 Name:        get-top-picks
 Team:        trading
 category:    daily-trading
-type:        Spark-SQL
+type:        simple-flow
+required assets: trading:1.0:1/{{dt}}
 ```
+
+task: get-top-picks
+```
+Name:     get-top-picks
+Type:     Spark-SQL
+```
+
+step: get-top-picks
+```
+Name:     get-top-picks
+Type:     Spark-SQL
+```
+

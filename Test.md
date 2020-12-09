@@ -7,6 +7,7 @@
     * [daily-trading](#daily-trading)
 * [Pipelines](#Pipelines)
     * [import-trading-data](#import-trading-data)
+    * [get-top-picks](#get-top-picks)
 
 # Applications
 ## Execute SQL

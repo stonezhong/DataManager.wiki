@@ -106,18 +106,6 @@ This file specify the mysql db for the DataManager. Below is an example:
 }
 ```
 
-## spark_env.json
-This file specify where is the execute_sql is deployed, below is an example:
-```json
-{
-    "apps": {
-        "execute_sql": {
-            "appLocation": "hdfs:///etl/apps/execute_sql/1.0.0.0"
-        }
-    }
-}
-```
-
 ## spark_etl.json
 This file specify the deployer and job_submitter for the spark_etl. Below is an example:
 ```json

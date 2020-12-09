@@ -96,9 +96,23 @@ Name:     get-top-picks
 Type:     Spark-SQL
 ```
 
-step: get-top-picks
+step: get-top-picks-step
 ```
-Name:     get-top-picks
-Type:     Spark-SQL
-```
+Name:     get-top-picks-step
+Import:   tradings  ==> trading:1.0:1:/{{dt}}
+SQL:
+SELECT 
+    symbol, sum(amount) as volume
+FROM tradings
+GROUP BY symbol
+ORDER BY sum(amount)
+LIMIT 3
 
+Write Output: Yes
+Location: hdfs:///data/top_picks/{{dt}}.parquet
+Type: parquet
+Asset Path: top_picks:1.0:1:/{{dt}}
+Data Time: {{dt}}
+
+
+```

@@ -87,7 +87,7 @@ Name:        get-top-picks
 Team:        trading
 category:    daily-trading
 type:        simple-flow
-required assets: trading:1.0:1/{{dt}}
+required assets: tradings:1.0:1/{{dt}}
 ```
 
 task: get-top-picks
@@ -99,7 +99,7 @@ Type:     Spark-SQL
 step: get-top-picks-step
 ```
 Name:     get-top-picks-step
-Import:   tradings  ==> trading:1.0:1:/{{dt}}
+Import:   tradings  ==> tradings:1.0:1:/{{dt}}
 SQL:
 SELECT 
     symbol, sum(amount) as volume

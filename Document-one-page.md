@@ -120,7 +120,7 @@ Format 2: name:major_version:minor_version:path:revision. For example, "tradings
 <p>
   <ul>
     <li>Spark-SQL task: The task executes bunch of SQL statements.</li>
-    <li>Application task: The task executes a [Data Application](#Data Application).</li>
+    <li>Application task: The task executes a <a href="#Data Application">Data Application</a>.</li>
     <li>Dummy: Do nothing, usually for flow control.</li>
   </ul>
 </p>

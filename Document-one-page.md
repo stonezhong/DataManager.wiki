@@ -25,6 +25,18 @@ Other attributes:
     <td><b>description</b></td>
     <td>Document of the dataset, user should read description first in case having any questions.</td>
 </tr>
+<tr>
+    <td><b>team</b></td>
+    <td>The team who owns the dataset.</td>
+</tr>
+<tr>
+    <td><b>Publish Time</b></td>
+    <td>The time when the dataset was published.</td>
+</tr>
+<tr>
+    <td><b>Expiration Time</b></td>
+    <td>The time the dataset is expired. If missing, then it means the dataset is not expired.</td>
+</tr>
 </table>
 
 ## Asset

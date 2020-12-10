@@ -129,7 +129,7 @@ Format 2: name:major_version:minor_version:path:revision. For example, "tradings
 <p>Represent the execution of bunch of pipelines who has the same category, and the shared context</p>
 
 <p>
-When you create tasks for pipeline, either it is a Spark-SQL task or Application task, their arguments could be jinja template, and the task's argument is only materialize when it bind to an execution using it's context.
+When you create tasks for pipeline, either it is a Spark-SQL task or Application task, their arguments could be jinja template, and the task's argument is only materialize when it bound to an execution using it's context.
 </p>
 
 <p>
@@ -139,6 +139,9 @@ In the Execution page, you can see:
     <li> airflow DAG run for each pipeline execution</li>
 </ul>
 </p>
+
+* Scheduler may create execution automatically
+* You can manually create execution, for testing purpose or perhaps doing one-off job.
 
 ## Scheduler
 <p>Represent an <a href="#Execution">execution</a> generator</p>

@@ -151,11 +151,11 @@ Attributes:
 <table>
 <tr>
     <td><b>Name</b></td>
-    <td>The name uniquely identifies scheduler.</td>
+    <td>The name uniquely identifies a scheduler.</td>
 </tr>
 <tr>
     <td><b>Description</b></td>
-    <td>The document that helps user to understand this schedulde.</td>
+    <td>The document that helps user to understand this scheduler.</td>
 </tr>
 <tr>
     <td><b>Paused</b></td>
@@ -167,7 +167,7 @@ Attributes:
 </tr>
 <tr>
     <td><b>Context</b></td>
-    <td>The context for the execution generated. It is a JSON string as jinja template, <code>due</code> is a <code>datetime</code> variable you can use as template context</td>
+    <td>The context for the execution generated. It is a JSON string as jinja template, <code>due</code> is a <code>datetime</code> variable you can use as in the template</td>
 </tr>
 <tr>
     <td><b>Author</b></td>

@@ -5,4 +5,4 @@
 
 # Data Catalog
 ## List Datasets
-![test](https://github.com/stonezhong/DataManager/blob/master/docs/images/asset_as_view.png?raw=true)
+![List Datasets](https://github.com/stonezhong/DataManager/blob/master/server/explorer/static/screenshots/list-datasets.png?raw=true)

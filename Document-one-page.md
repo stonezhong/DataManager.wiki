@@ -40,7 +40,7 @@ Other attributes:
 </table>
 
 ### dataset path
-dataset path is a string that refers to a dataset. It's format is name:major_version:minor_version. For example, "tradings:1.0:1" refers to dataset whose name is tradings, major version is 1.0 and minor version is 1.
+Is a string that refers to a dataset. It's format is name:major_version:minor_version. For example, "tradings:1.0:1" refers to dataset whose name is tradings, major version is 1.0 and minor version is 1.
 
 ## Asset
 <p>An asset carries data and can be loaded as dataframe in Apache Spark.</p>
@@ -49,8 +49,57 @@ dataset path is a string that refers to a dataset. It's format is name:major_ver
 Asset belongs to dataset, and is uniquely identified by path with the dataset. 
 </p>
 
-### dataset path
-asset path is a string that refers to an asset. 
+<p>
+Asset can have many revisions. Only the asset with the highest revision can be active. 
+</p>
+
+Other attributes:
+<table>
+<tr>
+    <td><b>Publish Time</b></td>
+    <td>The time when the asset is published.</td>
+</tr>
+<tr>
+    <td><b>Data Time</b></td>
+    <td>The time the asset is for. If you re-compute the asset after you fix a data bug, the data time should not change.</td>
+</tr>
+<tr>
+    <td><b>Row Count</b></td>
+    <td>The row count for the dataframe loaded from this asset.</td>
+</tr>
+<tr>
+    <td><b>Locations</b></td>
+    <td>List of locations for the storage data for this asset. It is possible an asset has multiple locations, for example, one primary location and one backup location. dataframe loaded from different locations here should be exactly the same.</td>
+</tr>
+<tr>
+    <td><b>Producer type</b></td>
+    <td>
+        <ul>
+            <li>Spark-SQL  : The asset is produced by a Spark-SQL task, you can see all SQL steps that produces this asset</li>
+            <li>Application: The asset is produced by an application task, you can see the argument passed to the app that produced this asset</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td><b>Upstream</b></td>
+    <td>List of asset paths that is involved in producing this asset.</td>
+</tr>
+<tr>
+    <td><b>Downstream</b></td>
+    <td>List of asset paths that this asset is involved during producing.</td>
+</tr>
+<tr>
+    <td><b>Application</b></td>
+    <td>Shows the name of the application that produced this asset.</td>
+</tr>
+<tr>
+    <td><b>Arguments</b></td>
+    <td>Shows the arguments the application used when producing this asset.</td>
+</tr>
+</table>
+
+### asset path
+Is a string that refers to an asset. 
 
 Format 1: name:major_version:minor_version:path. For example, "tradings:1.0:1:/2020-10-20" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1 and path of the asset is "/2020-10-20".
 

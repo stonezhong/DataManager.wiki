@@ -109,8 +109,10 @@ Format 2: name:major_version:minor_version:path:revision. For example, "tradings
 <p>An application that produces assets.</p>
 
 * Data Application takes a JSON object as input
+* Data Application returns a JSON object as output
 * Data Application produces zero or more assets
 * Data Application follows the [spark-etl](https://github.com/stonezhong/spark_etl) standard, you can use [etl.py](https://github.com/stonezhong/DataManager/blob/master/data-apps/etl.py) to build, deploy data applications.
+    * Therefore, Data Application can run on various Apache Spark platforms (such as AWS EMR, in-premise Apache Spark, or Databricks) with change.
 
 ## Pipeline
 ## Execution

@@ -3,12 +3,13 @@
 * [User document](Document-one-page)
 * [Data Manager Concepts](Data-Manager-Concepts)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
+
+<br />
+
+# Developers documents
+* Howtos
+    * [How to setup airflow](How-to-setup-airflow)
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)
 * [Debug JavaScript](Debug-JavaScript)
 * [How to get free SSL certificate](How-to-get-free-SSL-certificate)
 * [HTTP Patch Method](HTTP-Patch-Method)
-
-<br />
-
-* Howtos
-    * [How to setup airflow](How-to-setup-airflow)

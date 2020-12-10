@@ -126,7 +126,7 @@ Format 2: name:major_version:minor_version:path:revision. For example, "tradings
 </p>
 
 ## Execution
-<p>Represent the execution of bunch of pipelines, and the shared context</p>
+<p>Represent the execution of bunch of pipelines who has the same category, and the shared context</p>
 
 <p>
 When you create tasks for pipeline, either it is a Spark-SQL task or Application task, their arguments could be jinja template, and the task's argument is only materialize when it bind to an execution using it's context.

@@ -140,6 +140,7 @@ In the Execution page, you can see:
 </ul>
 </p>
 
+Execution can be created in two way:
 * Scheduler may create execution automatically
 * You can manually create execution, for testing purpose or perhaps doing one-off job.
 

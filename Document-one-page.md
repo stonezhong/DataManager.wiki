@@ -167,6 +167,6 @@ Other attributes:
 </tr>
 <tr>
     <td><b>Context</b></td>
-    <td>The context for the execution generated. It is a jinja template, <code>due</code> is a datetime variable you can use as template context</td>
+    <td>The context for the execution generated. It is a JSON string as jinja template, <code>due</code> is a <code>datetime</code> variable you can use as template context</td>
 </tr>
 </table>

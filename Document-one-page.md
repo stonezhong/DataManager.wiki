@@ -106,6 +106,12 @@ Format 1: name:major_version:minor_version:path. For example, "tradings:1.0:1:/2
 Format 2: name:major_version:minor_version:path:revision. For example, "tradings:1.0:1:/2020-10-20:0" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1, path of the asset is "/2020-10-20" and revision is 0.
 
 ## Data Application
+<p>An application that produces assets.</p>
+
+* Data Application takes a JSON object as input
+* Data Application produces zero or more assets
+* Data Application follows the [spark-etl](https://github.com/stonezhong/spark_etl) standard, you can use [etl.py](https://github.com/stonezhong/DataManager/blob/master/data-apps/etl.py) to build, deploy data applications.
+
 ## Pipeline
 ## Execution
 ## Scheduler

@@ -132,5 +132,41 @@ Format 2: name:major_version:minor_version:path:revision. For example, "tradings
 When you create tasks for pipeline, either it is a Spark-SQL task or Application task, their arguments could be jinja template, and the task's argument is only materialize when it bind to an execution using it's context.
 </p>
 
-## Scheduler
+<p>
+In the Execution page, you can see:
+<ul>
+    <li> airflow DAG for each pipeline</li>
+    <li> airflow DAG run for each pipeline execution</li>
+</ul>
+</p>
 
+## Scheduler
+<p>Represent an <a href="#Execution">execution</a> generator</p>
+
+<p>
+It generate execution at due time
+</p>
+
+Other attributes:
+<table>
+<tr>
+    <td><b>Name</b></td>
+    <td>The name uniquely identifies scheduler.</td>
+</tr>
+<tr>
+    <td><b>Description</b></td>
+    <td>The document that helps user to understand this schedulde.</td>
+</tr>
+<tr>
+    <td><b>Paused</b></td>
+    <td>If paused, the system won't create execution until it is unpaused.</td>
+</tr>
+<tr>
+    <td><b>Catalog</b></td>
+    <td>Specify the catalog for the execution generated.</td>
+</tr>
+<tr>
+    <td><b>Context</b></td>
+    <td>The context for the execution generated. It is a jinja template, <code>due</code> is a datetime variable you can use as template context</td>
+</tr>
+</table>

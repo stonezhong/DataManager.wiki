@@ -9,7 +9,11 @@
 
 # Concepts
 ## Dataset
-<p><b>All assets of the same dataset has the same schema<b></p>
+<p>A dataset is a collection assert of the same schema.</p>
+
+<p>
+A dataset is uniquely identified by name, major version, and minor version. If name is the same, if major version is different, then the schema could be totally incompatible. If name is the same, if minor version is different, then the dataset with higher minor version should be backward compatible with the dataset of the lower minor version.
+</p>
 
 ## Asset
 ## Data Application

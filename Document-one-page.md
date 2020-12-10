@@ -115,7 +115,7 @@ Format 2: name:major_version:minor_version:path:revision. For example, "tradings
     * Therefore, Data Application can run on various Apache Spark platforms (such as AWS EMR, in-premise Apache Spark, Databricks or even PySpark) without modification.
 
 ## Pipeline
-<p>A Pipeline has collection of tasks, and the dependencies between tasks forms a [DAG](https://en.wikipedia.org/wiki/Directed_acyclic_graph).</p>
+<p>A Pipeline has collection of tasks, and the dependencies between tasks forms a <a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph">DAG</a>.</p>
 
 <p>
   <ul>

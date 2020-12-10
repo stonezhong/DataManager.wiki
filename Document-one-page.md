@@ -147,7 +147,7 @@ In the Execution page, you can see:
 It generate execution at due time
 </p>
 
-Other attributes:
+Attributes:
 <table>
 <tr>
     <td><b>Name</b></td>

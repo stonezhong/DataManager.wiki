@@ -1,5 +1,6 @@
 # Welcome to the Data Manager wiki!
 
+* [User document](Document-one-page)
 * [Data Manager Concepts](Data-Manager-Concepts)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)

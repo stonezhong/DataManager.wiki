@@ -39,7 +39,23 @@ Other attributes:
 </tr>
 </table>
 
+### dataset path
+dataset path is a string that refers to a dataset. It's format is name:major_version:minor_version. For example, "tradings:1.0:1" refers to dataset whose name is tradings, major version is 1.0 and minor version is 1.
+
 ## Asset
+<p>An asset carries data and can be loaded as dataframe in Apache Spark.</p>
+
+<p>
+Asset belongs to dataset, and is uniquely identified by path with the dataset. 
+</p>
+
+### dataset path
+asset path is a string that refers to an asset. 
+
+Format 1: name:major_version:minor_version:path. For example, "tradings:1.0:1:/2020-10-20" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1 and path of the asset is "/2020-10-20".
+
+Format 2: name:major_version:minor_version:path:revision. For example, "tradings:1.0:1:/2020-10-20:0" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1, path of the asset is "/2020-10-20" and revision is 0.
+
 ## Data Application
 ## Pipeline
 ## Execution

@@ -169,4 +169,20 @@ Other attributes:
     <td><b>Context</b></td>
     <td>The context for the execution generated. It is a JSON string as jinja template, <code>due</code> is a <code>datetime</code> variable you can use as template context</td>
 </tr>
+<tr>
+    <td><b>Author</b></td>
+    <td>The owner of the scheduler</td>
+</tr>
+<tr>
+    <td><b>Interval</b></td>
+    <td>Specify the frequency of the scheduler. You need to specify interval and unit.</td>
+</tr>
+<tr>
+    <td><b>Start</b></td>
+    <td>The first due for the scheduler.</td>
+</tr>
+<tr>
+    <td><b>End</b></td>
+    <td>The due must before "End" time, if End is missing, then the restriction for due is removed.</td>
+</tr>
 </table>

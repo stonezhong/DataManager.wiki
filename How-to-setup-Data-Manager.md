@@ -152,3 +152,11 @@ cd server
 ```
 
 # Step 5: Deploy
+
+You can run the following:
+```
+source ~/.venvs/mordor/bin/activate
+mordor -a stage -p dm --stage prod  --update-venv T
+```
+
+In the future, you normally can do `mordor -a stage -p dm --stage prod  --update-venv F` for subsequent deployment unless you change the package dependency.

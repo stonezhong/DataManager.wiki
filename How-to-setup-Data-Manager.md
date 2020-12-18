@@ -1,6 +1,6 @@
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
 * [Step 2: config ssh](#Step-1-config-ssh)
-* [Step 3: Initialize Mordor]
+* [Step 3: Initialize Mordor](#Step-3-Initialize-Mordor)
 
 # Step 1: create a docker container
 

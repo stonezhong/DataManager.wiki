@@ -314,3 +314,4 @@ In order for successful deployment, you need to have the following files in `~/m
 ```
 
 # Step 6: Target initialization after first deployment
+* First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow

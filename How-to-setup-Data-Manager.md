@@ -8,7 +8,7 @@
     * [Step 6.1: Initialize django database](#step-61-initialize-django-database)
     * [Step 6.2: Start data manager server and scheduler](#step-62-start-data-manager-server-and-scheduler)
     * [Step 6.3: Setup airflow](#step-63-setup-airflow)
-    * [Step 6.4: Test your setup](#)
+    * [Step 6.4: Test your setup](#step-64-test-your-setup)
 
 
 # Before you setup Data Manager

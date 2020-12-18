@@ -34,6 +34,14 @@ docker stop dmdemo
 docker start dmdemo
 ```
 
+Then, let's set root password:
+```
+docker exec -it dmdemo bash
+passwd
+New password: <Enter your root password here>
+CTRL-D
+```
+
 # step 2: config ssh
 The purpose is, from your dev box, you should be able to ssh to the target machine (here is dmdemo) without entering password.
 
@@ -50,13 +58,6 @@ Host dmdemo
     ProxyCommand ssh gw -W dmdemo:22
 ```
 
-Then, let's set root password:
-```
-docker exec -it dmdemo bash
-passwd
-New password: <Enter your root password here>
-CTRL-D
-```
 
 Then do `ssh dmdemo`, you will be prompted for password.
 

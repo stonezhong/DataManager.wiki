@@ -314,4 +314,9 @@ In order for successful deployment, you need to have the following files in `~/m
 ```
 
 # Step 6: Target initialization after first deployment
+## Step 6.1: Initialize django database
+First, create database for data-manager using MySQL client (I am using MySQL workbench)
+```bash
+CREATE SCHEMA `dm-prod` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
+```
 * First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow

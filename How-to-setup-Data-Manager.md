@@ -127,3 +127,18 @@ file: ~/.mordor/config.json:
 Now, run `mordor -a init-host --host-name dmdemo` to initialize the host `dmdemo` for mordor.
 
 # Step 4: Build
+Assuming your devbox has python3 and node 8.x.
+
+First, let checkout the source code, 
+```
+git clone https://github.com/stonezhong/DataManager.git
+```
+
+Then, let's create a python virtual environment:
+```
+mkdir ~/.venvs/dmbuild
+python3 -m venv ~/.venvs/dmbuild
+source ~/.venvs/dmbuild/bin/activate
+pip install pip setuptools --upgrade
+pip install libsass==0.20.1
+```

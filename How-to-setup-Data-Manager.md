@@ -160,3 +160,15 @@ mordor -a stage -p dm --stage prod  --update-venv T
 ```
 
 In the future, you normally can do `mordor -a stage -p dm --stage prod  --update-venv F` for subsequent deployment unless you change the package dependency.
+
+In order for successful deployment, you need to have the following files in `~/mordor/configs/dm/prod` directory:
+
+`db.json`
+```
+{
+    "server":   "mysql1",
+    "username": "stonezhong",
+    "password": "xyz",
+    "db_name":  "dm-prod"
+}
+```

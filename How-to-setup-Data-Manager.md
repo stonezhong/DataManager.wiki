@@ -403,7 +403,9 @@ ssh -L 8888:localhost:8888 dmdemo
 # Step 7: build and deploy data applications
 See [How to build and deploy data applications](How-to-build-and-deploy-data-applications) for details.
 
-# Step 8: (optional) config nginx
+# Step 8: (optional) config nginx for reverse proxy
+The purpose is, we can access data manager from internet with http://demo2.dmbricks.com/, port forwarding on router is needed as well.
+
 ```
 http {
 ...

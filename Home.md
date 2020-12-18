@@ -10,6 +10,8 @@
 * Howtos
     * [How to setup Data Manager](How-to-setup-Data-Manager)
     * [How to setup airflow](How-to-setup-airflow)
+    * [How to build and deploy data applications](How-to-build-and-deploy-data-applications)
+
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)
 * [Debug JavaScript](Debug-JavaScript)
 * [How to get free SSL certificate](How-to-get-free-SSL-certificate)

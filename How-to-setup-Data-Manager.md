@@ -7,6 +7,7 @@
 * [Step 6: Target initialization after first deployment](#Step-6-Target-initialization-after-first-deployment)
     * [Step 6.1: Initialize django database](#step-61-initialize-django-database)
     * [Step 6.2: Start data manager server and scheduler](#step-62-start-data-manager-server-and-scheduler)
+    * [Step 6.3: Setup airflow](#)
 
 
 # Before you setup Data Manager

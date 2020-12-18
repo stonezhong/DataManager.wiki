@@ -101,7 +101,8 @@ Mordor requires you to have the following directory structure on your dev box:
             + dm/prod
 ```
 
-file: ~/.mordor/config.json:
+here is my `~/.mordor/config.json` file, note, `/home/stonezhong/DATA_DISK/projects/DataManager` is the directory where I checkout the source code from git repo.
+
 ```
 {
     "hosts": {

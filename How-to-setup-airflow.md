@@ -5,6 +5,7 @@
 * [config airflow](#config-airflow)
     * [Change airflow.cfg](#Change-airflowcfg)
 * [Start and Stop](#Start-and-Stop)
+* [Test the web access](#Test-the-web-access)
 * [Create DAG folder](#Create-DAG-folder)
 * [Setup Configs](#Setup-Configs)
 

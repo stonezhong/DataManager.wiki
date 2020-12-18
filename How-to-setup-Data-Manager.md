@@ -82,3 +82,16 @@ pip install mordor
 # in the future, you can enter this virtual environment by "source ~/.venvs/mordor/bin/activate"
 ```
 
+Mordor requires you to have the following directory structure on your dev box:
+```
+~/mordor
+    |
+    +-- config.json
+    |
+    +-- configs
+            |
+            + dm/beta
+```
+
+file: ~/.mordor/config.json:
+

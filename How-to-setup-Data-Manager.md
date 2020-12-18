@@ -402,3 +402,5 @@ ssh -L 8888:localhost:8888 dmdemo
 
 # Step 7: build and deploy data applications
 See [How to build and deploy data applications](How-to-build-and-deploy-data-applications) for details.
+
+# Step 8: (optional) config nginx

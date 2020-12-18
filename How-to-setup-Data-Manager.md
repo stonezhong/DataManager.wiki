@@ -445,7 +445,7 @@ Steps for creating "Import Trading Data" app:
 * Click "Create" button
 * Set name to "Import Trading Data"
 * Set team to "tradings"
-* Set description to "System Application for Executing SQL statements"
+* Set description to "Generate fake trading data daily."
 * Set location to "hdfs:////etl-prod/apps/generate_trading_samples/1.0.0.0"
 
 

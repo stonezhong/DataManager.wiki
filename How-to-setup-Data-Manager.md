@@ -10,6 +10,7 @@
     * [Step 6.3: Setup airflow](#step-63-setup-airflow)
     * [Step 6.4: Test your setup](#step-64-test-your-setup)
 
+# Home Environment Brief
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

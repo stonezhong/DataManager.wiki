@@ -58,7 +58,7 @@ CTRL-D
 ```
 
 # step 2: config ssh
-The purpose is, from your dev box, you should be able to ssh to the target machine (here is dmdemo) without entering password.
+The purpose is, from your devbox, you should be able to ssh to the target machine (here is dmdemo) without entering password.
 
 Since the devbox has no direct access to the docker swarm network, it has to go through a gatwway, so I have the following setting in my `~/.ssh/config` file:
 ```
@@ -105,7 +105,7 @@ pip install mordor
 # in the future, you can enter this virtual environment by "source ~/.venvs/mordor/bin/activate"
 ```
 
-Mordor requires you to have the following directory structure on your dev box:
+Mordor requires you to have the following directory structure on your devbox:
 ```
 ~/mordor
     |

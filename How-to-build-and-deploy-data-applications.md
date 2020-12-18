@@ -65,3 +65,10 @@ hdfs dfs -mkdir /etl-prod/runs
 
 * I have a livy username `root` with password `changeme`
 * nginx is proxying livy at port 60008 (on host 10.0.0.18)
+
+# Step 5: build
+```
+cd data-apps
+source ~/.venvs/build-data-apps/bin/activate
+./build_all.sh
+```

@@ -62,3 +62,6 @@ hdfs dfs -mkdir /etl-prod
 hdfs dfs -mkdir /etl-prod/apps
 hdfs dfs -mkdir /etl-prod/runs
 ```
+
+* I have a livy username `root` with password `changeme`
+* nginx is proxying livy at port 60008 (on host 10.0.0.18)

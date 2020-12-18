@@ -40,6 +40,7 @@ docker start dmdemo
 
 Install some yum packages:
 ```
+docker exec -it dmdemo bash
 yum install tmux mysql-devel
 ```
 

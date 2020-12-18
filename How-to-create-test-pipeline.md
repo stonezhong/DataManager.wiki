@@ -62,3 +62,6 @@ Test pipeline "import-trading-data"
 * Step 3: set name to `test-import-trading-data`
 * Step 4: set Category to `daily-trading`
 * Step 5: set context to `{"dt": "2020-12-15"}`
+* Step 6: unpause the "import-trading-data" pipeline
+* Step 7: attach the "import-trading-data" pipeline
+

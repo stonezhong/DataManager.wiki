@@ -12,6 +12,7 @@
     * [Step 6.3: Setup airflow](#step-63-setup-airflow)
     * [Step 6.4: Test your setup](#step-64-test-your-setup)
 * [Step 7: build and deploy data applications](#Step-7-build-and-deploy-data-applications)
+* [Step 8: (optional) config nginx for reverse proxy](#Step-8-optional-config-nginx-for-reverse-proxy)
 
 # Home Environment Brief
 

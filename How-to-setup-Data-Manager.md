@@ -12,7 +12,23 @@
     * [Step 6.4: Test your setup](#step-64-test-your-setup)
 
 # Home Environment Brief
+
+This document discuss the Data Manager setup in my home environment. You can take some minor change to let the setup to fit your environment.
+
 ![Home dev environment](https://raw.githubusercontent.com/stonezhong/DataManager/master/docs/images/home-setup.png)
+
+Highlights:
+* All my test software is installed in a docker swarm environment
+* devbox has no direct access to the docker swarm overlay network, but it can:
+    * There is a docker container called "gw" in the docker swarm cluster, the ssh port is mapped to port 60000 of the host, so you can ssh to gw directly
+```
+Host gw
+    HostName 10.0.0.18
+    Port 60000
+    User root
+    IdentityFile /mnt/DATA_DISK/ssh/keys/local/home
+
+```
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

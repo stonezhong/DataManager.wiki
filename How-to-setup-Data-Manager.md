@@ -423,3 +423,18 @@ http {
         }
     }
 ```
+# Step 9: register Data Applications
+* You must register `Execute SQL` since it is required by system
+* You can register `Import Trading Data` app if you want to play around with it.
+
+Steps:
+* First, login to http://demo2.dmbricks.com/ with the username you created
+* click the "Applications" menu
+* Click "Create" button
+* Set name to "Execute SQL"
+* Set team to "admins"
+* Set description to "System Application for Executing SQL statements"
+* Set location to "hdfs:///etl-prod/apps/execute_sql/1.0.0.0"
+Click "Save Changes" button, then go to MySQL client, find it in "main_application" table, and set "sys_app_id" to 1
+
+

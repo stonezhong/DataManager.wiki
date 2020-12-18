@@ -347,5 +347,5 @@ eae dm
 ./scheduler.py
 ```
 
-## Setup airflow
+## Step 6.3: Setup airflow
 * First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow

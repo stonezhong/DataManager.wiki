@@ -13,22 +13,17 @@
 
 # Home Environment Brief
 
-This document discuss the Data Manager setup in my home environment. You can take some minor change to let the setup to fit your environment.
+This document discuss the Data Manager setup in my home environment. You can take some minor changes to let the setup fits your environment.
 
 ![Home dev environment](https://raw.githubusercontent.com/stonezhong/DataManager/master/docs/images/home-setup.png)
 
 Highlights:
 * All my test software is installed in a docker swarm environment
-* devbox has no direct access to the docker swarm overlay network, but it can:
-    * There is a docker container called "gw" in the docker swarm cluster, the ssh port is mapped to port 60000 of the host, so you can ssh to gw directly
-```
-Host gw
-    HostName 10.0.0.18
-    Port 60000
-    User root
-    IdentityFile /mnt/DATA_DISK/ssh/keys/local/home
+* A container "gw" acting as "ssh jumper", so you can ssh to container inside the docker swarm overlay network
+* nginx is also installed in "gw", service inside the docker swarm overlay network can be exposed through it
+* I can config the router for "port forwarding" to expose service at home
+* My DSL modem has static IP address, the IP address has been registered at domain name "demo.dmbricks.com"
 
-```
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

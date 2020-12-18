@@ -52,7 +52,7 @@ CTRL-D
 
 Then do `ssh dmdemo`, you will be prompted for password.
 
-Then let do:
+Now let's copy the ssh key to it:
 ```
-
+ssh-copy-id -i /mnt/DATA_DISK/ssh/keys/local/home dmdemo
 ```

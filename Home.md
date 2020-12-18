@@ -8,6 +8,7 @@
 
 # Developers documents
 * Howtos
+    * [How to setup Data Manager](How-to-setup-Data-Manager)
     * [How to setup airflow](How-to-setup-airflow)
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)
 * [Debug JavaScript](Debug-JavaScript)

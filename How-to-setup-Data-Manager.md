@@ -328,5 +328,10 @@ python manage.py makemigrations main
 python manage.py migrate main
 ```
 
+Then create admin user for data manager:
+```bash
+python manage.py createsuperuser --email stone.zhong@gmail.com --username stonezhong
+```
+
 ## Setup airflow
 * First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow

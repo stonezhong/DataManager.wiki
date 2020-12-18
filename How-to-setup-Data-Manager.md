@@ -1,8 +1,11 @@
+* [Before you setup Data Manager](#Before-you-setup-Data-Manager)
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
 * [Step 2: config ssh](#step-2-config-ssh)
 * [Step 3: Initialize Mordor](#Step-3-Initialize-Mordor)
 * [Step 4: Build](#Step-4-Build)
 * [Step 5: Deploy](#Step-5-Deploy)
+
+# Before you setup Data Manager
 
 # Step 1: create a docker container
 

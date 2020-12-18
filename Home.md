@@ -11,6 +11,7 @@
     * [How to setup Data Manager](How-to-setup-Data-Manager)
     * [How to setup airflow](How-to-setup-airflow)
     * [How to build and deploy data applications](How-to-build-and-deploy-data-applications)
+    * [How to create test pipeline](How-to-create-test-pipeline)
 
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)
 * [Debug JavaScript](Debug-JavaScript)

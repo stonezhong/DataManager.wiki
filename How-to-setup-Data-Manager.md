@@ -319,4 +319,14 @@ First, create database for data-manager using MySQL client (I am using MySQL wor
 ```bash
 CREATE SCHEMA `dm-prod` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
 ```
+
+Now ssh to dmdemo, and do the following
+```bash
+eae dm
+python manage.py migrate
+python manage.py makemigrations main
+python manage.py migrate main
+```
+
+## Setup airflow
 * First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow

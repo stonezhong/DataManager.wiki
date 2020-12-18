@@ -39,7 +39,7 @@ Host gw
 
 Host dmdemo
     User root
-    ProxyCommand ssh gw -W dmhost:22
+    ProxyCommand ssh gw -W dmdemo:22
 ```
 
 Then, let's set root password:
@@ -48,4 +48,11 @@ docker exec -it dmdemo bash
 passwd
 New password: <Enter your root password here>
 CTRL-D
+```
+
+Then do `ssh dmdemo`, you will be prompted for password.
+
+Then let do:
+```
+
 ```

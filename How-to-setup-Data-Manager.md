@@ -161,7 +161,7 @@ mordor -a stage -p dm --stage prod  --update-venv T
 
 In the future, you normally can do `mordor -a stage -p dm --stage prod  --update-venv F` for subsequent deployment unless you change the package dependency.
 
-In order for successful deployment, you need to have the following files in `~/mordor/configs/dm/prod` directory:
+In order for successful deployment, you need to have the following files in `~/mordor/configs/dm/prod` directory, you should change the content based on your need:
 
 `db.json`
 ```
@@ -171,4 +171,48 @@ In order for successful deployment, you need to have the following files in `~/m
     "password": "xyz",
     "db_name":  "dm-prod"
 }
+```
+
+`django.json`:
+```
+{
+    "log_config": {
+        "version": 1,
+        "disable_existing_loggers": false,
+        "formatters": {
+            "standard": {
+                "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+            }
+        },
+        "handlers": {
+            "fileHandler": {
+                "class": "logging.handlers.TimedRotatingFileHandler",
+                "level": "DEBUG",
+                "formatter": "standard",
+                "filename": "{{ log_dir }}/web.log",
+                "interval": 1,
+                "when": "midnight",
+                "backupCount": 7
+            }
+        },
+        "loggers": {
+            "": {
+                "handlers": ["fileHandler"],
+                "level":    "DEBUG",
+                "propagate": true
+            },
+            "django": {
+                "handlers": ["fileHandler"],
+                "level"   : "DEBUG",
+                "propagate": true
+            }
+        }
+    },
+    "SECRET_KEY": "zoz#m&pm!t#0e4+%es_x!2n6(af6sh+@pt2gr03#n!=1%on*^g",
+    "ALLOW_ANONYMOUS_READ": true,
+    "airflow": {
+        "base_url": "https://demo.dmbricks.com/airflow"
+    }
+}
+
 ```

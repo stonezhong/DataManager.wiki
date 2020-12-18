@@ -53,3 +53,12 @@ import-trading-data-nyse --> create-view
 import-trading-data-nyse --> create-view
 create-view --> end
 ```
+
+# Step 3
+Test pipeline "import-trading-data"
+
+* Step 1: click menu "Executions"
+* Step 2: click "Create"
+* Step 3: set name to `test-import-trading-data`
+* Step 4: set Category to `daily-trading`
+* Step 5: set context to `{"dt": "2020-12-15"}`

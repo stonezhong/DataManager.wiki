@@ -304,4 +304,4 @@ In order for successful deployment, you need to have the following files in `~/m
 }
 ```
 
-Step 6: Target initialization after first deployment
+# Step 6: Target initialization after first deployment

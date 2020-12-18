@@ -1,5 +1,6 @@
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
 * [Step 2: config ssh](#Step-1-config-ssh)
+* [Step 3: Initialize Mordor]
 
 # Step 1: create a docker container
 
@@ -65,3 +66,19 @@ Host dmdemo
     IdentityFile /mnt/DATA_DISK/ssh/keys/local/home
 ```
 Then you should be able to ssh to it without password as root.
+
+# Step 3: Initialize Mordor
+
+We use [mordor](https://github.com/stonezhong/mordor) as our deployment tool.
+on dev machine, first, create a virtual environment
+
+```
+mkdir ~/.venvs/mordor
+python3 -m venv ~/.venvs/mordor
+source ~/.venvs/mordor/bin/activate
+pip install pip setuptools --upgrade
+pip install mordor
+
+# in the future, you can enter this virtual environment by "source ~/.venvs/mordor/bin/activate"
+```
+

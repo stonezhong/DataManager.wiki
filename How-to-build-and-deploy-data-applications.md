@@ -1,5 +1,8 @@
 * [Step 1: config ssh on devbox](#Step-1-config-ssh-on-devbox)
 * [Step 2: checkout DataManager from github](#Step-2-checkout-DataManager-from-github)
+* [Step 3: Create a virtual environment on devbox](#Step-3-Create-a-virtual-environment-on-devbox)
+* [Step 4: config](#Step-4-config)
+* [Step 5: build and deploy](#Step-5-build-and-deploy)
 
 # Step 1: config ssh on devbox
 Apache Spark setup is normal. You need to pick one spark node to act as "bridge", you need to config your `~/.ssh/config` to make sure you can ssh to the `bridge` without password from your devbox.
@@ -20,7 +23,8 @@ pip install wheel
 pip install spark-etl
 ```
 
-# Step 4: Create a configuration file at data-apps/config.json, here is what I have as an example:
+# Step 4: config
+Create a configuration file at data-apps/config.json, here is what I have as an example:
 ```
 {
     "deployer": {
@@ -66,14 +70,9 @@ hdfs dfs -mkdir /etl-prod/runs
 * I have a livy username `root` with password `changeme`
 * nginx is proxying livy at port 60008 (on host 10.0.0.18)
 
-# Step 5: build
+# Step 5: build and deploy
 ```
 cd data-apps
 source ~/.venvs/build-data-apps/bin/activate
 ./build_all.sh
-```
-
-# Step 6: deploy
-```
-
 ```

@@ -51,15 +51,26 @@ sql_alchemy_conn = mysql://<MySQLUsername>:<MySQLPassword>@<MySQLHostName>:3306/
 executor = LocalExecutor
 load_examples = False
 dags_are_paused_at_creation = False
-auth_backend = airflow.api.auth.backend.default
 min_file_process_interval = 30
 dag_dir_list_interval = 30
+
+[api]
+auth_backend = airflow.api.auth.backend.default
+
+[webserver]
+rbac = True
 ```
 
 ## Initialize airflow db
 Create db using SQL client: (I am using MySQL Workbench)
 ```
 CREATE SCHEMA `<airflow_db_name>` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin ;
+```
+
+## Create first airflow user
+```bash
+# This create an admin user called mycat, with password foobar, change it to your own username and password
+airflow create_user -r Admin -u mycat -e stonezhong@hotmail.com -f Stone -l Zhong -p foobar
 ```
 
 ```bash

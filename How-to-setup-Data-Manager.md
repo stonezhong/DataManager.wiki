@@ -335,5 +335,16 @@ Then create admin user for data manager:
 python manage.py createsuperuser --email stone.zhong@gmail.com --username stonezhong
 ```
 
+## 6.2: Start data manager server and scheduler
+```
+# You can create a tmux session
+eae dm
+python manage.py runserver 0.0.0.0:8888
+
+# You can do it in another tmux session
+eae dm
+./scheduler.py
+```
+
 ## Setup airflow
 * First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow

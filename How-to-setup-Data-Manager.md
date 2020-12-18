@@ -35,7 +35,7 @@ docker start dmdemo
 ```
 
 # step 2: config ssh
-The purpose is, from your dev box, you do not need enter password to connect to the container via ssh.
+The purpose is, from your dev box, you should be able to ssh to the target machine (here is dmdemo) without entering password.
 
 Since the devbox has no direct access to the docker swarm network, it has to go through a gatwway, so I have
 ```

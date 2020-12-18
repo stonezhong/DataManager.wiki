@@ -94,4 +94,31 @@ Mordor requires you to have the following directory structure on your dev box:
 ```
 
 file: ~/.mordor/config.json:
+```
+{
+    "hosts": {
+        "dmdemo": {
+            "ssh_host"  : "dmdemo",
+            "env_home"  : "/root/mordor",
+            "virtualenv": "/usr/bin/virtualenv",
+            "python3"   : "/usr/bin/python3"
+        }
+    },
+    "applications": {
+        "dm_prod": {
+            "stage"       : "prod",
+            "name"        : "dm",
+            "home_dir"    : "/home/stonezhong/DATA_DISK/projects/DataManager/server",
+            "deploy_to"   : [ "dmdemo" ],
+            "use_python3" : true,
+            "config"      : {
+                "db.json": "copy",
+                "django.json": "copy",
+                "scheduler.json": "copy",
+                "logging.json": "copy"
+            }
+        }
+    }
+}
 
+```

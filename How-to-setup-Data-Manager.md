@@ -1,4 +1,4 @@
-* [Step 1: create a docker container](Step-1-create-a-docker-container)
+* [Step 1: create a docker container](#Step-1-create-a-docker-container)
 
 # Step 1: create a docker container
 

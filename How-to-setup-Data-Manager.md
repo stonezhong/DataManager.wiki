@@ -424,6 +424,14 @@ http {
         }
     }
 ```
+
+You also need to update airflow.cfg, so airflow know the base_url is changed. (you need to restart airflow scheduler and airflow web ui)
+```
+[webserver]
+base_url = http://demo2.dmbricks.com/airflow
+
+```
+
 # Step 9: register Data Applications
 * You must register `Execute SQL` since it is required by system
 * You can register `Import Trading Data` app if you want to play around with it.

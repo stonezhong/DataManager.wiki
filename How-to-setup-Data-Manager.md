@@ -98,7 +98,7 @@ Mordor requires you to have the following directory structure on your dev box:
     |
     +-- configs
             |
-            + dm/beta
+            + dm/prod
 ```
 
 file: ~/.mordor/config.json:

@@ -8,6 +8,7 @@
     * [Step 6.1: Initialize django database](#step-61-initialize-django-database)
     * [Step 6.2: Start data manager server and scheduler](#step-62-start-data-manager-server-and-scheduler)
     * [Step 6.3: Setup airflow](#step-63-setup-airflow)
+    * [Step 6.4: Setup airflow](#)
 
 
 # Before you setup Data Manager
@@ -348,5 +349,12 @@ eae dm
 ./scheduler.py
 ```
 
-## Step 6.3: Setup airflow
+## Step 6.4: Setup airflow
 * First, you need to install airflow on the target, please follow the instruction at [How to setup airflow](How-to-setup-airflow) to install airflow
+
+## Test your setup
+```
+ssh -L 8888:localhost:8888 dmdemo
+
+# then open a browser and access http://localhost:8888/explorer/
+```

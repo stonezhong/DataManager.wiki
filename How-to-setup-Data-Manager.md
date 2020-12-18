@@ -142,3 +142,10 @@ source ~/.venvs/dmbuild/bin/activate
 pip install pip setuptools --upgrade
 pip install libsass==0.20.1
 ```
+
+To build, you can:
+```
+source ~/.venvs/dmbuild/bin/activate
+cd server
+./build.sh
+```

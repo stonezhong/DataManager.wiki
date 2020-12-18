@@ -29,6 +29,7 @@ Highlights:
 * My DSL modem has static IP address, the IP address has been registered with the following domain name:
 
     `demo.dmbricks.com`
+    `demo2.dmbricks.com`
 
 ## Spark Cluster
 I have Apache Spark cluster installed. Here are the highlights:
@@ -274,7 +275,7 @@ In order for successful deployment, you need to have the following files in `~/m
     "SECRET_KEY": "zoz#m&pm!t#0e4+%es_x!2n6(af6sh+@pt2gr03#n!=1%on*^g",
     "ALLOW_ANONYMOUS_READ": true,
     "airflow": {
-        "base_url": "https://demo.dmbricks.com/airflow"
+        "base_url": "http://demo2.dmbricks.com/airflow"
     }
 }
 

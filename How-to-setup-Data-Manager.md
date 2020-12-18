@@ -87,6 +87,14 @@ New password: <Enter your root password here>
 CTRL-D
 ```
 
+update `~/.ssh/config` on dmdemo so you can ssh to the apache spark bridge host without password, here is what I have:
+```
+Host spnode1
+    HostName spnode1
+    User root
+    IdentityFile ~/.ssh/home
+```
+
 # step 2: config ssh
 The purpose is, from your devbox, you should be able to ssh to the target machine (here is dmdemo) without entering password.
 

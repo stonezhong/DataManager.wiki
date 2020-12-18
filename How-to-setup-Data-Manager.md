@@ -17,4 +17,5 @@ docker run \
 Now let's update the OS:
 ```
 docker exec -it dmdemo bash
+yum update
 ```

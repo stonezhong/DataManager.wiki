@@ -10,3 +10,12 @@ Apache Spark setup is normal. You need to pick one spark node to act as "bridge"
 git clone https://github.com/stonezhong/DataManager.git
 ```
 
+# Step 3: Create a virtual environment on devbox
+```
+mkdir -p ~/.venvs/build-data-apps
+python3 -m venv ~/.venvs/build-data-apps
+source ~/.venvs/build-data-apps/bin/activate
+pip install pip setuptools --upgrade
+pip install wheel
+pip install spark-etl
+```

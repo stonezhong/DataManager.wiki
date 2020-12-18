@@ -57,6 +57,11 @@ dag_dir_list_interval = 30
 ```
 
 ## Initialize airflow db
+Create db using SQL client: (I am using MySQL Workbench)
+```
+CREATE SCHEMA `<airflow_db_name>` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin ;
+```
+
 ```bash
 source ~/.venvs/airflow/bin/activate
 airflow initdb

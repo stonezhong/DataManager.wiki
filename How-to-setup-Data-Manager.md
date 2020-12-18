@@ -14,3 +14,7 @@ docker run \
     -v /mnt/DATA_DISK/docker/containers/dmdemo:/mnt/DATA_DISK \
     stonezhong/centos_python3
 ```
+Now let's update the OS:
+```
+docker exec -it dmdemo bash
+```

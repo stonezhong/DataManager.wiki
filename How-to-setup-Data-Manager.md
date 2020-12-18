@@ -1,6 +1,7 @@
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
 * [Step 2: config ssh](#step-2-config-ssh)
 * [Step 3: Initialize Mordor](#Step-3-Initialize-Mordor)
+* [Step 4: Build])(#Step-4-Build)
 
 # Step 1: create a docker container
 
@@ -125,3 +126,4 @@ file: ~/.mordor/config.json:
 
 Now, run `mordor -a init-host --host-name dmdemo` to initialize the host `dmdemo` for mordor.
 
+# Step 4: Build

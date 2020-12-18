@@ -4,6 +4,7 @@
 * [Step 3: Initialize Mordor](#Step-3-Initialize-Mordor)
 * [Step 4: Build](#Step-4-Build)
 * [Step 5: Deploy](#Step-5-Deploy)
+* [Step 6: Target initialization after first deployment](#Step-6-Target-initialization-after-first-deployment)
 
 # Before you setup Data Manager
 * You MUST have a devbox that have python3 and node 8.x installed. I personally uses Ubuntu 18.04 as my devbox.

@@ -22,7 +22,9 @@ Highlights:
 * A container "gw" acting as "ssh jumper", so you can ssh to container inside the docker swarm overlay network
 * nginx is installed in "gw", service inside the docker swarm overlay network can be exposed through it
 * I can config the router for "port forwarding" to expose service at home
-* My DSL modem has static IP address, the IP address has been registered at domain name "demo.dmbricks.com"
+* My DSL modem has static IP address, the IP address has been registered with the following domain name:
+
+    `demo.dmbricks.com`
 
 
 # Before you setup Data Manager

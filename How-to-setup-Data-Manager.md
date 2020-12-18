@@ -6,6 +6,9 @@
 * [Step 5: Deploy](#Step-5-Deploy)
 
 # Before you setup Data Manager
+* You MUST have a devbox that have python3 and node 8.x installed. I personally uses Ubuntu 18.04 as my devbox.
+* You MUST have a MySQL instance setup, data manager and airflow will use your MySQL instance to store the metadata.
+
 
 # Step 1: create a docker container
 

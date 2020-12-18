@@ -41,3 +41,15 @@ In "Tasks" tab:
     }
 }
 ```
+* Create task `end`
+    * name is `end`
+    * type is `Dummy`
+
+Set dependency, so we have
+```
+begin --> import-trading-data-nasdaq
+begin --> import-trading-data-nyse
+import-trading-data-nyse --> create-view
+import-trading-data-nyse --> create-view
+create-view --> end
+```

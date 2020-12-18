@@ -15,7 +15,6 @@
 ```bash
 # lab04 is my docker host machine name
 # home is a docker swarm overlay network
-# It gives the container a big disk mounted at /mnt/DATA_DISK
 
 ssh lab04
 docker run \

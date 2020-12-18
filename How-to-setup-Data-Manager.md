@@ -17,7 +17,7 @@
     * I have Python 3.6.9
     * I have node v10.16.3
 * You MUST have a MySQL instance setup, data manager and airflow will use your MySQL instance to store the metadata.
-
+* You need to have a MySQL client, I am using MySQL Workbench as client.
 
 # Step 1: create a docker container
 

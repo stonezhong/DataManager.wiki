@@ -56,3 +56,12 @@ Now let's copy the ssh key to it:
 ```
 ssh-copy-id -i /mnt/DATA_DISK/ssh/keys/local/home dmdemo
 ```
+
+Then update the ~/.ssh/config, change the dmdemo entry to:
+```
+Host dmdemo
+    User root
+    ProxyCommand ssh gw -W dmdemo:22
+    IdentityFile /mnt/DATA_DISK/ssh/keys/local/home
+```
+Then you should be able to ssh to it without password as root.

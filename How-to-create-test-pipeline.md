@@ -17,4 +17,27 @@ In "Tasks" tab:
     * type is `Application`
     * Select "Import Trading Data" application
     * set arguments to `{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///data"}`
-
+* create task `import-trading-data-nyse`
+    * name is `import-trading-data-nyse`
+    * type is `Application`
+    * Select "Import Trading Data" application
+    * set arguments to `{"action": "import-data", "market": "NYSE", "data_root":"hdfs:///data"}`
+* create task `create-view`
+    * name is `create-view`
+    * type is `Application`
+    * Select "Import Trading Data" application
+    * set arguments to below
+```
+{
+    "action": "create-view", 
+    "loader": {
+        "name": "union",
+        "args": {
+            "dsi_paths": [
+                "{{xcom['import-trading-data-nasdaq'].dsi_path}}",
+                "{{xcom['import-trading-data-nyse'].dsi_path}}"
+            ]
+        }
+    }
+}
+```

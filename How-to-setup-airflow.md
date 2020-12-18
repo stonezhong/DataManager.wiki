@@ -86,6 +86,12 @@ airflow scheduler -D
 airflow webserver -D -p 8080
 ```
 
+# Test the web access
+```bash
+ssh -L 8080:localhost:8080 dmdemo
+# then open a browser, access http://localhost:8080/ and see if it works, you will be prompted for username and password
+```
+
 # Create DAG folder
 ```bash
 mkdir $AIRFLOW_HOME/dags

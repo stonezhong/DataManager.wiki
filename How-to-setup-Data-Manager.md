@@ -11,6 +11,7 @@
     * [Step 6.4: Test your setup](#step-64-test-your-setup)
 
 # Home Environment Brief
+![Home dev environment](https://raw.githubusercontent.com/stonezhong/DataManager/master/docs/images/home-setup.png)
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

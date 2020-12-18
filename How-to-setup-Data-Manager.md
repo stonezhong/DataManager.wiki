@@ -428,7 +428,7 @@ http {
 * You must register `Execute SQL` since it is required by system
 * You can register `Import Trading Data` app if you want to play around with it.
 
-Steps:
+Steps for creating "Execute SQL" app:
 * First, login to http://demo2.dmbricks.com/ with the username you created
 * click the "Applications" menu
 * Click "Create" button
@@ -437,5 +437,16 @@ Steps:
 * Set description to "System Application for Executing SQL statements"
 * Set location to "hdfs:///etl-prod/apps/execute_sql/1.0.0.0"
 Click "Save Changes" button, then go to MySQL client, find it in "main_application" table, and set "sys_app_id" to 1
+
+
+Steps for creating "Import Trading Data" app:
+* First, login to http://demo2.dmbricks.com/ with the username you created
+* click the "Applications" menu
+* Click "Create" button
+* Set name to "Import Trading Data"
+* Set team to "tradings"
+* Set description to "System Application for Executing SQL statements"
+* Set location to "hdfs:////etl-prod/apps/generate_trading_samples/1.0.0.0"
+
 
 

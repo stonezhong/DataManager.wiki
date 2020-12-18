@@ -99,7 +99,7 @@ file: ~/.mordor/config.json:
     "hosts": {
         "dmdemo": {
             "ssh_host"  : "dmdemo",
-            "env_home"  : "/root/mordor",
+            "env_home"  : "/mnt/DATA_DISK/mordor",
             "virtualenv": "/usr/bin/virtualenv",
             "python3"   : "/usr/bin/python3"
         }

@@ -100,6 +100,7 @@ mkdir ~/.venvs/mordor
 python3 -m venv ~/.venvs/mordor
 source ~/.venvs/mordor/bin/activate
 pip install pip setuptools --upgrade
+pip install wheel
 pip install mordor
 
 # in the future, you can enter this virtual environment by "source ~/.venvs/mordor/bin/activate"
@@ -161,6 +162,7 @@ mkdir ~/.venvs/dmbuild
 python3 -m venv ~/.venvs/dmbuild
 source ~/.venvs/dmbuild/bin/activate
 pip install pip setuptools --upgrade
+pip install wheel
 pip install libsass==0.20.1
 ```
 

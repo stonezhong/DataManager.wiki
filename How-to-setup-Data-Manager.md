@@ -1,4 +1,4 @@
-Step 1: create a docker container
+# Step 1: create a docker container
 
 ```bash
 # lab03 is my docker host machine name

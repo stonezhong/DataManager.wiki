@@ -1,4 +1,5 @@
 * [Home Environment Brief](#Home-Environment-Brief)
+    * [Spark Cluster](#Spark-Cluster)
 * [Before you setup Data Manager](#Before-you-setup-Data-Manager)
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
 * [Step 2: config ssh](#step-2-config-ssh)

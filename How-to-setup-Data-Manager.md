@@ -1,7 +1,8 @@
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
 * [Step 2: config ssh](#step-2-config-ssh)
 * [Step 3: Initialize Mordor](#Step-3-Initialize-Mordor)
-* [Step 4: Build]](#Step-4-Build)
+* [Step 4: Build](#Step-4-Build)
+* [Step 5: Deploy](#Step-5-Deploy)
 
 # Step 1: create a docker container
 
@@ -149,3 +150,5 @@ source ~/.venvs/dmbuild/bin/activate
 cd server
 ./build.sh
 ```
+
+# Step 5: Deploy

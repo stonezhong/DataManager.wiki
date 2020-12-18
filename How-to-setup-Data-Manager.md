@@ -18,4 +18,7 @@ Now let's update the OS:
 ```
 docker exec -it dmdemo bash
 yum update
+^D
+docker stop dmhost
+docker start dmhost
 ```

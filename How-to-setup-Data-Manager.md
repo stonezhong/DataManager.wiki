@@ -41,7 +41,7 @@ docker start dmdemo
 Install some yum packages:
 ```
 docker exec -it dmdemo bash
-yum install tmux mysql-devel
+yum install tmux mysql-devel graphviz
 ```
 
 Then, let's set root password:

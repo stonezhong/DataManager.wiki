@@ -1,10 +1,10 @@
 # Step 1: create a docker container
 
 ```bash
-# lab03 is my docker host machine name
+# lab04 is my docker host machine name
 # home is a docker swarm overlay network
 
-ssh lab03
+ssh lab04
 docker run \
     --privileged -d \
     -h dmdemo \

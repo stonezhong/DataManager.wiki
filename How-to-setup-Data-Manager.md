@@ -108,7 +108,7 @@ pip install mordor
 
 Mordor requires you to have the following directory structure on your devbox:
 ```
-~/mordor
+~/.mordor
     |
     +-- config.json
     |

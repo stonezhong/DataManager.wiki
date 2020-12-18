@@ -72,3 +72,8 @@ cd data-apps
 source ~/.venvs/build-data-apps/bin/activate
 ./build_all.sh
 ```
+
+# Step 6: deploy
+```
+
+```

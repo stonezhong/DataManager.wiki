@@ -5,6 +5,8 @@
 * [Step 4: Build](#Step-4-Build)
 * [Step 5: Deploy](#Step-5-Deploy)
 * [Step 6: Target initialization after first deployment](#Step-6-Target-initialization-after-first-deployment)
+    * [Step 6.1: Initialize django database](Step-6-1-Initialize-django-database)
+
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

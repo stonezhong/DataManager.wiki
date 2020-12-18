@@ -41,7 +41,7 @@ pip install spark-etl
                 "password": "changeme",
                 "bridge": "spnode1",
                 "stage_dir": "/root/.stage",
-                "run_dir": "hdfs:///etl/runs"
+                "run_dir": "hdfs:///etl-prod/runs"
             }
         ]
     },
@@ -51,6 +51,14 @@ pip install spark-etl
             "spark.executorEnv.PYSPARK_PYTHON": "python3"
         }
     },
-    "deploy_base": "hdfs:///etl/apps"
+    "deploy_base": "hdfs:///etl-prod/apps"
 }
+```
+
+Note, you need to create those HDFS directory manually, you can do it in the `bridge` machine:
+```
+ssh spnode1
+hdfs dfs -mkdir /etl-prod
+hdfs dfs -mkdir /etl-prod/apps
+hdfs dfs -mkdir /etl-prod/runs
 ```

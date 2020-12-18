@@ -38,6 +38,7 @@ Here is the nginx config for it:
         proxy_pass spnode1:8998;
     }
 ```
+* spnode1 is a node in spark cluster acting as "bridge"
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

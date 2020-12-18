@@ -389,3 +389,6 @@ ssh -L 8888:localhost:8888 dmdemo
 
 # then open a browser and access http://localhost:8888/explorer/
 ```
+
+# Step 7: build and deploy data applications
+See 

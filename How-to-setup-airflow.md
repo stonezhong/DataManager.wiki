@@ -99,6 +99,11 @@ mkdir $AIRFLOW_HOME/dags
 ln -s $ENV_HOME/apps/dm/current/airflow/daglib $AIRFLOW_HOME/dags/daglib
 ```
 
+Also place a file `$AIRFLOW_HOME/dags/.airflowignore` with the following content:
+```
+^daglib/
+```
+
 # Setup Configs
 We need the following config files in `$AIRFLOW_HOME/configs` directory.
 

@@ -94,6 +94,7 @@ Host spnode1
     User root
     IdentityFile ~/.ssh/home
 ```
+Let's verify it by running `ssh spnode1` and make sure we can successfully connect to it.
 
 # step 2: config ssh
 The purpose is, from your devbox, you should be able to ssh to the target machine (here is dmdemo) without entering password.

@@ -6,6 +6,7 @@
 * [Step 5: Deploy](#Step-5-Deploy)
 * [Step 6: Target initialization after first deployment](#Step-6-Target-initialization-after-first-deployment)
     * [Step 6.1: Initialize django database](#step-61-initialize-django-database)
+    * [Step 6.2: Start data manager server and scheduler]
 
 
 # Before you setup Data Manager
@@ -335,7 +336,7 @@ Then create admin user for data manager:
 python manage.py createsuperuser --email stone.zhong@gmail.com --username stonezhong
 ```
 
-## 6.2: Start data manager server and scheduler
+## Step 6.2: Start data manager server and scheduler
 ```
 # You can create a tmux session
 eae dm

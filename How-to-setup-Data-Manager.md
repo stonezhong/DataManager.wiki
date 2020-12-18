@@ -38,6 +38,11 @@ docker stop dmdemo
 docker start dmdemo
 ```
 
+Install some yum packages:
+```
+yum install tmux mysql-devel
+```
+
 Then, let's set root password:
 ```
 docker exec -it dmdemo bash

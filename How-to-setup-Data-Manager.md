@@ -13,7 +13,7 @@
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed
-    * I am using Ubuntu 18.04
+    * I am using Ubuntu 18.04 as my devbox
     * I have Python 3.6.9
     * I have node v10.16.3
 * You MUST have a MySQL instance setup, data manager and airflow will use your MySQL instance to store the metadata.

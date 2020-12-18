@@ -26,6 +26,17 @@ Highlights:
 
     `demo.dmbricks.com`
 
+## Spark Cluster
+I have Apache Spark cluster installed. Here are the highlights:
+* livy service is exposed at 10.0.0.18:60008
+Here is the nginx config for it:
+```
+    server {
+        # hadoop Livy API
+        listen 60008;
+        proxy_pass spnode1:8998;
+    }
+```
 
 # Before you setup Data Manager
 * You MUST have a devbox with python3 and node installed

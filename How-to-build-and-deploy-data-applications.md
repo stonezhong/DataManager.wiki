@@ -19,3 +19,38 @@ pip install pip setuptools --upgrade
 pip install wheel
 pip install spark-etl
 ```
+
+# Step 4: Create a configuration file at data-apps/config.json, here is what I have as an example:
+```
+{
+    "deployer": {
+        "class": "spark_etl.deployers.HDFSDeployer",
+        "args": [
+            {
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage"
+            }
+        ]
+    },
+    "job_submitter": {
+        "class": "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter",
+        "args": [
+            {
+                "service_url": "http://10.0.0.18:60008/",
+                "username": "root",
+                "password": "changeme",
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage",
+                "run_dir": "hdfs:///etl/runs"
+            }
+        ]
+    },
+    "job_run_options": {
+        "conf": {
+            "spark.yarn.appMasterEnv.PYSPARK_PYTHON": "python3",
+            "spark.executorEnv.PYSPARK_PYTHON": "python3"
+        }
+    },
+    "deploy_base": "hdfs:///etl/apps"
+}
+```

@@ -76,3 +76,12 @@ cd data-apps
 source ~/.venvs/build-data-apps/bin/activate
 ./build_all.sh
 ```
+After you finish the deployment, ssh to bridge to verify it:
+```bash
+[root@spnode1 ~]# hdfs dfs -ls /etl-prod/apps
+Found 4 items
+drwxr-xr-x   - root supergroup          0 2020-12-18 07:45 /etl-prod/apps/dummy
+drwxr-xr-x   - root supergroup          0 2020-12-18 07:45 /etl-prod/apps/execute_sql
+drwxr-xr-x   - root supergroup          0 2020-12-18 07:46 /etl-prod/apps/generate_trading_samples
+drwxr-xr-x   - root supergroup          0 2020-12-18 07:46 /etl-prod/apps/get_schema
+```

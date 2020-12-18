@@ -135,8 +135,6 @@ here is my `~/.mordor/config.json` file, note, `/home/stonezhong/DATA_DISK/proje
 Now, run `mordor -a init-host --host-name dmdemo` to initialize the host `dmdemo` for mordor.
 
 # Step 4: Build
-Assuming your devbox has python3 and node 8.x.
-
 First, let checkout the source code, 
 ```
 git clone https://github.com/stonezhong/DataManager.git

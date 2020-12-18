@@ -28,3 +28,16 @@ docker start dmdemo
 
 # step 2: config ssh
 The purpose is, from your dev box, you do not need enter password to connect to the container via ssh.
+
+Since the devbox has no direct access to the docker swarm network, it has to go through a gatwway, so I have
+```
+Host gw
+    HostName 10.0.0.18
+    Port 60000
+    User root
+    IdentityFile /mnt/DATA_DISK/ssh/keys/local/home
+
+Host dmdemo
+    User root
+    ProxyCommand ssh gw -W dmhost:22
+```

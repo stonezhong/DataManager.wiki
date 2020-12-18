@@ -1,4 +1,5 @@
 * [Step 1: create a docker container](#Step-1-create-a-docker-container)
+* [Step 2: config ssh](#Step-1-config-ssh)
 
 # Step 1: create a docker container
 
@@ -24,3 +25,6 @@ yum update
 docker stop dmdemo
 docker start dmdemo
 ```
+
+# step 2: config ssh
+The purpose is, from your dev box, you do not need enter password to connect to the container via ssh.

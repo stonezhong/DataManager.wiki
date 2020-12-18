@@ -122,3 +122,6 @@ file: ~/.mordor/config.json:
 }
 
 ```
+
+Now, run `mordor -a init-host --host-name dmdemo` to initialize the host `dmdemo` for mordor.
+

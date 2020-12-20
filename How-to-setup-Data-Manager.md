@@ -1,3 +1,4 @@
+* [Background](#Background)
 * [Home Environment Brief](#Home-Environment-Brief)
     * [Spark Cluster](#Spark-Cluster)
 * [Before you setup Data Manager](#Before-you-setup-Data-Manager)
@@ -14,6 +15,8 @@
 * [Step 7: build and deploy data applications](#Step-7-build-and-deploy-data-applications)
 * [Step 8: (optional) config nginx for reverse proxy](#Step-8-optional-config-nginx-for-reverse-proxy)
 * [Step 9: register Data Applications](#Step-9-register-Data-Applications)
+
+# Background
 
 # Home Environment Brief
 

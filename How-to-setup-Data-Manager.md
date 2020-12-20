@@ -1,7 +1,4 @@
 * [Background](#Background)
-
-This article captures the steps I setup DataManager at my home. However, it can be a reference for anyone who want to install Data Manager.
-
 * [Home Environment Brief](#Home-Environment-Brief)
     * [Spark Cluster](#Spark-Cluster)
 * [Before you setup Data Manager](#Before-you-setup-Data-Manager)
@@ -20,6 +17,7 @@ This article captures the steps I setup DataManager at my home. However, it can 
 * [Step 9: register Data Applications](#Step-9-register-Data-Applications)
 
 # Background
+This article captures the steps I setup DataManager at my home. However, it can be a reference for anyone who want to install Data Manager.
 
 # Home Environment Brief
 

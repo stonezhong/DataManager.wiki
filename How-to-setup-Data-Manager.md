@@ -21,8 +21,6 @@ This article captures the steps I setup DataManager at my home. However, it can 
 
 # Home Environment Brief
 
-This document discuss the Data Manager setup in my home environment. You can take some minor changes to let the setup fits your environment.
-
 ![Home dev environment](https://raw.githubusercontent.com/stonezhong/DataManager/master/docs/images/home-setup.png)
 
 Highlights:

@@ -3,6 +3,7 @@
 * [User document](Document-one-page)
 * [Data Manager Concepts](Data-Manager-Concepts)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
+* [Pipeline Execution Diagram](Pipeline-Execution-Diagram)
 
 <br />
 

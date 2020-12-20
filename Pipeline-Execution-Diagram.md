@@ -12,3 +12,4 @@
 * Execution object has "context", it is rendered from Scheduler objects context and it is a JSON object
 * Pipeline can access the execution's context.
     * Pipeline's task's parameter is template (jinja template), execution's context will be used to render the template
+* Each Pipeline can declare asset dependency, execution will only invoke pipeline when dependent assets are present in the Data Manager. 

@@ -5,6 +5,8 @@
     * [db.json](#dbjson)
     * [django.json](#djangojson)
 * [Run tests](#Run-tests)
+* References
+    * [Django Testing](https://docs.djangoproject.com/en/3.1/topics/testing/overview/)
 
 # Brief
 Test is critical to keep the project in high quality. This article record how I setup test environment in my dev machine.

@@ -4,6 +4,7 @@
 * [Setup config for test](#Setup-config-for-test)
     * [db.json](#dbjson)
     * [django.json](#djangojson)
+* [Run tests](#Run-tests)
 
 # Brief
 Test is critical to keep the project in high quality. This article record how I setup test environment in my dev machine.
@@ -88,4 +89,11 @@ Note: I am using nginx to proxy the mysql, since mysql is in the docker swarm wh
         "base_url": "http://demo.dmbricks.com/airflow"
     }
 }
+```
+
+# Run tests
+```bash
+source ~/.venvs/dmtest/bin/activate
+cd $DM_PROJECT_ROOT/server
+./test.sh
 ```

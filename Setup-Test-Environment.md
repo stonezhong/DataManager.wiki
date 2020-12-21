@@ -7,6 +7,7 @@ Test is critical to keep the project in high quality. This article record how I 
 export DM_PROJECT_ROOT=/mnt/DATA_DISK/projects/DataManager
 export DM_DJANGO_TEST=1
 ```
+You can put it in `~/.bashrc`
 
 # Create virtual environment
 ```bash

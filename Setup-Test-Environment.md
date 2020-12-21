@@ -3,11 +3,17 @@ Test is critical to keep the project in high quality. This article record how I 
 
 # Create virtual environment
 ```bash
+# assuming DM_PROJECT_ROOT is where you checkout the git repo
 mkdir ~/.venvs/dmtest
 python3 -m venv ~/.venvs/dmtest
 source ~/.venvs/dmtest/bin/activate
 pip install pip setuptools --upgrade
 pip install wheel
-pip install -r requirements.txt
+pip install -r ${DM_PROJECT_ROOT}/server/requirements.txt
 ```
 
+# setup config for test
+```
+mkdir -p ~/.dmtest/server
+
+```

@@ -1,3 +1,9 @@
+* [Brief](#Brief)
+* [Set environment variables](#Set-environment-variables)
+* [Create virtual environment](#Create-virtual-environment)
+* [Setup config for test](#Setup-config-for-test)
+    * [db.json](#db-json)
+
 # Brief
 Test is critical to keep the project in high quality. This article record how I setup test environment in my dev machine.
 
@@ -19,7 +25,7 @@ pip install wheel
 pip install -r ${DM_PROJECT_ROOT}/server/requirements.txt
 ```
 
-# setup config for test
+# Setup config for test
 ```
 mkdir -p ~/.dmtest/server
 mkdir -p ~/.dmtest/server/logs
@@ -28,7 +34,7 @@ mkdir -p ~/.dmtest/server/configs
 
 Create the following files in directory `~/.dmtest/server/configs`:
 
-**db.json**
+## **db.json**
 ```json
 {
     "server":   "lab04.deepspace.local",
@@ -40,7 +46,7 @@ Create the following files in directory `~/.dmtest/server/configs`:
 ```
 Note: I am using nginx to proxy the mysql, since mysql is in the docker swarm which my dev machine cannot access directly.
 
-**django.json**
+## **django.json**
 ```json
 {
     "log_config": {

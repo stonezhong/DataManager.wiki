@@ -31,9 +31,10 @@ Create the following files in directory `~/.dmtest/server/configs`:
 **db.json**
 ```json
 {
-    "server":   "mysql1",
-    "username": "stonezhong",
-    "password": "foobar",
-    "db_name":  "dm-prod"
+    "server":   "mysql-server-name",
+    "username": "testuser",
+    "password": "password",
+    "db_name":  "testdb"
 }
 ```
+* `server`: you specify the mysql server. The test need a MySQL server to store temporary data

@@ -22,6 +22,13 @@ pip install -r ${DM_PROJECT_ROOT}/server/requirements.txt
 # setup config for test
 ```
 mkdir -p ~/.dmtest/server
-# copy mordor config to this directory
-cp ~/.mordor/configs/dm/prod/* ~/.dmtest/server
+mkdir -p ~/.dmtest/server/logs
+mkdir -p ~/.dmtest/server/configs
+```
+
+Create the following files:
+
+~/.dmtest/server/configs/db.json
+```
+
 ```

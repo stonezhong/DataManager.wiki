@@ -8,6 +8,7 @@
 <br />
 
 # Test
+* [Setup Test Environment](Setup-Test-Environment)
 
 # Developers documents
 * Howtos

@@ -26,9 +26,14 @@ mkdir -p ~/.dmtest/server/logs
 mkdir -p ~/.dmtest/server/configs
 ```
 
-Create the following files:
+Create the following files in directory `~/.dmtest/server/configs`:
 
-~/.dmtest/server/configs/db.json
-```
-
+**db.json**
+```json
+{
+    "server":   "mysql1",
+    "username": "stonezhong",
+    "password": "foobar",
+    "db_name":  "dm-prod"
+}
 ```

@@ -31,16 +31,14 @@ Create the following files in directory `~/.dmtest/server/configs`:
 **db.json**
 ```json
 {
-    "server":   "mysql-server-name",
-    "username": "testuser",
-    "password": "password",
-    "db_name":  "testdb"
+    "server":   "lab04.deepspace.local",
+    "port":     60001,
+    "username": "stonezhong",
+    "password": "****",
+    "db_name":  "test"
 }
 ```
-* `server`: you specify the mysql server. The test need a MySQL server to store temporary data
-* `username`: mysql user's name
-* `password`: mysql user's password
-* `db_name`: just specify a database name
+Note: I am using nginx to proxy the mysql, since mysql is in the docker swarm which my dev machine cannot access directly.
 
 **django.json**
 ```json

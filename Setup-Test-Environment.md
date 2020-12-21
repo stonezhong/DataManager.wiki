@@ -38,3 +38,6 @@ Create the following files in directory `~/.dmtest/server/configs`:
 }
 ```
 * `server`: you specify the mysql server. The test need a MySQL server to store temporary data
+* `username`: mysql user's name
+* `password`: mysql user's password
+* `db_name`: just specify a database name

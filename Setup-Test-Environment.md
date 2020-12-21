@@ -41,3 +41,46 @@ Create the following files in directory `~/.dmtest/server/configs`:
 * `username`: mysql user's name
 * `password`: mysql user's password
 * `db_name`: just specify a database name
+
+**django.json**
+```json
+{
+    "log_config": {
+        "version": 1,
+        "disable_existing_loggers": false,
+        "formatters": {
+            "standard": {
+                "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+            }
+        },
+        "handlers": {
+            "fileHandler": {
+                "class": "logging.handlers.TimedRotatingFileHandler",
+                "level": "DEBUG",
+                "formatter": "standard",
+                "filename": "{{ log_dir }}/web.log",
+                "interval": 1,
+                "when": "midnight",
+                "backupCount": 7
+            }
+        },
+        "loggers": {
+            "": {
+                "handlers": ["fileHandler"],
+                "level":    "DEBUG",
+                "propagate": true
+            },
+            "django": {
+                "handlers": ["fileHandler"],
+                "level"   : "DEBUG",
+                "propagate": true
+            }
+        }
+    },
+    "SECRET_KEY": "zoz#m&pm!t#0e4+%es_x!2n6(af6sh+@pt2gr03#n!=1%on*^g",
+    "ALLOW_ANONYMOUS_READ": true,
+    "airflow": {
+        "base_url": "http://demo.dmbricks.com/airflow"
+    }
+}
+```

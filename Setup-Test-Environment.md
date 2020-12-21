@@ -2,7 +2,8 @@
 * [Set environment variables](#Set-environment-variables)
 * [Create virtual environment](#Create-virtual-environment)
 * [Setup config for test](#Setup-config-for-test)
-    * [db.json](#db-json)
+    * [db.json](#dbjson)
+    * [django.json](#djangojson)
 
 # Brief
 Test is critical to keep the project in high quality. This article record how I setup test environment in my dev machine.

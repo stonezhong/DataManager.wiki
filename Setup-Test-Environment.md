@@ -1,9 +1,15 @@
 # Brief
 Test is critical to keep the project in high quality. This article record how I setup test environment in my dev machine.
 
+# Set environment variables
+```bash
+# DM_PROJECT_ROOT is where you checkout the git repo
+export DM_PROJECT_ROOT=/mnt/DATA_DISK/projects/DataManager
+export DM_DJANGO_TEST=1
+```
+
 # Create virtual environment
 ```bash
-# assuming DM_PROJECT_ROOT is where you checkout the git repo
 mkdir ~/.venvs/dmtest
 python3 -m venv ~/.venvs/dmtest
 source ~/.venvs/dmtest/bin/activate

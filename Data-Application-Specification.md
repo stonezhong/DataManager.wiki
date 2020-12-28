@@ -28,7 +28,7 @@ It looks like below
     "dc_config": {
         "url_base": "http://dmdemo1:8888/api",
         "username": "stonezhong",
-        "password": "iamrich"
+        "password": "****"
     }
 }
 

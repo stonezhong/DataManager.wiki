@@ -4,7 +4,6 @@
 * [Data Manager Concepts](Data-Manager-Concepts)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
 * [Pipeline Execution Diagram](Pipeline-Execution-Diagram)
-
 <br />
 
 # Test
@@ -16,7 +15,7 @@
     * [How to setup airflow](How-to-setup-airflow)
     * [How to build and deploy data applications](How-to-build-and-deploy-data-applications)
     * [How to create test pipeline](How-to-create-test-pipeline)
-
+    * [Integrate Data Application to Oracle Cloud Infrastructure](Integrate-Data-Application-to-Oracle-Cloud-Infrastructure)
 * [Major Players in Cloud Data Platform](Major-Players-in-Cloud-Data-Platform)
 * [Debug JavaScript](Debug-JavaScript)
 * [How to get free SSL certificate](How-to-get-free-SSL-certificate)

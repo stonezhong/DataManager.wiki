@@ -7,6 +7,51 @@
 # Step 1: deploy data-apps to target using mordor
 Here is my mordor application config:
 ```json
+        "dmapps_beta": {
+            "stage"       : "beta",
+            "name"        : "dmapps",
+            "home_dir"    : "/home/stonezhong/DATA_DISK/projects/DataManager/data-apps",
+            "deploy_to"   : [ "dmdemo" ],
+            "use_python3" : true,
+            "config"      : {
+                "config.json": "copy"
+            }
+        },
+```
+Here is how the config.json looks like:
+```json
+{
+    "deployer": {
+        "class": "spark_etl.deployers.HDFSDeployer",
+            "args": [
+                {
+                    "bridge": "spnode1",
+                    "stage_dir": "/root/.stage"
+                }
+            ]
+        },
+    "job_submitter": {
+        "class": "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter",
+        "args": [
+            {
+                "service_url": "http://10.0.0.18:60008/",
+                "username": "root",
+                "password": "changeme",
+                "bridge": "spnode1",
+                "stage_dir": "/root/.stage",
+                "run_dir": "hdfs:///beta/etl/runs"
+            }
+        ]
+    },
+    "job_run_options": {
+        "conf": {
+            "spark.yarn.appMasterEnv.PYSPARK_PYTHON": "python3",
+            "spark.executorEnv.PYSPARK_PYTHON": "python3"
+        }
+    },
+    "deploy_base": "hdfs:///beta/etl/apps"
+}
+
 ```
 
 # Step 1: config ssh on devbox

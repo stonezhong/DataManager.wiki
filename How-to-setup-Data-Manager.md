@@ -184,7 +184,8 @@ here is my `~/.mordor/config.json` file, note, `/home/stonezhong/DATA_DISK/proje
                 "db.json": "copy",
                 "django.json": "copy",
                 "scheduler.json": "copy",
-                "logging.json": "copy"
+                "logging.json": "copy",
+                "dc_config.json": "copy"
             }
         }
     }

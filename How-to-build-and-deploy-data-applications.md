@@ -11,7 +11,7 @@ Here is my mordor application config:
             "stage"       : "beta",
             "name"        : "dmapps",
             "home_dir"    : "/home/stonezhong/DATA_DISK/projects/DataManager/data-apps",
-            "deploy_to"   : [ "dmdemo" ],
+            "deploy_to"   : [ "dmhost" ],
             "use_python3" : true,
             "config"      : {
                 "config.json": "copy"

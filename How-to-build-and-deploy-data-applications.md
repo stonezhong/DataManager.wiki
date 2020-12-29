@@ -56,7 +56,7 @@ Here is how the config.json looks like:
 
 Once you have mordor setup, you can run command below to deploy it
 ```bash
-mordor -a stage -p dmapps --stage prod --update-venv T
+mordor -a stage -p dmapps --stage beta --update-venv T
 ```
 
 # Step 1: config ssh on devbox

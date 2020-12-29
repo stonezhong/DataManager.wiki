@@ -1,8 +1,5 @@
 * [Step 1: deploy data-apps to target using mordor](#Step-1-deploy-data-apps-to-target-using-mordor)
 * [Step 2: checkout DataManager from github](#Step-2-checkout-DataManager-from-github)
-* [Step 3: Create a virtual environment on devbox](#Step-3-Create-a-virtual-environment-on-devbox)
-* [Step 4: config](#Step-4-config)
-* [Step 5: build and deploy](#Step-5-build-and-deploy)
 
 # Step 1: deploy data-apps to target using mordor
 Here is my mordor application config:

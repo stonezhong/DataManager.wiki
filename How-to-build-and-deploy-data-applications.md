@@ -4,6 +4,11 @@
 * [Step 4: config](#Step-4-config)
 * [Step 5: build and deploy](#Step-5-build-and-deploy)
 
+# Step 1: deploy data-apps to target using mordor
+Here is my mordor application config:
+```json
+```
+
 # Step 1: config ssh on devbox
 Apache Spark setup is normal. You need to pick one spark node to act as "bridge", you need to config your `~/.ssh/config` to make sure you can ssh to the `bridge` without password from your devbox.
 

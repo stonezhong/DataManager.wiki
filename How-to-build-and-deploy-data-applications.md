@@ -54,6 +54,11 @@ Here is how the config.json looks like:
 
 ```
 
+Once you have mordor setup, you can run command below to deploy it
+```bash
+mordor -a stage -p dmapps --stage prod --update-venv T
+```
+
 # Step 1: config ssh on devbox
 Apache Spark setup is normal. You need to pick one spark node to act as "bridge", you need to config your `~/.ssh/config` to make sure you can ssh to the `bridge` without password from your devbox.
 

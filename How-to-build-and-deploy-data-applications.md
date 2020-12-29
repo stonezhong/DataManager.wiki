@@ -1,4 +1,4 @@
-* [Step 1: config ssh on devbox](#Step-1-config-ssh-on-devbox)
+* [Step 1: deploy data-apps to target using mordor](#Step-1-deploy-data-apps-to-target-using-mordor)
 * [Step 2: checkout DataManager from github](#Step-2-checkout-DataManager-from-github)
 * [Step 3: Create a virtual environment on devbox](#Step-3-Create-a-virtual-environment-on-devbox)
 * [Step 4: config](#Step-4-config)

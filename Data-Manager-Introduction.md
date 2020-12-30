@@ -7,6 +7,7 @@
     * [Data Lineage](#data-lineage)
     * [Pipeline / Asset dependency](#pipeline-asset-dependency)
     * [View Schema for Dataset](#view-schema-for-dataset)
+    * [Assets are immutable](#assets-are-immutable)
 
 # Brief
 
@@ -62,3 +63,5 @@ Note, the required asset here in the example is tradings:1.0:1:/{{dt}}, this is 
 In the Dataset Browser UI, you can see the schema for any dataset. Here is an example:
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/view-schema.png "View Schema")
+
+## Assets are immutable

@@ -49,3 +49,7 @@ With these information, you understands where data comes from, where data goes t
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/data-lineage-ui.png "Data Lineage UI")
 
 ## Pipeline / Asset dependency
+
+You can specify a list of assets as “require” for a pipeline. The scheduler will only invoke the pipeline when all the required assets shows up.
+
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-dependency.png "Pipeline / Asset Dependency")

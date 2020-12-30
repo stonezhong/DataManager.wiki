@@ -8,6 +8,7 @@
     * [Pipeline / Asset dependency](#pipeline-asset-dependency)
     * [View Schema for Dataset](#view-schema-for-dataset)
     * [Assets are immutable](#assets-are-immutable)
+    * [Decouple the asset’s name from their physical location]
 
 # Brief
 
@@ -72,3 +73,5 @@ Each asset, only the latest revision might be active, and the metadata tracks al
 This page also shows the revision history, so you can see if the asset has been corrected or not, and when.
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-revisions.png "View Schema")
+
+## Decouple the asset’s name from their physical location

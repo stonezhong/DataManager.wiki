@@ -1,10 +1,23 @@
 # Indexes
 * [Brief](#Brief)
 * [Features](#Features)
-    * [Platform agnostic](#Platform-agnostic)
+    * [Cloud Provider Agnostic](#cloud-provider-agnostic)
+
 # Brief
 
-Data Manager is a one stop shop for Apache Spark based data lake management platform. 
+Data Manager is a one stop shop for Apache Spark based data lake management platform. It covers all the needs for data team that is using Apache Spark for batching process. However, data visualization and notebook (like JupyterHub) is not included in Data Manager.
 
 # Features
-## Platform agnostic
+
+## Cloud Provider Agnostic
+Data Manager support many Apache Spark providers, including AWS EMR, Microsoft Azure HDInsight, etc. For complete list, see [readme.md](https://github.com/stonezhong/DataManager).
+
+* Pipelines, Data Applications are sit on top of an abstraction layer that hides the cloud provider details. 
+* Moving your Data Manager based data lake from one cloud provider to another just need configuration change, no code change is required.
+
+We achieved this by introducing “job deployer” and “job submitter” via python package [spark-etl](https://github.com/stonezhong/spark_etl).
+* By using “spark_etl.vendors.oracle.DataflowDeployer” and “spark_etl.vendors.oracle.DataflowJobSubmitter”, your can run Data Manager in OCI DataFlow, here is an [example](https://github.com/stonezhong/spark_etl/blob/master/examples/config_oci.json).
+* By using “spark_etl.vendors.local.LocalDeployer” and “spark_etl.vendors.local.PySparkJobSubmitter”, you can run Data Manager with PySpack with your laptop, here is an [example](https://github.com/stonezhong/spark_etl/blob/master/examples/config_local.json)
+* By using "spark_etl.deployers.HDFSDeployer" and "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter", you can run Data Manager with your on premise spark cluster, here is an [example](https://github.com/stonezhong/spark_etl/blob/master/examples/config_hdfs.json)
+
+Even you are using a public cloud for your production data lake, you can test your pipeline and data application using PySpark on your laptop with scaled down sample data without exactly the same code.

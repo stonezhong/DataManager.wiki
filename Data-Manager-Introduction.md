@@ -81,3 +81,7 @@ This also make it easy to migrate data lake between cloud providers since your p
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/sql-task-basic-info.png "SQL Task - Basic Info")
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/sql-task-sql.png "SQL Task - SQL Statement")
+
+If you go to the asset page, it shows the storage location for asset, for example:
+
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-list.png "Asset List")

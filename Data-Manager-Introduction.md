@@ -65,3 +65,10 @@ In the Dataset Browser UI, you can see the schema for any dataset. Here is an ex
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/view-schema.png "View Schema")
 
 ## Assets are immutable
+Assets are immutable, if you want to republish an asset (maybe the earlier asset has a data-bug), it will bump the revision. If you cache the asset or derived data from the asset, you can check the asset revision to decide whether you need to update your cache.
+
+Each asset, only the latest revision might be active, and the metadata tracks all the revisions.
+
+This page also shows the revision history, so you can see if the asset has been corrected or not, and when.
+
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-revisions.png "View Schema")

@@ -3,6 +3,7 @@
 * [Features](#Features)
     * [Cloud Provider Agnostic](#cloud-provider-agnostic)
     * [Create Data Pipeline with UI](#create-data-pipeline-with-ui)
+    * [Schedule Pipelines with UI](#Schedule Pipelines with UI)
 # Brief
 
 Data Manager is a one stop shop for Apache Spark based data lake management platform. It covers all the needs for data team that is using Apache Spark for batching process. However, data visualization and notebook (like JupyterHub) is not included in Data Manager.
@@ -26,4 +27,7 @@ Even you are using a public cloud for your production data lake, you can test yo
 It allows non-programmer to create pipeline via UI, the pipeline can have multiple “tasks”, each task is either executing a series of Spark-SQL statements or launching a Data Application.
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/pipeline-ui.png "Pipeline UI")
+
+## Schedule Pipelines with UI
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/scheduler-ui.png "Scheduler UI")
 

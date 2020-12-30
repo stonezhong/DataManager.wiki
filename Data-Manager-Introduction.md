@@ -1,5 +1,6 @@
 # Indexes
 * [Brief](#Brief)
+* [Overall Working Model](#overall-working-model)
 * [Features](#Features)
     * [Cloud Provider Agnostic](#cloud-provider-agnostic)
     * [Create Data Pipeline with UI](#create-data-pipeline-with-ui)
@@ -13,6 +14,9 @@
 # Brief
 
 Data Manager is a one stop shop as Apache Spark based data lake management platform. It covers all the needs for data team that is using Apache Spark for batching process. However, data visualization and notebook (like JupyterHub) is not included in Data Manager.
+
+# Overall Working Model
+![Pipeline Execution Diagram](https://raw.githubusercontent.com/stonezhong/DataManager/master/docs/images/pipeline_diagram.png)
 
 # Features
 

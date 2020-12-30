@@ -25,3 +25,5 @@ Even you are using a public cloud for your production data lake, you can test yo
 ## Create Data Pipeline with UI
 It allows non-programmer to create pipeline via UI, the pipeline can have multiple “tasks”, each task is either executing a series of Spark-SQL statements or launching a Data Application.
 
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/pipeline-ui.png "Pipeline UI")
+

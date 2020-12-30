@@ -2,7 +2,7 @@
 * [Brief](#Brief)
 * [Features](#Features)
     * [Cloud Provider Agnostic](#cloud-provider-agnostic)
-
+    * [Create Data Pipeline with UI](#create-data-pipeline-with-ui)
 # Brief
 
 Data Manager is a one stop shop for Apache Spark based data lake management platform. It covers all the needs for data team that is using Apache Spark for batching process. However, data visualization and notebook (like JupyterHub) is not included in Data Manager.
@@ -21,3 +21,7 @@ We achieved this by introducing “job deployer” and “job submitter” via p
 * By using "spark_etl.deployers.HDFSDeployer" and "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter", you can run Data Manager with your on premise spark cluster, here is an [example](https://github.com/stonezhong/spark_etl/blob/master/examples/config_hdfs.json)
 
 Even you are using a public cloud for your production data lake, you can test your pipeline and data application using PySpark on your laptop with scaled down sample data with exactly the same code.
+
+## Create Data Pipeline with UI
+It allows non-programmer to create pipeline via UI, the pipeline can have multiple “tasks”, each task is either executing a series of Spark-SQL statements or launching a Data Application.
+

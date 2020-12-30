@@ -5,6 +5,7 @@
     * [Create Data Pipeline with UI](#create-data-pipeline-with-ui)
     * [Schedule Pipelines with UI](#schedule-pipelines-with-ui)
     * [Data Lineage](#data-lineage)
+    * [Pipeline / Asset dependency](#pipeline-asset-dependency)
 
 # Brief
 
@@ -46,3 +47,5 @@ Data Manager keeps track the data lineage info. When you view an asset, you will
 With these information, you understands where data comes from, where data goes to and how it is produced.
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/data-lineage-ui.png "Data Lineage UI")
+
+## Pipeline / Asset dependency

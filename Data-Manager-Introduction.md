@@ -36,3 +36,13 @@ User can schedule the execution of pipeline with UI. It will execute all the pip
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/scheduler-ui.png "Scheduler UI")
 
 ## Data Lineage
+
+Data Manager keeps track the data lineage info. When you view an asset, you will see:
+* The actual SQL statement that produces this asset if the asset is produced by Spark-SQL task
+* The application name and arguments if the asset is produced by a data application
+* Upstream assets, list of assets being used when producing this asset
+* Downstream assets, list of assets that require this asset when produced
+
+With these information, you understands where data comes from, where data goes to and how it is produced.
+
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/data-lineage-ui.png "Data Lineage UI")

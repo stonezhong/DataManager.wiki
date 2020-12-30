@@ -29,5 +29,7 @@ It allows non-programmer to create pipeline via UI, the pipeline can have multip
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/pipeline-ui.png "Pipeline UI")
 
 ## Schedule Pipelines with UI
+User can schedule the execution of pipeline with UI. It will execute all the pipelines related to the category of the scheduler, when these pipelines are invoked, they will use shared context defined in this scheduler.
+
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/scheduler-ui.png "Scheduler UI")
 

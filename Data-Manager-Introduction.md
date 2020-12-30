@@ -58,3 +58,7 @@ Note, the required asset here in the example is tradings:1.0:1:/{{dt}}, this is 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-dependency.png "Pipeline / Asset Dependency")
 
 ## View Schema for Dataset
+
+In the Dataset Browser UI, you can see the schema for any dataset. Here is an example:
+
+![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/view-schema.png "View Schema")

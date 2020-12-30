@@ -20,4 +20,4 @@ We achieved this by introducing “job deployer” and “job submitter” via p
 * By using “spark_etl.vendors.local.LocalDeployer” and “spark_etl.vendors.local.PySparkJobSubmitter”, you can run Data Manager with PySpack with your laptop, here is an [example](https://github.com/stonezhong/spark_etl/blob/master/examples/config_local.json)
 * By using "spark_etl.deployers.HDFSDeployer" and "spark_etl.job_submitters.livy_job_submitter.LivyJobSubmitter", you can run Data Manager with your on premise spark cluster, here is an [example](https://github.com/stonezhong/spark_etl/blob/master/examples/config_hdfs.json)
 
-Even you are using a public cloud for your production data lake, you can test your pipeline and data application using PySpark on your laptop with scaled down sample data without exactly the same code.
+Even you are using a public cloud for your production data lake, you can test your pipeline and data application using PySpark on your laptop with scaled down sample data with exactly the same code.

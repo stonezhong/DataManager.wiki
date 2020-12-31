@@ -17,7 +17,7 @@ mordor -a init-host -o mordortest
 pysassc explorer/templates/css/main.scss                explorer/static/css/main.css
 npm run build-prod
 
-mordor -a stage -p dm --stage test --update-venv F
+mordor -a stage -p dm --stage test --update-venv T
 ```
 </details>
 

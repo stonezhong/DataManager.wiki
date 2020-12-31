@@ -2,7 +2,7 @@
 # Step 2: config mordor
 # Step 3: Initialize target
 <details>
-<summary>Keep track all datasets</summary>
+<summary>Initialize mordor</summary>
 
 ```bash
 mordor -a init-host -o mordortest

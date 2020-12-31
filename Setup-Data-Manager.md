@@ -35,6 +35,7 @@ pysassc explorer/templates/css/main.scss                explorer/static/css/main
 npm run build-prod
 
 mordor -a stage -p dm --stage test --update-venv T
+mordor -a stage -p dmapps --stage test --update-venv T
 ```
 </details>
 

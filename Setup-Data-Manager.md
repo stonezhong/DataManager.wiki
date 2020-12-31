@@ -1,6 +1,22 @@
+# Indexes
+* [Step 1: checkout source code]
+* [Step 2: config mordor]
+* [Step 3: Setup target]
+
 # Step 1: checkout source code
 # Step 2: config mordor
-# Step 3: Initialize target
+# Step 3: Setup target
+Target is the machine you want to deploy data manager to. First, you need to install some OS packages.
+
+<details>
+<summary>Install OS packages</summary>
+
+```bash
+yum install tmux mysql-devel graphviz
+```
+</details>
+
+
 <details>
 <summary>Initialize mordor</summary>
 

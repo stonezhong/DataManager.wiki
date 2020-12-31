@@ -12,6 +12,7 @@ Target is the machine you want to deploy data manager to. First, you need to ins
 <summary>Install OS packages</summary>
 
 ```bash
+# run this on target machine
 yum install tmux mysql-devel graphviz
 ```
 </details>

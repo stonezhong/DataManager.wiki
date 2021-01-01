@@ -41,3 +41,10 @@ eae dmapps
 
 
 </details>
+
+# Register Data Applications
+
+You need to register system data application, and your user defined data applications. You can go to he "Applications" menu and do it.
+
+Here is an example:
+

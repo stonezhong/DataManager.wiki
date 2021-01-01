@@ -1,3 +1,8 @@
+# Indexes
+* [Step 1: Prepare](#step-1-prepare)
+    * [Prepare dev machine](#)
+    * [Prepare target machine](#)
+
 # Step 1: Prepare
 
 * You need to prepare a dev machine and a target machine

@@ -16,5 +16,10 @@
 
 ## Prepare target machine
 <details>
-<summary></summary>
+<summary>Install JRE 1.8</summary>
+
+```bash
+yum install java-1.8.0-openjdk
+```
+
 </details>

@@ -2,6 +2,7 @@
 * [Step 1: Prepare](#step-1-prepare)
     * [Prepare dev machine](#)
     * [Prepare target machine](#)
+* [Build and Deploy Data Applications](#build-and-deploy-data-applications)
 
 # Step 1: Prepare
 

@@ -4,9 +4,12 @@
 * dev machine is where you checkout source code, build and run deployment code
 * target machine is where data manager runs
 
+## Prepare dev machine
 <details>
-<summary>dev machine</summary>
+<summary></summary>
+</details>
 
-
-
+## Prepare target machine
+<details>
+<summary></summary>
 </details>

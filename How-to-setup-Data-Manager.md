@@ -23,3 +23,20 @@ yum install java-1.8.0-openjdk
 ```
 
 </details>
+
+# Build and Deploy Data Applications
+<details>
+<summary>Build and Deploy Data Applications</summary>
+
+```bash
+# You need to ssh to the target machine
+eae dmapps
+./build.sh <application_name>
+
+# here is an example:
+./build.sh execute_sql
+```
+
+
+
+</details>

@@ -59,7 +59,7 @@ With these information, you understands where data comes from, where data goes t
 
 You can specify a list of assets as “require” for a pipeline. The scheduler will only invoke the pipeline when all the required assets shows up.
 
-Note, the required asset here in the example is tradings:1.0:1:/{{dt}}, this is actually a jinja template. "dt" is part of the rendering context belongs to the scheduler.
+Note, the required asset here in the example is <code>tradings:1.0:1:/{{dt}}</code>, this is actually a jinja template. "dt" is part of the rendering context belongs to the scheduler.
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-dependency.png "Pipeline / Asset Dependency")
 

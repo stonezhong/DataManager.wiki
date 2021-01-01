@@ -79,9 +79,10 @@ This page also shows the revision history, so you can see if the asset has been 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/asset-revisions.png "View Schema")
 
 ## Decouple asset’s name from storage location
-As you can see, below is a task inside a pipeline, it imports an asset tradings:1.0:1/{{dt}} and call it “tradings”, then run a SQL statement. User do not even need to know where is the physical location of the asset, Data Manager automatically resolve the asset name to physical location and load the asset from it.
 
-This also make it easy to migrate data lake between cloud providers since your pipeline does not tier to the storage location of assets.
+As you can see, below is a task inside a pipeline, it imports an asset <code>tradings:1.0:1/{{dt}}</code> and call it “tradings”, then run a SQL statement. User do not even need to know where is the storage location of the asset, Data Manager automatically resolve the asset name to storage location and load the asset from it.
+
+This also make it easy to migrate data lake between cloud providers since your pipeline is not tied to the storage location of assets.
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/sql-task-basic-info.png "SQL Task - Basic Info")
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/sql-task-sql.png "SQL Task - SQL Statement")

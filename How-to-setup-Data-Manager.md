@@ -47,4 +47,5 @@ eae dmapps
 You need to register system data application, and your user defined data applications. You can go to he "Applications" menu and do it.
 
 Here is an example:
+![alt text](https://data-manager-docs.s3-us-west-2.amazonaws.com/register-apps.png "Create Application")
 

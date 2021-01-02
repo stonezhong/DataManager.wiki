@@ -51,3 +51,8 @@ Optionally, if you want to use pyspark, you need to install JRE,
 ```bash
 yum install java-1.8.0-openjdk
 ```
+
+# Deploy Data Manager and Data Application to target
+```
+source ~/dm/.venv/bin/activate
+```

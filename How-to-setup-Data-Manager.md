@@ -69,6 +69,7 @@ Build and deploy
 ```
 cd ~/dm/DataManager/server
 pysassc explorer/templates/css/main.scss explorer/static/css/main.css
+npm install # just need to do it once
 npm run build-prod
 mordor -a stage -p dm -s test --update-venv T
 mordor -a stage -p dmapps -s test --update-venv T

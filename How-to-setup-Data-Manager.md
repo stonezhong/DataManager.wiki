@@ -79,6 +79,8 @@ Initialize
 ```
 mordor -a run -p dm -s test -cmd="-a setup-airflow"
 mordor -a run -p dm -s test -cmd="-a setup-dm"
+
+# when you see "proxy? ", you can press enter if have direct INTERNET connection, or you can type a https proxy, e.g. http://www-proxy-hqdc.us.oracle.com:80
 ```
 
 # Start

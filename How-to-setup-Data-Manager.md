@@ -31,6 +31,11 @@ pip install pip setuptools --upgrade
 pip install wheel mordor2 libsass
 ```
 
+setup environment variable
+```bash
+# You can put it in ~/.bashrc
+export MORDOR_CONFIG_DIR=/home/stonezhong/testmordor/.mordor
+```
 
 
 ## Prepare target machine

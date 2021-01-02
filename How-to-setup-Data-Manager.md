@@ -114,7 +114,7 @@ eae dmapps
 ./build.sh <app name>
 
 # note, if you are using oci Data Flow, you need to 
-1. add oci to data-apps virtual env
+1. add oci==2.26.0, oci-core=0.0.6 to data-apps virtual env
 2. add oci-core and oci to all Data Application dependencies
 3. add oci to airflow environment
 ```

@@ -1,7 +1,7 @@
 # Indexes
 * [Step 1: Prepare](#step-1-prepare)
     * [Prepare dev machine](#prepare-dev-machine)
-    * [Prepare target machine](#)
+    * [Prepare target machine](#prepare-target-machine)
 * [Build and Deploy Data Applications](#build-and-deploy-data-applications)
 
 # Step 1: Prepare

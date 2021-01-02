@@ -72,4 +72,5 @@ mordor -a stage -p dmapps -s test --update-venv T
 Initialize
 ```
 mordor -a run -p dm -s test -cmd="-a setup-airflow"
+mordor -a run -p dm -s test -cmd="-a setup-dm"
 ```

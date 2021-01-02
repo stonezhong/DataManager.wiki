@@ -55,4 +55,6 @@ yum install java-1.8.0-openjdk
 # Deploy Data Manager and Data Application to target
 ```
 source ~/dm/.venv/bin/activate
+mordor -a stage -p dm -s test --update-venv T
+mordor -a stage -p dmapps -s test --update-venv T
 ```

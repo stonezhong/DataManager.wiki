@@ -47,7 +47,7 @@ Install some necessary OS packages
 yum install tmux mysql-devel graphviz
 ```
 
-Optional, if you want to use pyspark, you need to install JRE,
+Optionally, if you want to use pyspark, you need to install JRE,
 ```bash
 yum install java-1.8.0-openjdk
 `

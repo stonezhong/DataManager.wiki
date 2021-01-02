@@ -39,14 +39,20 @@ export MORDOR_CONFIG_DIR=~/dm/.mordor
 
 
 ## Prepare target machine
-<details>
-<summary>Install JRE 1.8</summary>
 
+My target machine is CentOS 7.
+
+Install some necessary OS packages
 ```bash
-yum install java-1.8.0-openjdk
+yum install tmux mysql-devel graphviz
 ```
 
-</details>
+Optional, if you want to use pyspark, you need to install JRE,
+```bash
+yum install java-1.8.0-openjdk
+`
+
+
 
 # Build and Deploy Data Applications
 <details>

@@ -6,7 +6,7 @@
 
 # Step 1: Prepare
 ## Prepare dev machine
-I use Ubuntu 18.04 as my dev machine. 
+I use Ubuntu 18.04 as my dev machine. Make sure you have python 3.6 (or above) and node 10.x installed.
 
 checkout source code
 ```bash

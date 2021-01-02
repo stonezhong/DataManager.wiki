@@ -60,11 +60,16 @@ source ~/dm/.venv/bin/activate
 mordor -a init-host -o mordortest
 ```
 
+Build and deploy
 ```
 cd ~/dm/DataManager/server
 pysassc explorer/templates/css/main.scss explorer/static/css/main.css
 npm run build-prod
 mordor -a stage -p dm -s test --update-venv T
 mordor -a stage -p dmapps -s test --update-venv T
+```
 
+Initialize
+```
+mordor -a run -p dm -s test -cmd="setup-airflow"
 ```

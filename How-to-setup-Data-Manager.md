@@ -53,8 +53,14 @@ yum install java-1.8.0-openjdk
 ```
 
 # Deploy Data Manager and Data Application to target
+
+First, initialize target for mordor
 ```
 source ~/dm/.venv/bin/activate
+mordor -a init-host -o mordortest
+```
+
+```
 cd ~/dm/DataManager/server
 pysassc explorer/templates/css/main.scss explorer/static/css/main.css
 npm run build-prod

@@ -1,10 +1,10 @@
 # Indexes
-* [Step 1: Prepare](#step-1-prepare)
+* [Prepare](#prepare)
     * [Prepare dev machine](#prepare-dev-machine)
     * [Prepare target machine](#prepare-target-machine)
 * [Deploy Data Manager and Data Application to target](#deploy-data-manager-and-data-application-to-target)
 
-# Step 1: Prepare
+# Prepare
 ## Prepare dev machine
 I use Ubuntu 18.04 as my dev machine. Make sure you have python 3.6 (or above) and node 10.x installed.
 
@@ -73,4 +73,23 @@ Initialize
 ```
 mordor -a run -p dm -s test -cmd="-a setup-airflow"
 mordor -a run -p dm -s test -cmd="-a setup-dm"
+```
+
+# Start
+```bash
+# login to the target
+
+# To start datamanager web
+eae dm
+python manage.py runserver 0.0.0.0:8888
+
+# To start datamanager scheduler
+eae dm
+./scheduler.py
+
+# start airflow
+airflow/.venv/bin/activate
+airflow scheduler -D
+airflow webserver -D -p 8080
+
 ```

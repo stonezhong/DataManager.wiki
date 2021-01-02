@@ -98,4 +98,8 @@ airflow/.venv/bin/activate
 airflow scheduler -D
 airflow webserver -D -p 8080
 
+# If you have firewall, you need to open port
+sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=8888/tcp
+sudo firewall-cmd --reload
 ```

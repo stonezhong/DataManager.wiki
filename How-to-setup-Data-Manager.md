@@ -16,11 +16,20 @@ git clone https://github.com/stonezhong/DataManager.git
 ```
 
 create a directory `~/dm/.mordor`, copy content from xyz
-```
+```bash
 mkdir ~/dm/.mordor
+
+# modify ~/dm/.mordor/config.json, make sure it fits your environment
 ```
 
-
+create a virtual environment
+```bash
+mkdir ~/dm/.venv
+python3 -m venv ~/dm/.venv
+source ~/dm/.venv/bin/activate
+pip install pip setuptools --upgrade
+pip install wheel mordor2 libsass
+```
 
 
 

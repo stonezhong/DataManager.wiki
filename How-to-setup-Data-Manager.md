@@ -16,7 +16,7 @@ git clone https://github.com/stonezhong/DataManager.git
 ```
 
 create a directory `~/dm/.mordor`, here are some examples:
-* [for local pyspack](https://s3.console.aws.amazon.com/s3/buckets/data-manager-docs?region=us-west-2&prefix=mordor_configs/locak-pyspark/configs/)
+* [for local pyspack](https://s3.console.aws.amazon.com/s3/buckets/data-manager-docs?region=us-west-2&prefix=mordor_configs/locak-pyspark/)
 
 ```bash
 mkdir ~/dm/.mordor

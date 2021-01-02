@@ -6,16 +6,21 @@
 
 # Step 1: Prepare
 ## Prepare dev machine
-I use Ubuntu 18.04 as my dev machine. I need to create a virtual environ
+I use Ubuntu 18.04 as my dev machine. 
 
+checkout source code
 ```bash
 mkdir ~/dm
 cd ~/dm
 git clone https://github.com/stonezhong/DataManager.git
-mkdir ~/dm/.mordor
-# Make sure you have the files like here
-
 ```
+
+create a directory `~/dm/.mordor`, copy content from xyz
+```
+mkdir ~/dm/.mordor
+```
+
+
 
 
 

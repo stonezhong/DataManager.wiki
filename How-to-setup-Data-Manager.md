@@ -52,6 +52,9 @@ yum install tmux mysql-devel graphviz
 Optionally, if you want to use pyspark, you need to install JRE,
 ```bash
 yum install java-1.8.0-openjdk
+
+# on Oracle Linux 8, you can do
+yum install jdk1.8
 ```
 
 # Deploy Data Manager and Data Application to target

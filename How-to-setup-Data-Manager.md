@@ -42,7 +42,7 @@ export MORDOR_CONFIG_DIR=~/dm/.mordor
 
 ## Prepare target machine
 
-My target machine is CentOS 7.
+My target machine is CentOS 7. In this example, the target machine is `dmdemo2`
 
 Install some necessary OS packages
 ```bash
@@ -62,7 +62,7 @@ yum install jdk1.8
 First, initialize target for mordor
 ```
 source ~/dm/.venv/bin/activate
-mordor -a init-host -o mordortest
+mordor -a init-host -o dmdemo2
 ```
 
 Build and deploy

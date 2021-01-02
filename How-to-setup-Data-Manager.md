@@ -5,15 +5,19 @@
 * [Build and Deploy Data Applications](#build-and-deploy-data-applications)
 
 # Step 1: Prepare
-
-* You need to prepare a dev machine and a target machine
-* dev machine is where you checkout source code, build and run deployment code
-* target machine is where data manager runs
-
 ## Prepare dev machine
-<details>
-<summary></summary>
-</details>
+I use Ubuntu 18.04 as my dev machine. I need to create a virtual environ
+
+```bash
+mkdir ~/dm
+cd ~/dm
+git clone https://github.com/stonezhong/DataManager.git
+mkdir ~/dm/.mordor
+# Make sure you have the files like here
+
+```
+
+
 
 ## Prepare target machine
 <details>

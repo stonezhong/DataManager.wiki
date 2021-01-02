@@ -3,6 +3,7 @@
     * [Prepare dev machine](#prepare-dev-machine)
     * [Prepare target machine](#prepare-target-machine)
 * [Deploy Data Manager and Data Application to target](#deploy-data-manager-and-data-application-to-target)
+* [Build Data Applications](#build-data-applications)
 
 # Prepare
 ## Prepare dev machine
@@ -106,7 +107,7 @@ sudo firewall-cmd --zone=public --permanent --add-port=8888/tcp
 sudo firewall-cmd --reload
 ```
 
-# build Data Applications
+# Build Data Applications
 ```bash
 # on target
 eae dmapps

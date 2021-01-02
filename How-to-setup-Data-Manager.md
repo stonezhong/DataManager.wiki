@@ -16,8 +16,9 @@ cd ~/dm
 git clone https://github.com/stonezhong/DataManager.git
 ```
 
-create a directory `~/dm/.mordor`, here are some examples:
-* [for local pyspack](https://s3.console.aws.amazon.com/s3/buckets/data-manager-docs?region=us-west-2&prefix=mordor_configs/locak-pyspark/)
+create a directory `~/dm/.mordor`, in order to config mordor, you can reference some examples:
+* [For local pyspack](https://github.com/stonezhong/DataManager/tree/master/mordor-config-examples/local-pyspark)
+* [For oci DataFlow](https://github.com/stonezhong/DataManager/tree/master/mordor-config-examples/oci-dataflow)
 
 ```bash
 mkdir ~/dm/.mordor

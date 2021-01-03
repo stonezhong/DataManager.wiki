@@ -19,6 +19,7 @@ git clone https://github.com/stonezhong/DataManager.git
 create a directory `~/dm/.mordor`, in order to config mordor, you can reference some examples:
 * [For local pyspack](https://github.com/stonezhong/DataManager/tree/master/mordor-config-examples/local-pyspark)
 * [For oci DataFlow](https://github.com/stonezhong/DataManager/tree/master/mordor-config-examples/oci-dataflow)
+* [For livy/HDFS](https://github.com/stonezhong/DataManager/tree/master/mordor-config-examples/livy)
 
 ```bash
 mkdir ~/dm/.mordor

@@ -1,6 +1,7 @@
 # Indexes
 * [Brief](#Brief)
 * [Overall Working Model](#overall-working-model)
+* [Supported Platforms](#supported-platforms)
 * [Features](#Features)
     * [Cloud Provider Agnostic](#cloud-provider-agnostic)
     * [Create Data Pipeline with UI](#create-data-pipeline-with-ui)
@@ -17,6 +18,80 @@ Data Manager is a one stop shop as Apache Spark based data lake management platf
 
 # Overall Working Model
 ![Pipeline Execution Diagram](https://raw.githubusercontent.com/stonezhong/DataManager/master/docs/images/pipeline_diagram.png)
+
+# Supported Platforms
+<table>
+    <tr>
+        <td>
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Apache_Spark_logo.svg/1200px-Apache_Spark_logo.svg.png"
+                width="120px"
+            />
+        </td>
+        <td>You setup your own Apache Spark Cluster.</td>
+    </tr>
+    <tr>
+        <td>
+            <img src="https://miro.medium.com/max/700/1*qgkjkj6BLVS1uD4mw_sTEg.png" width="120px" />
+        </td>
+        <td>
+            Use <a href="https://pypi.org/project/pyspark/">PySpark</a> package, fully compatible to other spark platform, allows you to test your pipeline in a single computer.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="https://databricks.com/wp-content/uploads/2019/02/databricks-generic-tile.png" width="120px">
+        </td>
+        <td>You host your spark cluster in <a href="https://databricks.com/">databricks</a></td>
+    </tr>
+    <tr>
+        <td>
+            <img
+                src="https://blog.ippon.tech/content/images/2019/06/emrlogogo.png"
+                width="120px"
+            />
+        </td>
+        <td>You host your spark cluster in <a href="https://aws.amazon.com/emr/">Amazon AWS EMR</a></td>
+    </tr>
+    <tr>
+        <td>
+            <img
+                src="https://d15shllkswkct0.cloudfront.net/wp-content/blogs.dir/1/files/2020/07/100-768x402.jpeg"
+                width="120px"
+            />
+        </td>
+        <td>You host your spark cluster in <a href="https://cloud.google.com/dataproc">Google Cloud</a></td>
+    </tr>
+    <tr>
+        <td>
+            <img
+                src="https://apifriends.com/wp-content/uploads/2018/05/HDInsightsDetails.png"
+                width="120px"
+            />
+        </td>
+        <td>You host your spark cluster in <a href="https://azure.microsoft.com/en-us/services/hdinsight/">Microsoft Azure HDInsight</a></td>
+    </tr>
+    <tr>
+        <td>
+            <img
+                src="https://cdn.app.compendium.com/uploads/user/e7c690e8-6ff9-102a-ac6d-e4aebca50425/d3598759-8045-4b7f-9619-0fed901a9e0b/File/a35b11e3f02caf5d5080e48167cf320c/1_xtt86qweroeeldhjroaaaq.png"
+                width="120px"
+            />
+        </td>
+        <td>
+            You host your spark cluster in <a href="https://www.oracle.com/big-data/data-flow/">Oracle Cloud Infrastructure, Data Flow Service</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/2/24/IBM_Cloud_logo.png"
+                width="120px"
+            />
+        </td>
+        <td>You host your spark cluster in <a href="https://www.ibm.com/products/big-data-and-analytics">IBM Cloud</a></td>
+    </tr>
+</table>
 
 # Features
 

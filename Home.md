@@ -14,7 +14,6 @@
 * [Data Application Specification](Data-Application-Specification)
 * Howtos
     * [How to setup Data Manager](How-to-setup-Data-Manager)
-    * [How to setup airflow](How-to-setup-airflow)
     * [How to build and deploy data applications](How-to-build-and-deploy-data-applications)
     * [How to create test pipeline](How-to-create-test-pipeline)
     * [Integrate Data Application to Oracle Cloud Infrastructure](Integrate-Data-Application-to-Oracle-Cloud-Infrastructure)

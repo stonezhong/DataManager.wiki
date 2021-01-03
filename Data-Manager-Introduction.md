@@ -6,6 +6,7 @@
     * [Cloud Provider Agnostic](#cloud-provider-agnostic)
     * [Create Data Pipeline with UI](#create-data-pipeline-with-ui)
     * [Schedule Pipelines with UI](#schedule-pipelines-with-ui)
+    * [Data Catalog](#data-catalog)
     * [Data Lineage](#data-lineage)
     * [Pipeline / Asset dependency](#pipeline-asset-dependency)
     * [View Schema for Dataset](#view-schema-for-dataset)
@@ -117,6 +118,9 @@ It allows non-programmer to create pipeline via UI, the pipeline can have multip
 User can schedule the execution of pipeline with UI. It will execute all the pipelines related to the category of the scheduler, when these pipelines are invoked, they will use shared context defined in this scheduler.
 
 ![alt text](http://data-manager-docs.s3-website-us-west-2.amazonaws.com/scheduler-ui.png "Scheduler UI")
+
+## Data Catalog
+It provides a data catalog which tracks all datasets and assets. The data catalog has a REST API for client to query and register dataset and asset.
 
 ## Data Lineage
 

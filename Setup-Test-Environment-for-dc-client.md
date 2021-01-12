@@ -5,5 +5,6 @@ mkdir .testenv
 python3 -m venv .testenv
 source .testenv/bin/activate
 pip install pip setuptools --upgrade
-pip install wheel pytest mock tox hypothesis
+pip install wheel
+pip install -r requirements.txt
 ```

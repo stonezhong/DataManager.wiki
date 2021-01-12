@@ -8,7 +8,7 @@
 <br />
 
 # Test
-* [Setup Test Environment](Setup-Test-Environment)
+* [Setup Test Environment for Data Manager Server](Setup-Test-Environment-for-Data-Manager-Server)
 
 # Developers documents
 * [Data Application Specification](Data-Application-Specification)

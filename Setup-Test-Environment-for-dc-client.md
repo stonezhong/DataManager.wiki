@@ -1,6 +1,6 @@
 # create test environment
 ```bash
-cd ~/dm/DataManager/client/dc_client
+cd ~/dm/DataManager/client/dc_client/test
 mkdir .testenv
 python3 -m venv .testenv
 source .testenv/bin/activate

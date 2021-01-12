@@ -1,11 +1,6 @@
-* [Brief](#Brief)
+* [Brief](#brief)
 * [Setup](#setup)
-
-* [Create virtual environment](#Create-virtual-environment)
-* [Setup config for test](#Setup-config-for-test)
-    * [db.json](#dbjson)
-    * [django.json](#djangojson)
-* [Run tests](#Run-tests)
+* [Run tests](#run-tests)
 * References
     * [Django Testing](https://docs.djangoproject.com/en/3.1/topics/testing/overview/)
 

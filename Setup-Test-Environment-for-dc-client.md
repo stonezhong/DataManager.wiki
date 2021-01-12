@@ -7,4 +7,6 @@ source .testenv/bin/activate
 pip install pip setuptools --upgrade
 pip install wheel
 pip install -r requirements.txt
+# install dc-client
+pip install -e ~/dm/DataManager/client/dc_client
 ```

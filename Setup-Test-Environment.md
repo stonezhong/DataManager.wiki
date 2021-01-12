@@ -14,8 +14,15 @@ Test is critical to keep the project in high quality. This article record how I 
 
 <b>I created a test deployment and run all the test in that deployment.</b>
 
-# Common commands
-```
+# setup
+* You may want to read [How to setup Data Manager](How-to-setup-Data-Manager)
+
+```bash
+# my mordor config is located at ~/dm/deployment_configs/home
+export MORDOR_CONFIG_DIR=~/dm/deployment_configs/home
+
+# initialize the host for mordoor
+mordor -a init-hosot -o trentor
 ```
 
 # Set environment variables

@@ -1,1 +1,9 @@
-# Blah...
+# create test environment
+```bash
+cd ~/dm/DataManager/client/dc_client
+mkdir .testenv
+python3 -m venv .testenv
+source .testenv/bin/activate
+pip install pip setuptools --upgrade
+pip install wheel pytest mock tox hypothesis
+```

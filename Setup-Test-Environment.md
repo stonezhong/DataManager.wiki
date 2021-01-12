@@ -23,6 +23,9 @@ export MORDOR_CONFIG_DIR=~/dm/deployment_configs/home
 
 # initialize the host for mordoor
 mordor -a init-hosot -o trentor
+
+# deploy the code
+mordor -a stage -p dm -s test --update-venv
 ```
 
 # Set environment variables

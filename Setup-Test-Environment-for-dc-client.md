@@ -10,3 +10,10 @@ pip install -r requirements.txt
 # install dc-client
 pip install -e ~/dm/DataManager/client/dc_client
 ```
+
+# run tests
+```bash
+cd ~/dm/DataManager/client/dc_client/test
+source .testenv/bin/activate
+pytest
+```

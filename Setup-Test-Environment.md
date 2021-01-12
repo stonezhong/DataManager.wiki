@@ -1,4 +1,5 @@
 * [Brief](#Brief)
+* [Common commands](#common-commands)
 * [Set environment variables](#Set-environment-variables)
 * [Create virtual environment](#Create-virtual-environment)
 * [Setup config for test](#Setup-config-for-test)
@@ -10,6 +11,12 @@
 
 # Brief
 Test is critical to keep the project in high quality. This article record how I setup test environment in my dev machine.
+
+You can create a test deployment and run all the test in that deployment
+
+# Common commands
+```
+```
 
 # Set environment variables
 ```bash

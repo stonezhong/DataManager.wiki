@@ -27,5 +27,15 @@ mordor -a stage -p dm -s test --update-venv
 ```bash
 # run all tests
 eae dm
-python manage.py test -v=2
+python manage.py test
+
+(dm-0.0.1) stonezhong@trentor ~/DATA_DISK/mordor/apps/dm/current $ python manage.py test 
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 1.224s
+
+OK
+Destroying test database for alias 'default'...
 ```

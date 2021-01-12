@@ -9,6 +9,7 @@
 
 # Test
 * [Setup Test Environment for Data Manager Server](Setup-Test-Environment-for-Data-Manager-Server)
+* [Setup Test Environment for dc-client](Setup-Test-Environment-for-dc-client)
 
 # Developers documents
 * [Data Application Specification](Data-Application-Specification)

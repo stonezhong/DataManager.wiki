@@ -26,7 +26,12 @@ mordor -a init-hosot -o trentor
 
 # deploy the code
 mordor -a stage -p dm -s test --update-venv
+
+# run all tests
+eae dm
+python manage.py test -v=2
 ```
+
 
 # Set environment variables
 ```bash

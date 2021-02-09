@@ -99,7 +99,7 @@ eae dm
 ./scheduler.py
 
 # start airflow
-airflow/.venv/bin/activate
+source ~/airflow/.venv/bin/activate
 airflow scheduler -D
 airflow webserver -D -p 8080
 

@@ -5,6 +5,7 @@
 * [Data Manager Concepts](Data-Manager-Concepts)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
 * [Pipeline Execution Diagram](Pipeline-Execution-Diagram)
+* [Quick Start](Quick-Start)
 <br />
 
 # Test

@@ -17,4 +17,9 @@ eae dmapps
 ```
 
 ## Register with Data Manager
-The purpose of this step is to let Data Manager know you have this data application.
+The purpose of this step is to let Data Manager know you have this data application. To do this, you need to login to Data Manager, then
+* Click menu "Application", then create button "Create"
+* set name to `Import Trading Data`
+* set team to `trading`
+* set description to `Application to generate Trading Samples`
+* set Location to `hdfs:///beta/etl/apps/generate_trading_samples/1.0.0.0`

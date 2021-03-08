@@ -18,8 +18,63 @@ eae dmapps
 
 ## Register with Data Manager
 The purpose of this step is to let Data Manager know you have this data application. To do this, you need to login to Data Manager, then
-* Click menu "Application", then create button "Create"
+* Click menu "Application", then click button "Create"
 * set name to `Import Trading Data`
 * set team to `trading`
 * set description to `Application to generate Trading Samples`
 * set Location to `hdfs:///beta/etl/apps/generate_trading_samples/1.0.0.0`
+
+# Create a pipeline
+Now, let's create a pipeline to ingest the trading sample data. 
+* Click the menu "Pipelines", then click button "Create"
+In "Basic Info" tab:
+* set name to `import-trading-data`
+* set team to `trading`
+* set category to `daily-trading`
+* set type to `simple-flow`
+
+In "Tasks" tab:
+* Create task `begin`
+    * name is `begin`
+    * type is `Dummy`
+* create task `import-trading-data-nasdaq`
+    * name is `import-trading-data-nasdaq`
+    * type is `Application`
+    * Select "Import Trading Data" application
+    * set arguments to `{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///data"}`
+* create task `import-trading-data-nyse`
+    * name is `import-trading-data-nyse`
+    * type is `Application`
+    * Select "Import Trading Data" application
+    * set arguments to `{"action": "import-data", "market": "NYSE", "data_root":"hdfs:///data"}`
+* create task `create-view`
+    * name is `create-view`
+    * type is `Application`
+    * Select "Import Trading Data" application
+    * set arguments to below
+```
+{
+    "action": "create-view", 
+    "loader": {
+        "name": "union",
+        "args": {
+            "dsi_paths": [
+                "{{xcom['import-trading-data-nasdaq'].dsi_path}}",
+                "{{xcom['import-trading-data-nyse'].dsi_path}}"
+            ]
+        }
+    }
+}
+```
+* Create task `end`
+    * name is `end`
+    * type is `Dummy`
+
+Set dependency, so we have
+```
+begin --> import-trading-data-nasdaq
+begin --> import-trading-data-nyse
+import-trading-data-nyse --> create-view
+import-trading-data-nyse --> create-view
+create-view --> end
+```

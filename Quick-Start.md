@@ -83,6 +83,32 @@ Now, let's create a pipeline to ingest the trading sample data.
                     </li>
                 </ul>
             </li>
+
+            <li>create task <code>create-view</code>
+                <ul>
+                    <li>name is <code>create-view</code></li>
+                    <li>type is <code>Application</code></li>
+                    <li>Select "Import Trading Data" application</li>
+                    <li>set arguments to below
+<pre>
+```json
+{
+    "action": "create-view", 
+    "loader": {
+        "name": "union",
+        "args": {
+            "dsi_paths": [
+                "{{xcom['import-trading-data-nasdaq'].dsi_path}}",
+                "{{xcom['import-trading-data-nyse'].dsi_path}}"
+            ]
+        }
+    }
+}
+```
+</pre>
+                    </li>
+                </ul>
+            </li>
         </ul>
     </li>
 </ul>

@@ -3,6 +3,7 @@
 	* [Build and deploy](#build-and-deploy)
 	* [Register with Data Manager](#register-with-data-manager)
 * [Create a pipeline](#create-a-pipeline)
+* [Create a scheduler](#create-a-scheduler)
 
 # Brief
 This article discuss how to use Data Manager UI after you have installed it.

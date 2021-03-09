@@ -1,4 +1,4 @@
-	* [Brief](#brief)
+* [Brief](#brief)
 * [The sample Data Application](#the-sample-data-application)
 	* [Build and deploy](#build-and-deploy)
 	* [Register with Data Manager](#register-with-data-manager)

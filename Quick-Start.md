@@ -92,6 +92,8 @@ Now, let's create a pipeline to ingest the trading sample data.
 <pre>
 {
     "action": "create-view", 
+    "dt": "{{dt}}",
+    "repo": "main",
     "loader": {
         "name": "union",
         "args": {

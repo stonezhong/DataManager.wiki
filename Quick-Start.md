@@ -5,6 +5,7 @@
 * [Create a pipeline](#create-a-pipeline)
 * [Create a scheduler](#create-a-scheduler)
 * [Unpause the pipeline](#unpause-the-pipeline)
+* [Create a SQL pipeline](#create-a-sql-pipeline)
 
 # Brief
 This article discuss how to use Data Manager UI after you have installed it.
@@ -145,3 +146,6 @@ then click button "Save changes"
 Since the pipeline is in "paused" status after it has been created. Let's unpause it.
 
 Click the menu "Pipelines", then click "import-trading-data" and click the button "unpause"
+
+# Create a SQL pipeline
+

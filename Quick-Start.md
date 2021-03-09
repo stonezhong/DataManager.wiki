@@ -51,7 +51,7 @@ Now, let's create a pipeline to ingest the trading sample data.
 		* type is `Application`
 		* Select "Import Trading Data" application
 		* set arguments to below
-```
+```json
 {
     "action": "create-view", 
     "loader": {
@@ -65,9 +65,10 @@ Now, let's create a pipeline to ingest the trading sample data.
     }
 }
 ```
-	* Create task `end`
-		* name is `end`
-		* type is `Dummy`
+
+* Create task `end`
+	* name is `end`
+	* type is `Dummy`
 
 * Set dependency, so we have
 ```
@@ -77,3 +78,5 @@ import-trading-data-nyse --> create-view
 import-trading-data-nyse --> create-view
 create-view --> end
 ```
+
+After pipeline is created, you can refresh the page to see the airflow DAG link.

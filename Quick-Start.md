@@ -80,3 +80,13 @@ create-view --> end
 ```
 
 After pipeline is created, you can refresh the page to see the airflow DAG link.
+
+# Create a scheduler
+Now, we need to create a scheduler so we can run this pipeline regularly. Click the button "Schedulers", then click the button "Create"
+* set name to `daily-trading`
+* set description to `daily trading scheduler`
+* set category to `daily-trading`
+* set team to `trading`
+* set Interval to `1 DAY` for this example
+* set Start to `2021-03-08 00:00:00` for example
+then click button "Save changes"

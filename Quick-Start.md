@@ -33,10 +33,10 @@ Now, let's create a pipeline to ingest the trading sample data.
     <li>Click the menu "Pipelines", then click button "Create"</li>
     <li>In "Basic Info" tab
         <ul>
-            <li>set name to `import-trading-data`</li>
-            <li>set team to `trading`</li>
-            <li>set category to `daily-trading`</li>
-            <li>set type to `simple-flow`</li>
+            <li>set name to <code>import-trading-data</code></li>
+            <li>set team to <code>trading</code></li>
+            <li>set category to <code>daily-trading</code></li>
+            <li>set type to <code>simple-flow</code></li>
         </ul>
     </li>
 </ul>

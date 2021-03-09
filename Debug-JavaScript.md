@@ -1,23 +1,7 @@
-* Change `server/build-js.sh`, from 
-```
-#!/bin/sh
+# To enable JavaScript debug:
+* make sure your mordor config file `django.json` has `"enable_debug_js": true`
+* make sure you set DM_STAGE to `beta` before you run `server/build.sh`
 
-npm run build-prod
-```
-
-to 
-```
-#!/bin/sh
-
-npm run build-dev
-```
-
-* Change `server/explorer/processors.py`, change to 
-```
-def environment(request):
-    return {
-        "ENV_is_production": False
-    }
-```
-
-* To debug reactjs, also need to install `React Developer Tools`
+# To disable JavaScript debug:
+* make sure your mordor config file `django.json` has `"enable_debug_js": false`
+* make sure you set DM_STAGE to `prod` before you run `server/build.sh`

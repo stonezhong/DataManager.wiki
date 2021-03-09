@@ -92,3 +92,8 @@ Now, we need to create a scheduler so we can run this pipeline regularly. Click 
 * set Interval to `1 DAY`
 * set Start to `2021-03-08 00:00:00` for example
 then click button "Save changes"
+
+* Unpause the pipeline
+Since the pipeline is in "paused" status after it has been created. Let's unpause it.
+
+Click the menu "Pipelines", then click "import-trading-data" and click the button "unpause"

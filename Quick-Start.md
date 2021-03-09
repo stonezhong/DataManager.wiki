@@ -149,3 +149,43 @@ Click the menu "Pipelines", then click "import-trading-data" and click the butto
 
 # Create a SQL pipeline
 
+Now, let's create another pipeline to do some data transformation using SQL statement.
+
+<ul>
+    <li>First, click the menu "Pipelines", then click button "create"</li>
+    <li>In "Basic Info" tab
+        <ul>
+            <li>set name to <code>get-top-picks</code></li>
+            <li>set team to <code>trading</code></li>
+            <li>set category to <code>daily-trading</code></li>
+            <li>set type to <code>simple-flow</code></li>
+        </ul>
+    </li>
+    <li>In "Tasks" tab:
+        <ul>
+            <li>Create task <code>get-top-pick</code> -- click the button "Add Task"
+                <ul>
+                    <li>type is <code>Spark-SQL</code></li>
+                    <li>Click button "Add Step" in tab Spark-SQL
+                        <ul>
+                            <li>set name to <code>get-top-picks</code></li>
+                            <li>import asset <code>tradings:1.0:1:/{{dt}}</code> as <code>tradings</code></li>
+                            <li>set SQL statement to below
+<pre>
+SELECT 
+    symbol, sum(amount) as volume
+FROM tradings
+GROUP BY symbol
+ORDER BY sum(amount)
+LIMIT 3
+</pre>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>
+
+

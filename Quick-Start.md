@@ -180,6 +180,11 @@ ORDER BY sum(amount)
 LIMIT 3
 </pre>
                             </li>
+                            <li>check "Write Output"</li>
+                            <li>set location to heck "Write Output"</li>
+                            <li>set Location to <code>hdfs:///beta/data/top_picks/{{dt}}.parquet</code></li>
+                            <li>set Asset Path to <code>top_picks:1.0:1:/{{dt}}</code></li>
+                            <li>Set datatime to <code>{{dt}} 00:00:00</code></li>
                         </ul>
                     </li>
                 </ul>

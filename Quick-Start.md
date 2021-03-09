@@ -46,11 +46,11 @@ Now, let's create a pipeline to ingest the trading sample data.
 		* type is `Application`
 		* Select "Import Trading Data" application
 		* set arguments to `{"action": "import-data", "market": "NYSE", "data_root":"hdfs:///beta/data/tradings"}`
-* create task `create-view`
-    * name is `create-view`
-    * type is `Application`
-    * Select "Import Trading Data" application
-    * set arguments to below
+	* create task `create-view`
+		* name is `create-view`
+		* type is `Application`
+		* Select "Import Trading Data" application
+		* set arguments to below
 ```
 {
     "action": "create-view", 
@@ -65,11 +65,11 @@ Now, let's create a pipeline to ingest the trading sample data.
     }
 }
 ```
-* Create task `end`
-    * name is `end`
-    * type is `Dummy`
+	* Create task `end`
+		* name is `end`
+		* type is `Dummy`
 
-Set dependency, so we have
+* Set dependency, so we have
 ```
 begin --> import-trading-data-nasdaq
 begin --> import-trading-data-nyse

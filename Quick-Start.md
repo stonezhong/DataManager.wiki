@@ -1,4 +1,4 @@
-* [Brief](#brief)
+	* [Brief](#brief)
 * [The sample Data Application](#the-sample-data-application)
 	* [Build and deploy](#build-and-deploy)
 	* [Register with Data Manager](#register-with-data-manager)
@@ -52,7 +52,35 @@ Now, let's create a pipeline to ingest the trading sample data.
                     <li>name is <code>import-trading-data-nasdaq</code></li>
                     <li>type is <code>Application</code></li>
                     <li>Select "Import Trading Data" application</li>
-                    <li>set arguments to <code>{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///beta/data/tradings"}</code></li>
+                    <li>set arguments to 
+                    <pre>
+{
+    "action": "import-data", 
+    "market": "NASDAQ", 
+    "base_location":"/", 
+    "repo":"main",
+    "dt": "{{dt}}"
+}
+</pre>
+                    </li>
+                </ul>
+            </li>
+            <li>create task <code>import-trading-data-nyse</code>
+                <ul>
+                    <li>name is <code>import-trading-data-nyse</code></li>
+                    <li>type is <code>Application</code></li>
+                    <li>Select "Import Trading Data" application</li>
+                    <li>set arguments to 
+                    <pre>
+{
+    "action": "import-data", 
+    "market": "NYSE", 
+    "base_location":"/", 
+    "repo":"main",
+    "dt": "{{dt}}"
+}
+</pre>
+                    </li>
                 </ul>
             </li>
         </ul>

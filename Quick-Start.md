@@ -71,7 +71,7 @@ Now, let's create a pipeline to ingest the trading sample data.
                     <li>type is <code>Application</code></li>
                     <li>Select "Import Trading Data" application</li>
                     <li>set arguments to 
-                    <pre>
+<pre>
 {
     "action": "import-data", 
     "market": "NYSE", 
@@ -83,7 +83,6 @@ Now, let's create a pipeline to ingest the trading sample data.
                     </li>
                 </ul>
             </li>
-
             <li>create task <code>create-view</code>
                 <ul>
                     <li>name is <code>create-view</code></li>
@@ -91,7 +90,6 @@ Now, let's create a pipeline to ingest the trading sample data.
                     <li>Select "Import Trading Data" application</li>
                     <li>set arguments to below
 <pre>
-```json
 {
     "action": "create-view", 
     "loader": {
@@ -104,61 +102,29 @@ Now, let's create a pipeline to ingest the trading sample data.
         }
     }
 }
-```
 </pre>
                     </li>
                 </ul>
             </li>
         </ul>
     </li>
-</ul>
-
-* In "Tasks" tab:
-	* Create task `begin` -- click the button "Add Task"
-		* name is `begin`
-		* type is `Dummy`
-	* create task `import-trading-data-nasdaq`
-		* name is `import-trading-data-nasdaq`
-		* type is `Application`
-		* Select "Import Trading Data" application
-		* set arguments to `{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///beta/data/tradings"}`
-	* create task `import-trading-data-nyse`
-		* name is `import-trading-data-nyse`
-		* type is `Application`
-		* Select "Import Trading Data" application
-		* set arguments to `{"action": "import-data", "market": "NYSE", "data_root":"hdfs:///beta/data/tradings"}`
-	* create task `create-view`
-		* name is `create-view`
-		* type is `Application`
-		* Select "Import Trading Data" application
-		* set arguments to below
-```json
-{
-    "action": "create-view", 
-    "loader": {
-        "name": "union",
-        "args": {
-            "dsi_paths": [
-                "{{xcom['import-trading-data-nasdaq'].dsi_path}}",
-                "{{xcom['import-trading-data-nyse'].dsi_path}}"
-            ]
-        }
-    }
-}
-```
-
-* Create task `end`
-	* name is `end`
-	* type is `Dummy`
-
-* Set dependency, so we have
-```
+    <li>Create task <code>end</code>
+        <ul>
+            <li>name is <code>end</code></li>
+            <li>type is <code>Dummy</code></li>
+        </ul>
+    </li>
+    <li>Set dependency, so we have
+<pre>
 begin --> import-trading-data-nasdaq
 begin --> import-trading-data-nyse
 import-trading-data-nyse --> create-view
 import-trading-data-nyse --> create-view
 create-view --> end
-```
+</pre>
+    </li>
+</ul>
+
 
 After pipeline is created, you can refresh the page to see the airflow DAG link.
 

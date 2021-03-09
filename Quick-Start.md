@@ -28,12 +28,19 @@ The purpose of this step is to let Data Manager know you have this data applicat
 
 # Create a pipeline
 Now, let's create a pipeline to ingest the trading sample data. 
-* Click the menu "Pipelines", then click button "Create"
-* In "Basic Info" tab:
-	* set name to `import-trading-data`
-	* set team to `trading`
-	* set category to `daily-trading`
-	* set type to `simple-flow`
+
+<ul>
+    <li>Click the menu "Pipelines", then click button "Create"</li>
+    <li>In "Basic Info" tab
+        <ul>
+            <li>set name to `import-trading-data`</li>
+            <li>set team to `trading`</li>
+            <li>set category to `daily-trading`</li>
+            <li>set type to `simple-flow`</li>
+        </ul>
+    </li>
+</ul>
+
 * In "Tasks" tab:
 	* Create task `begin` -- click the button "Add Task"
 		* name is `begin`

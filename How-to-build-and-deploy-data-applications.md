@@ -79,7 +79,7 @@ drwxr-xr-x   - root supergroup          0 2020-12-18 07:46 /etl-prod/apps/get_sc
 # Run an application
 ```bash
 # run the cli application
-./etl.py -a run -p spark-cli --version=1.0.0.0 --cli-mode
+./etl.py -a run -p spark_cli --version=1.0.0.0 --cli-mode
 
 # run a non-cli application remove the --cli-mode option, you can optionally add --input foo.json to feed the application with foo.json as input
 

@@ -2,7 +2,7 @@
 * [The sample Data Application](#the-sample-data-application)
 	* [Build and deploy](#build-and-deploy)
 	* [Register with Data Manager](#register-with-data-manager)
-
+* [Create a pipeline](#create-a-pipeline)
 
 # Brief
 This article discuss how to use Data Manager UI after you have installed it.
@@ -27,26 +27,25 @@ The purpose of this step is to let Data Manager know you have this data applicat
 # Create a pipeline
 Now, let's create a pipeline to ingest the trading sample data. 
 * Click the menu "Pipelines", then click button "Create"
-In "Basic Info" tab:
-* set name to `import-trading-data`
-* set team to `trading`
-* set category to `daily-trading`
-* set type to `simple-flow`
-
-In "Tasks" tab:
-* Create task `begin`
-    * name is `begin`
-    * type is `Dummy`
-* create task `import-trading-data-nasdaq`
-    * name is `import-trading-data-nasdaq`
-    * type is `Application`
-    * Select "Import Trading Data" application
-    * set arguments to `{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///data"}`
-* create task `import-trading-data-nyse`
-    * name is `import-trading-data-nyse`
-    * type is `Application`
-    * Select "Import Trading Data" application
-    * set arguments to `{"action": "import-data", "market": "NYSE", "data_root":"hdfs:///data"}`
+* In "Basic Info" tab:
+	* set name to `import-trading-data`
+	* set team to `trading`
+	* set category to `daily-trading`
+	* set type to `simple-flow`
+* In "Tasks" tab:
+	* Create task `begin` -- click the button "Add Task"
+		* name is `begin`
+		* type is `Dummy`
+	* create task `import-trading-data-nasdaq`
+		* name is `import-trading-data-nasdaq`
+		* type is `Application`
+		* Select "Import Trading Data" application
+		* set arguments to `{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///beta/data/tradings"}`
+	* create task `import-trading-data-nyse`
+		* name is `import-trading-data-nyse`
+		* type is `Application`
+		* Select "Import Trading Data" application
+		* set arguments to `{"action": "import-data", "market": "NYSE", "data_root":"hdfs:///beta/data/tradings"}`
 * create task `create-view`
     * name is `create-view`
     * type is `Application`

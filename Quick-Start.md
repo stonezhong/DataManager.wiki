@@ -39,6 +39,24 @@ Now, let's create a pipeline to ingest the trading sample data.
             <li>set type to <code>simple-flow</code></li>
         </ul>
     </li>
+    <li>In "Tasks" tab:
+        <ul>
+            <li>Create task <code>begin</code> -- click the button "Add Task"
+                <ul>
+                    <li>name is <code>begin</code></li>
+                    <li>type is <code>Dummy</code></li>
+                </ul>
+            </li>
+            <li>create task <code>import-trading-data-nasdaq</code>
+                <ul>
+                    <li>name is <code>import-trading-data-nasdaq</code></li>
+                    <li>type is <code>Application</code></li>
+                    <li>Select "Import Trading Data" application</li>
+                    <li>set arguments to <code>{"action": "import-data", "market": "NASDAQ", "data_root":"hdfs:///beta/data/tradings"}</code></li>
+                </ul>
+            </li>
+        </ul>
+    </li>
 </ul>
 
 * In "Tasks" tab:

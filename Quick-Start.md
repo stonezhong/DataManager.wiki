@@ -4,6 +4,7 @@
 	* [Register with Data Manager](#register-with-data-manager)
 * [Create a pipeline](#create-a-pipeline)
 * [Create a scheduler](#create-a-scheduler)
+* [Unpause the pipeline](#unpause-the-pipeline)
 
 # Brief
 This article discuss how to use Data Manager UI after you have installed it.
@@ -93,7 +94,7 @@ Now, we need to create a scheduler so we can run this pipeline regularly. Click 
 * set Start to `2021-03-08 00:00:00` for example
 then click button "Save changes"
 
-* Unpause the pipeline
+# Unpause the pipeline
 Since the pipeline is in "paused" status after it has been created. Let's unpause it.
 
 Click the menu "Pipelines", then click "import-trading-data" and click the button "unpause"

@@ -28,6 +28,8 @@
     <tr>
         <td>Our datalake uses AWS EMR and stores all assets in AWS S3, now we want to move the datalake to Google Cloud Platform and we need to change lots of code</td>
         <td>abstract-layer-for-asset-path, abstract-layer-for-spark-access</td>
-        <td>When you use RDBMS, how often do you need to worry about where in file system a table is stored? No. Data Manager has adopt the best practice from RDBMS, when you build pipeline, you refer to "local asset name" instead of physical location of the asset, Data Manager's Data Catalog maintain the mapping. So if you move your data lake from one location to other location, you can keep the logical asset name unchanged while change the physical location of the assets, all your investment in SQL statement in your pipeline will be protected and not broken.</td>
+        <td>First, when you use RDBMS, how often do you need to worry about where in file system a table is stored? No. Data Manager has adopt the best practice from RDBMS, when you build pipeline, you refer to "logical asset name" instead of physical location of the asset, Data Manager's Data Catalog maintain the mapping. So if you move your data lake from one location to other location, you can keep the logical asset name unchanged while change the physical location of the assets, all your investment in SQL statement in your pipeline will be protected and not broken.<br />
+        Second, with python package spark-etl, your code for build, deploy and launch spark job is build on top an abstract layer which fits most major public provider for apache Spark, such as AWS EMR, Oracle OCI DataFlow, etc. So when you want to move your data lake form one platform to another platform, the migration cost is very low.
+        </td>
     </tr>
 </table>

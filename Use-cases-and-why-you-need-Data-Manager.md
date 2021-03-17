@@ -17,6 +17,7 @@
                 <li>Browse all datasets with metadata, such as aithor, team, when it is published, schema, snippet, versions</li>
                 <li>Browse all assets for a given dataset</li>
             </ul>
+            Please checkout an example [here](https://prod.dmbricks.com/explorer/datasets)
         </td>
     </tr>
 </table>

@@ -5,7 +5,11 @@
 # Typical Data Lake Problems
 <table>
     <tr>
-        <td>Symptom</td>
-        <td>Solution</td>
+        <th>Symptom</th>
+        <th>Solution</th>
+    </tr>
+    <tr>
+        <td>A</td>
+        <td>B</td>
     </tr>
 </table>

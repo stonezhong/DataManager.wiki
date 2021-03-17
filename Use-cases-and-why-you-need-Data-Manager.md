@@ -25,4 +25,9 @@
         <td>Automation of ETL pipeline</td>
         <td>Data Manager allows user to build ETL pipeline using SQL statement, creation, deployment and schedule of the pipeline can be done via UI. <a href="https://prod.dmbricks.com/explorer/pipelines">Here</a> is an example</td>
     </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
 </table>

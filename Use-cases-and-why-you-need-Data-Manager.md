@@ -32,4 +32,16 @@
         Second, with python package spark-etl, your code for build, deploy and launch spark job is build on top an abstract layer which fits most major public provider for apache Spark, such as AWS EMR, Oracle OCI DataFlow, etc. So when you want to move your data lake form one platform to another platform, the migration cost is very low.
         </td>
     </tr>
+    <tr>
+        <td>In many cases, even the dataset has description, I am still having hard time to understand it, for example, I do not know how the dataset is being produced</td>
+        <td>data-linage</td>
+        <td>Data Catalog provides data linage information at asset level. When you view an asset, you will see followings:
+            <ul>
+                <li>List of other assets being uses when producing this asset</li>
+                <li>The application of SQL statement that produces this asset</li>
+                <li>List of other assets that is produced from this asset</li>
+            </ul>
+            <a href="https://prod.dmbricks.com/explorer/datasets">Here</a> is an example.
+        </td>
+    </tr>
 </table>

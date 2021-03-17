@@ -2,6 +2,10 @@
 * [Typical Data Lake Problems](#)
 
 # Use case scenarios
+If you are using an Apache Spark based Data Lake, Data Manager can help you!. Below is a typical Data Lake Architecture:
+
+<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/data-lake-architecture.png" />
+
 # Typical Data Lake Problems
 <table>
     <tr>

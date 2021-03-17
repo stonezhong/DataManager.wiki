@@ -26,8 +26,8 @@
         <td>Data Manager allows user to build ETL pipeline using SQL statement, creation, deployment and schedule of the pipeline can be done via UI. <a href="https://prod.dmbricks.com/explorer/pipelines">Here</a> is an example</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Our datalake uses AWS EMR and stores all assets in AWS S3, now we want to move the datalake to Google Cloud Platform and we need to change lots of code</td>
+        <td>abstract-layer-for-asset-path, abstract-layer-for-spark-access</td>
+        <td>When you use RDBMS, how often do you need to worry about where in file system a table is stored? No. Data Manager has adopt the best practice from RDBMS, when you build pipeline, you refer to "local asset name" instead of physical location of the asset, Data Manager's Data Catalog maintain the mapping. So if you move your data lake from one location to other location, you can keep the logical asset name unchanged while change the physical location of the assets, all your investment in SQL statement in your pipeline will be protected and not broken.</td>
     </tr>
 </table>

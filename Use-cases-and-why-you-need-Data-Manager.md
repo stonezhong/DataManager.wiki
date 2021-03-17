@@ -1,5 +1,5 @@
 * [Use case scenarios](#)
-* [Why you need data manager](#)
+* [Typical Data Lake Problems](#)
 
 # Use case scenarios
-# Why you need data manager
+# Typical Data Lake Problems

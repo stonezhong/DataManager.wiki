@@ -2,6 +2,7 @@
 * [The sample Data Application](#the-sample-data-application)
 	* [Build and deploy](#build-and-deploy)
 	* [Register with Data Manager](#register-with-data-manager)
+* [Create a Data Repository](#create-a-data-repo)
 * [Create a pipeline](#create-a-pipeline)
 * [Create a scheduler](#create-a-scheduler)
 * [Unpause the pipeline](#unpause-the-pipeline)

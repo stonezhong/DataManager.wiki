@@ -27,6 +27,20 @@ The purpose of this step is to let Data Manager know you have this data applicat
 * set description to `Application to generate Trading Samples`
 * set Location to `hdfs:///beta/etl/apps/generate_trading_samples/1.0.0.0`
 
+# Create a data repo
+<ul>
+    <li>Click the menu "Data Repositories"</li>
+    <li>set name to <code>main</code></li>
+    <li>set type to <code>Hadoop File System</code></li>
+    <li>set details to
+        <pre>
+{
+  "base_url": "hdfs:///beta/data"
+}
+        </pre>
+    </li>
+</ul>
+
 # Create a pipeline
 Now, let's create a pipeline to ingest the trading sample data. 
 

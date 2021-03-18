@@ -4,6 +4,7 @@
 
 # Typical Lakehouse and Data Manager
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png" />
+(To simplify the diagram, I excluded the real-time data streaming on purpose, we will discuss it in separate session)
 
 In typical lakehouse scenario, Data Manager is responsible for the followings:
 * It keep track all datasets and assets in a Data Catalog

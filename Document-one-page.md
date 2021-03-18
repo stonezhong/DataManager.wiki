@@ -147,7 +147,7 @@ Format 2: `dataset_name:major_version:minor_version:path:revision`. For example,
   <ul>
     <li>Spark-SQL task: The task executes bunch of SQL statements.</li>
     <li>Application task: The task executes a <a href="#Data Application">Data Application</a>.</li>
-    <li>Dummy: Do nothing, usually for flow control.</li>
+    <li>Dummy: Do nothing, usually acting as placeholder for flow control.</li>
   </ul>
 </p>
 

@@ -3,6 +3,7 @@
     * [Dataset](#Dataset)
         * [Dataset Path](#dataset-path)
     * [Asset](#Asset)
+        * [Asset Path](#asset-path)
     * [Data Application](#Data-Application)
     * [Pipeline](#Pipeline)
     * [Execution](#Execution)
@@ -122,7 +123,7 @@ Asset attributes:
 </tr>
 </table>
 
-### asset path
+### Asset Path
 It is a string that refers to an asset. 
 
 Format 1: name:major_version:minor_version:path. For example, "tradings:1.0:1:/2020-10-20" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1 and path of the asset is "/2020-10-20".

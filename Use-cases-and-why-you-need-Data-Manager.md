@@ -8,11 +8,11 @@
 </i>(To simplify the diagram, I excluded the real-time data streaming on purpose, we will discuss it in separate session)</i>
 
 In typical lakehouse scenario, Data Manager is responsible for the followings:
-* It keep track all datasets and assets in a Data Catalog
+* It keeps track all datasets and assets in a Data Catalog
     * It also tracks data linage for all assets.
-* It keep track all Data Applications -- it allow user to publish Data Applications for the lakehouse users.
-* It keep track all ETL pipelines
-    * It allow users to create ETL pipeline via UI
+* It keeps track all Data Applications -- it allows user to publish Data Applications for the lakehouse users.
+* It keeps track all ETL pipelines
+    * It allows users to create ETL pipeline via UI
     * Pipeline scheduling: it launches pipeline once a pipeline is ready to run.
 
 # Why you need to use Data Manager
@@ -30,7 +30,7 @@ If you are bothered by any of the following problems, you should consider try Da
         <td>Data Catalog</td>
         <td>Data Manager provides a Data Catalog, through it, you can 
             <ul>
-                <li>Browse all datasets with metadata, such as aithor, team, when it is published, schema, snippet, versions</li>
+                <li>Browse all datasets with metadata, such as author, team, when it is published, schema, snippet, versions</li>
                 <li>Browse all assets for a given dataset</li>
             </ul>
             Please checkout an example <a href="https://prod.dmbricks.com/explorer/datasets">her</a>

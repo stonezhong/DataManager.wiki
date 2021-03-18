@@ -9,11 +9,11 @@
 * [Quick Start](Quick-Start)
 <br />
 
-# Test
-* [Setup Test Environment for Data Manager Server](Setup-Test-Environment-for-Data-Manager-Server)
-* [Setup Test Environment for dc-client](Setup-Test-Environment-for-dc-client)
+
 
 # Developers documents
+* [Setup Test Environment for Data Manager Server](Setup-Test-Environment-for-Data-Manager-Server)
+* [Setup Test Environment for dc-client](Setup-Test-Environment-for-dc-client)
 * [Data Application Specification](Data-Application-Specification)
 * Howtos
     * [How to setup Data Manager](How-to-setup-Data-Manager)

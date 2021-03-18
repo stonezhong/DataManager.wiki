@@ -133,16 +133,12 @@ Format 2: `dataset_name:major_version:minor_version:path:revision`. For example,
 ## Data Application
 <p>A cross-platform Spark Application build on top of <a href="https://github.com/stonezhong/spark_etl">spark-etl</a></p>
 
-<ul>
-    <li>A Data Application can be used for data ingestion. Some other systems call such application "Connector"</li>
-    <li>A Data Application can be used for data transformation, for example, it can consume some assets and produces some assets.</li>
-</ul>
-
 * Data Application takes a JSON object as input
 * Data Application returns a JSON object as output
 * Data Application produces zero or more assets
 * Data Application follows the [spark-etl](https://github.com/stonezhong/spark_etl) standard, you can use [etl.py](https://github.com/stonezhong/DataManager/blob/master/data-apps/etl.py) to build, deploy data applications.
     * Therefore, Data Application can run on various Apache Spark platforms (such as AWS EMR, in-premise Apache Spark, Databricks or even PySpark) without modification.
+* A Data Application can be used for data ingestion. Some other systems call such application "Connector"
 
 ## Pipeline
 <p>A Pipeline has collection of tasks, and the dependencies between tasks forms a <a href="https://en.wikipedia.org/wiki/Directed_acyclic_graph">DAG</a>.</p>

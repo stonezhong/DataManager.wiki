@@ -20,7 +20,7 @@ A dataset is uniquely identified by name, major version, and minor version.
 </ul>
 </p>
 
-All attributes of dataset:
+Dataset attributes:
 <table>
 <tr>
     <th>Attribute</th>
@@ -60,19 +60,14 @@ All attributes of dataset:
 </tr>
 </table>
 
-### dataset path
-Is a string that refers to a dataset. It's format is name:major_version:minor_version. For example, "tradings:1.0:1" refers to dataset whose name is tradings, major version is 1.0 and minor version is 1.
+### Dataset Path
+It is a string that refers to a dataset. It's format is name:major_version:minor_version. For example, "tradings:1.0:1" refers to dataset whose name is tradings, major version is 1.0 and minor version is 1.
 
 ## Asset
 <p>Asset carries data and can be loaded as dataframe in Apache Spark.</p>
 
-<p>
-Asset belongs to dataset, and is uniquely identified by asset path within the dataset. 
-</p>
-
-<p>
-Asset can have many revisions. Given an asset, only the highest revision can be active, while others are deleted. 
-</p>
+<p>Asset belongs to dataset, and is uniquely identified by asset path within the dataset.</p>
+<p>Asset can have many revisions. Given an asset, only the highest revision can be active, while others are deleted. </p>
 
 Asset attributes:
 <table>
@@ -81,7 +76,7 @@ Asset attributes:
     <th>Description</th>
 </tr>
 <tr>
-    <td>path</td>
+    <td><b>path</b></td>
     <td>Uniquely identify an asset within a dataset.</td>
 </tr>
 <tr>
@@ -128,7 +123,7 @@ Asset attributes:
 </table>
 
 ### asset path
-Is a string that refers to an asset. 
+It is a string that refers to an asset. 
 
 Format 1: name:major_version:minor_version:path. For example, "tradings:1.0:1:/2020-10-20" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1 and path of the asset is "/2020-10-20".
 

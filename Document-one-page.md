@@ -121,10 +121,6 @@ Asset attributes:
     <td><b>Arguments</b></td>
     <td>Shows the arguments the application used when producing this asset.</td>
 </tr>
-<tr>
-    <td><b>Revision</b></td>
-    <td>The revision of the asset.</td>
-</tr>
 </table>
 
 ### Asset Path

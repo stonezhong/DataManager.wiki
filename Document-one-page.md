@@ -39,7 +39,7 @@ All attributes of dataset:
 </tr>
 <tr>
     <td><b>description</b></td>
-    <td>Document of the dataset, user should read description first in case having any questions.</td>
+    <td>Document of the dataset, it helps user to understand the dataset, usually written by author.</td>
 </tr>
 <tr>
     <td><b>team</b></td>

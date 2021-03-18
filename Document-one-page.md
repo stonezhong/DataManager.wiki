@@ -23,19 +23,19 @@ All attributes of dataset:
 <table>
 <tr>
     <td><b>name</b></td>
-    <td>The name of the dataset.</td>
+    <td>Name of the dataset.</td>
 </tr>
 <tr>
     <td><b>major version</b></td>
-    <td>The major version of the dataset.</td>
+    <td>Major version of the dataset.</td>
 </tr>
 <tr>
     <td><b>minor version</b></td>
-    <td>The minor version of the dataset, start from 1.</td>
+    <td>Minor version of the dataset, start from 1.</td>
 </tr>
 <tr>
     <td><b>author</b></td>
-    <td>The person who owns the dataset, user should contact this person in case having any questions.</td>
+    <td>Person who owns the dataset, user should contact this person in case having any questions.</td>
 </tr>
 <tr>
     <td><b>description</b></td>

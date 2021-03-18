@@ -4,10 +4,13 @@
 # Typical Lakehouse and Data Manager
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png" />
 
-# Use case scenarios
-If you are using an Apache Spark based Data Lake, Data Manager can help you!. Below is a typical Data Lake Architecture:
-
-<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/data-lake-architecture.png" />
+In typical lakehouse scenario, Data Manager is responsible for the followings:
+* It keep track all datasets and assets in a Data Catalog
+    * It also tracks data linage for all assets.
+* It keep track all Data Applications -- it allow user to publish Data Applications for the lakehouse users.
+* It keep track all ETL pipelines
+    * It allow users to create ETL pipeline via UI
+    * Pipeline scheduling: it launches pipeline once a pipeline is ready to run.
 
 # Typical Data Lake Problems
 <table>

@@ -76,6 +76,10 @@ Asset can have many revisions. Given an asset, only the highest revision can be 
 Asset attributes:
 <table>
 <tr>
+    <th>Attribute</th>
+    <th>Description</th>
+</tr>
+<tr>
     <td>path</td>
     <td>Uniquely identify an asset within a dataset.</td>
 </tr>

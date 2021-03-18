@@ -92,6 +92,11 @@ mordor -a run -p dm -s test -cmd="-a setup-dm"
 
 # To start datamanager web
 eae dm
+# In production environment, you can do below
+python -m pip install gunicorn
+gunicorn --workers=10 DataCatalog.wsgi -b 0.0.0.0:8888
+
+# In beta environment, you can do
 python manage.py runserver 0.0.0.0:8888
 
 # To start datamanager scheduler

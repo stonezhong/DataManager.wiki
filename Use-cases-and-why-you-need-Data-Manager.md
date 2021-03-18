@@ -1,5 +1,5 @@
 * [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
-* [Why you need to use Data Manager](#why-you-need-to-use-data-manager]
+* [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
 
 # Typical Lakehouse and Data Manager

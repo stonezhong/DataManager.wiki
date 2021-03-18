@@ -59,18 +59,22 @@ All attributes of dataset:
 Is a string that refers to a dataset. It's format is name:major_version:minor_version. For example, "tradings:1.0:1" refers to dataset whose name is tradings, major version is 1.0 and minor version is 1.
 
 ## Asset
-<p>An asset carries data and can be loaded as dataframe in Apache Spark.</p>
+<p>Asset carries data and can be loaded as dataframe in Apache Spark.</p>
 
 <p>
-Asset belongs to dataset, and is uniquely identified by path with the dataset. 
+Asset belongs to dataset, and is uniquely identified by asset path within the dataset. 
 </p>
 
 <p>
-Asset can have many revisions. Only the asset with the highest revision can be active. 
+Asset can have many revisions. Given an asset, only the highest revision can be active, while others are deleted. 
 </p>
 
-Other attributes:
+Asset attributes:
 <table>
+<tr>
+    <td>path</td>
+    <td>Uniquely identify an asset within a dataset.</td>
+</tr>
 <tr>
     <td><b>Publish Time</b></td>
     <td>The time when the asset is published.</td>

@@ -1,6 +1,7 @@
 # Indexes
 * [Concepts](#Concepts)
     * [Dataset](#Dataset)
+        * [Dataset Path](#dataset-path)
     * [Asset](#Asset)
     * [Data Application](#Data-Application)
     * [Pipeline](#Pipeline)

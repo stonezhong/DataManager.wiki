@@ -12,7 +12,11 @@
 <p>A dataset is a collection of asserts of the same schema.</p>
 
 <p>
-A dataset is uniquely identified by name, major version, and minor version. If name is the same, if major version is different, then the schema could be totally incompatible. If only minor version is different, then the schema of dataset with higher minor version should be backward compatible with the schema of dataset with lower minor version.
+A dataset is uniquely identified by name, major version, and minor version. 
+<ul>
+    <li>You can bump the minor version if you change the schema which is compatible with the schema before the change</li>
+    <li>You need to bump the major version if you change the schema which is <b>not compatible</b> with the schema before the change</li>
+</ul>
 </p>
 
 Other attributes:

@@ -1,4 +1,4 @@
-* [Use case scenarios](#)
+* [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
 * [Typical Data Lake Problems](#)
 
 # Typical Lakehouse and Data Manager

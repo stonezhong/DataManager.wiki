@@ -131,7 +131,12 @@ Format 1: `dataset_name:major_version:minor_version:path`. For example, "trading
 Format 2: `dataset_name:major_version:minor_version:path:revision`. For example, "tradings:1.0:1:/2020-10-20:0" refers to asset, belongs to dataset whose name is tradings, major version is 1.0, minor version is 1, path of the asset is "/2020-10-20" and revision is 0.
 
 ## Data Application
-<p>An application that produces assets.</p>
+<p>A cross-platform Spark Application build on top of <a href="https://github.com/stonezhong/spark_etl">spark-etl</a></p>
+
+<ul>
+    <li>A Data Application can be used for data ingestion. Some other systems call such application "Connector"</li>
+    <li>A Data Application can be used for data transformation, for example, it can consume some assets and produces some assets.</li>
+</ul>
 
 * Data Application takes a JSON object as input
 * Data Application returns a JSON object as output

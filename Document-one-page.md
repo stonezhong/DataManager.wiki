@@ -22,8 +22,8 @@ A dataset is uniquely identified by name, major version, and minor version.
 All attributes of dataset:
 <table>
 <tr>
-    <th><code>attribute</code></th>
-    <td><code>description</code></th>
+    <th>Attribute</th>
+    <th>Description</th>
 </tr>
 <tr>
     <td><b>name</b></td>

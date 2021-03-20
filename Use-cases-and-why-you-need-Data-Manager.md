@@ -20,6 +20,18 @@ In typical lakehouse scenario, Data Manager is responsible for the followings:
 
 # Data Manager Features
 ## Data Catalog
+Data Manager provides data catalog that has the following features:
+* For dataset publisher, it has a set of REST APIs that:
+    * dataset publisher can publish dataset, set description, schema, sample data, schema description per column, primary key, uniqe key, foreign key.
+    * dataset publisher can set constraints. (constraints helps others to understand the data)
+    * publisher can maintain schema evolution by using major version, minor version
+* For data consumers, it allows them to:
+    * a set of REST API that allow consumer find physical location from the abstract asset path. (same as RDBMS, when using RDBMS, you do not need to remember which file stores a table, you just deal with tables)
+    * data consumer can browse all datasets.
+    * data consumer can search datasets by schema information. For example, find all dataset that has a column.
+    * data consumer can search datasets by glossary. If the dataset is associated with glossary, it will show up in the search result. (this is because publisher can refer to glossary when describe a dataset or a column)
+    * data consumer can view dataset schema and sample data.
+    * data consumer can view dataset metadata, such as publisher, description, etc. So data consumer can contact data publisher for any questions.
 
 
 # Why you need to use Data Manager

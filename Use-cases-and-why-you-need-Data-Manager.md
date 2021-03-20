@@ -8,15 +8,6 @@
 # Typical Lakehouse and Data Manager
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png" />
 
-</i>(To simplify the diagram, I excluded the real-time data streaming on purpose, we will discuss it in separate session)</i>
-
-In typical lakehouse scenario, Data Manager is responsible for the followings:
-* It keeps track all datasets and assets in a Data Catalog
-    * It also tracks data linage for all assets.
-* It keeps track all Data Applications -- it allows user to publish Data Applications for the lakehouse users.
-* It keeps track all ETL pipelines
-    * It allows users to create ETL pipeline via UI
-    * Pipeline scheduling: it launches pipeline once a pipeline is ready to run.
 
 # Data Manager Features
 ## Data Catalog

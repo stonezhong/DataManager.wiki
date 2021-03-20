@@ -1,4 +1,5 @@
 * [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
+* [Data Manager Features](#data-manager-features)
 * [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
 
@@ -14,6 +15,8 @@ In typical lakehouse scenario, Data Manager is responsible for the followings:
 * It keeps track all ETL pipelines
     * It allows users to create ETL pipeline via UI
     * Pipeline scheduling: it launches pipeline once a pipeline is ready to run.
+
+# Data Manager Features
 
 # Why you need to use Data Manager
 If you are bothered by any of the following problems, you should consider try Data Manager since it has solved those problems for you.

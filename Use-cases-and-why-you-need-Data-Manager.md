@@ -16,6 +16,9 @@ Data Manager provides data catalog, which makes Data Manager a place where data 
     * data publisher can publish dataset, set description, schema, sample data, schema description per column, primary key, uniqe key, foreign key.
     * dataset publisher can set constraints. (constraints helps others to understand the data)
     * publisher can maintain schema evolution by using major version, minor version
+        * bump major version when breaking change made to schema
+        * bump minor version when non-breaking change made to schema
+        * data publisher should notify data consumer about the schema change ahead, and produce asset for both old schema and new schema for a period of time to allow data consumer to update their pipeline.
 * For data consumers, it allows them to:
     * a set of REST APIs that allow data consumer to find physical location from the abstract asset path. (same as RDBMS, when using RDBMS, you do not need to remember which file stores a table, you just deal with tables)
     * data consumer can browse all datasets.

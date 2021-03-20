@@ -3,6 +3,7 @@
     * [Data Catalog](#data-catalog)
 * [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
+* [Glossary](#glossary)
 
 # Typical Lakehouse and Data Manager
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png" />

@@ -27,6 +27,7 @@ Data Manager provides data catalog, which makes Data Manager a marketplace that 
     * data consumer can view dataset schema and sample data. -- This also helps data consumer to understand data
     * data consumer can view dataset metadata, such as publisher, description, etc. So data consumer can contact data publisher for any questions.
 
+## A Data Pipeline Engine with self-serviceable Web UI
 
 
 # Why you need to use Data Manager
@@ -77,7 +78,9 @@ If you are bothered by any of the following problems, you should consider try Da
 </table>
 
 # Glossary
-## dataset
-## asset
-## data publisher
-## data consumer
+## Dataset
+## Asset
+## Data Publisher
+## Data Consumer
+## Data Application
+## Data Pipeline

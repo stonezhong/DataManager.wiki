@@ -67,3 +67,11 @@ If you are bothered by any of the following problems, you should consider try Da
         </td>
     </tr>
 </table>
+
+# Glossary
+<table>
+<tr>
+<th>term</th>
+<th>description</th>
+</tr>
+</table>

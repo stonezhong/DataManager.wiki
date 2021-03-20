@@ -27,55 +27,15 @@ Data Manager provides data catalog, which makes Data Manager a marketplace that 
     * data consumer can view dataset schema and sample data. -- This also helps data consumer to understand data
     * data consumer can view dataset metadata, such as publisher, description, etc. So data consumer can contact data publisher for any questions.
 
+## Data Manager is a marketplace for Data Application
+Data Application is required to build Data Pipelines. There are some built-in Data Application such as ExecuteSQL, however, data engineers can publish Data Applications, these Data Applications can be used when building Data Pipelines.
+
 ## A Data Pipeline Engine with self-serviceable Web UI
-
-
-# Why you need to use Data Manager
-If you are bothered by any of the following problems, you should consider try Data Manager since it has solved those problems for you.
-
-# Typical Lakehouse Problems
-<table>
-    <tr>
-        <th>Symptom</th>
-        <th>Category</th>
-        <th>Solution</th>
-    </tr>
-    <tr>
-        <td>Our data lake has too many assets, I have a hard time to find the asset I need.</td>
-        <td>Data Catalog</td>
-        <td>Data Manager provides a Data Catalog, through it, you can 
-            <ul>
-                <li>Browse all datasets with metadata, such as author, team, when it is published, schema, snippet, versions</li>
-                <li>Browse all assets for a given dataset</li>
-            </ul>
-            Please checkout an example <a href="https://prod.dmbricks.com/explorer/datasets">her</a>
-        </td>
-    </tr>
-    <tr>
-        <td>Our data team has 5 data engineers, 10 data scientists and analysts, and around 100 business users. User constantly need to build new ETL pipeline to add or enhance fact table, dimension table. However, all the request goes to those 5 data engineers since they need to write python code to build ETL pipeline and deploy the code to airflow, so data engineer becomes the bottleneck.</td>
-        <td>Automation of ETL pipeline</td>
-        <td>Data Manager allows user to build ETL pipeline using SQL statement, creation, deployment and schedule of the pipeline can be done via UI. <a href="https://prod.dmbricks.com/explorer/pipelines">Here</a> is an example</td>
-    </tr>
-    <tr>
-        <td>Our datalake uses AWS EMR and stores all assets in AWS S3, now we want to move the datalake to Google Cloud Platform and we need to change lots of code</td>
-        <td>abstract-layer-for-asset-path, abstract-layer-for-spark-access</td>
-        <td>First, when you use RDBMS, how often do you need to worry about where in file system a table is stored? No. Data Manager has adopt the best practice from RDBMS, when you build pipeline, you refer to "logical asset name" instead of physical location of the asset, Data Manager's Data Catalog maintain the mapping. So if you move your data lake from one location to other location, you can keep the logical asset name unchanged while change the physical location of the assets, all your investment in SQL statement in your pipeline will be protected and not broken.<br /><br />
-        Second, with python package spark-etl, your code for build, deploy and launch spark job is build on top an abstract layer which fits most major public provider for apache Spark, such as AWS EMR, Oracle OCI DataFlow, etc. So when you want to move your data lake form one platform to another platform, the migration cost is very low.
-        </td>
-    </tr>
-    <tr>
-        <td>In many cases, even the dataset has description, I am still having hard time to understand it, for example, I do not know how the dataset is being produced</td>
-        <td>data-linage</td>
-        <td>Data Catalog provides data linage information at asset level. When you view an asset, you will see followings:
-            <ul>
-                <li>List of other assets being uses when producing this asset</li>
-                <li>The application of SQL statement that produces this asset</li>
-                <li>List of other assets that is produced from this asset</li>
-            </ul>
-            <a href="https://prod.dmbricks.com/explorer/datasets">Here</a> is an example.
-        </td>
-    </tr>
-</table>
+With Data Manager, 
+* User can build Data Pipeline via Web UI
+    * Most of time, users can use Spark-SQL to build data pipeline.
+    * In rare cases, users can use Data Application to build data pipeline.
+* User can schedule data pipeline. Data Manager will run user defined Data Pipeline based on the user defined scheduling
 
 # Glossary
 ## Dataset

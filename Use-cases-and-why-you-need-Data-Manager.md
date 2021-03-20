@@ -1,6 +1,6 @@
 * [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
 * [Data Manager Features](#data-manager-features)
-    * [Data Catalog](#data-catalog)
+    * [Data Catalog: a data marketplace](#data-catalog)
 * [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
 * [Glossary](#glossary)
@@ -10,7 +10,7 @@
 
 
 # Data Manager Features
-## Data Catalog
+## Data Catalog: A data marketplace
 Data Manager provides data catalog, which makes Data Manager a marketplace that connects data publishers and data consumers, where data publishers can publish datasets, assets and data consumers can find datasets they are interested, and explore datasets and assets. Here are detailed features:
 * For data publisher, it has a set of REST APIs that:
     * data publisher can publish dataset, set description, schema, sample data, schema description per column, primary key, uniqe key, foreign key.

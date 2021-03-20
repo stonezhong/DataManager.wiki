@@ -37,6 +37,7 @@ With Data Manager,
     * Most of time, users can use Spark-SQL to build data pipeline.
     * In rare cases, users can use Data Application to build data pipeline.
 * User can schedule data pipeline. Data Manager will run user defined Data Pipeline based on the user defined scheduling
+* Data pipeline can consume dataset, and produce assets and publish dataset and/or asset to the data catalog.
 
 # Glossary
 ## Dataset

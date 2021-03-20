@@ -1,7 +1,7 @@
 * [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
 * [Data Manager Features](#data-manager-features)
     * [Data Catalog: a data marketplace](#data-catalog-a-data-marketplace)
-    * [Data Application Catalog: a data application marketplace](#)
+    * [Data Application Catalog: a data application marketplace](#data-application-catalog-a-data-application-marketplace)
 * [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
 * [Glossary](#glossary)

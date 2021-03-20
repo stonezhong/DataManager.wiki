@@ -1,5 +1,6 @@
 * [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
 * [Data Manager Features](#data-manager-features)
+    * [Data Catalog](#data-catalog)
 * [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
 
@@ -17,6 +18,8 @@ In typical lakehouse scenario, Data Manager is responsible for the followings:
     * Pipeline scheduling: it launches pipeline once a pipeline is ready to run.
 
 # Data Manager Features
+## Data Catalog
+
 
 # Why you need to use Data Manager
 If you are bothered by any of the following problems, you should consider try Data Manager since it has solved those problems for you.

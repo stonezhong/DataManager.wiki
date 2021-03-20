@@ -71,8 +71,16 @@ If you are bothered by any of the following problems, you should consider try Da
 
 # Glossary
 <table>
-<tr>
-<th>term</th>
-<th>description</th>
-</tr>
+    <tr>
+        <th>term</th>
+        <th>description</th>
+    </tr>
+    <tr>
+        <td>dataset</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>asset</td>
+        <td></td>
+    </tr>
 </table>

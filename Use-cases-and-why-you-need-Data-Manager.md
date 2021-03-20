@@ -2,7 +2,7 @@
 * [Data Manager Features](#data-manager-features)
     * [Data Catalog: a data marketplace](#data-catalog-a-data-marketplace)
     * [Data Application Catalog: a data application marketplace](#data-application-catalog-a-data-application-marketplace)
-    * [A Data Pipeline Engine with self-serviceable Web UI](#)
+    * [A Data Pipeline Engine with self-serviceable Web UI](#a-data-pipeline-engine-with-self-serviceable-web-ui)
 * [Glossary](#glossary)
 
 # Typical Lakehouse and Data Manager

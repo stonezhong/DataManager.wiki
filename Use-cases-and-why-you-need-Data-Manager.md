@@ -11,7 +11,7 @@
 
 # Data Manager Features
 ## Data Catalog
-Data Manager provides data catalog, which makes Data manager a place where data publisher can publish datasets, assets and data consumer can find datasets they are interested, and explore datasets and assets. Here are detailed featrues:
+Data Manager provides data catalog, which makes Data Manager a place where data publisher can publish datasets, assets and data consumer can find datasets they are interested, and explore datasets and assets. Here are detailed featrues:
 * For data publisher, it has a set of REST APIs that:
     * data publisher can publish dataset, set description, schema, sample data, schema description per column, primary key, uniqe key, foreign key.
     * dataset publisher can set constraints. (constraints helps others to understand the data)

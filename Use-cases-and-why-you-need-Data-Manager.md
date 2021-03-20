@@ -76,5 +76,5 @@ If you are bothered by any of the following problems, you should consider try Da
 # Glossary
 ## dataset
 ## asset
-## data consumer
 ## data publisher
+## data consumer

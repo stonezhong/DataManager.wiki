@@ -31,6 +31,8 @@ Data Manager provides data catalog, which makes Data Manager a marketplace that 
 ## Data Application Catalog: a data application marketplace
 Data Application is required to build Data Pipelines. There are some built-in Data Applications such as ExecuteSQL for pipelines just want to use Spark-SQL to do the data transformation, however, data engineers can publish Data Applications, these Data Applications can be used when building Data Pipelines.
 
+You datalake build with Data Manager is vendor agnostic. Since it uses spark-etl to build Data Application, so the way to build data application, deploy data application and run data application is the same cross different Apache Spark verdor, for example you can easily migrate your Lakehouse from Apache Spark from AWS EMR to Microsoft Azure HDInsight.
+
 ## A Data Pipeline Engine with self-serviceable Web UI
 With Data Manager, 
 * User can build Data Pipeline via Web UI

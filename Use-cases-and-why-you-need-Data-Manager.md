@@ -1,6 +1,7 @@
 * [Typical Lakehouse and Data Manager](#typical-lakehouse-and-data-manager)
 * [Data Manager Features](#data-manager-features)
     * [Data Catalog: a data marketplace](#data-catalog-a-data-marketplace)
+    * [Data Application Catalog: a data application marketplace](#)
 * [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
 * [Typical Data Lake Problems](#)
 * [Glossary](#glossary)
@@ -27,8 +28,8 @@ Data Manager provides data catalog, which makes Data Manager a marketplace that 
     * data consumer can view dataset schema and sample data. -- This also helps data consumer to understand data
     * data consumer can view dataset metadata, such as publisher, description, etc. So data consumer can contact data publisher for any questions.
 
-## Data Manager is a marketplace for Data Application
-Data Application is required to build Data Pipelines. There are some built-in Data Application such as ExecuteSQL, however, data engineers can publish Data Applications, these Data Applications can be used when building Data Pipelines.
+## Data Application Catalog: a data application marketplace
+Data Application is required to build Data Pipelines. There are some built-in Data Applications such as ExecuteSQL for pipelines just want to use Spark-SQL to do the data transformation, however, data engineers can publish Data Applications, these Data Applications can be used when building Data Pipelines.
 
 ## A Data Pipeline Engine with self-serviceable Web UI
 With Data Manager, 

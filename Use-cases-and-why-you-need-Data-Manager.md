@@ -2,8 +2,7 @@
 * [Data Manager Features](#data-manager-features)
     * [Data Catalog: a data marketplace](#data-catalog-a-data-marketplace)
     * [Data Application Catalog: a data application marketplace](#data-application-catalog-a-data-application-marketplace)
-* [Why you need to use Data Manager](#why-you-need-to-use-data-manager)
-* [Typical Data Lake Problems](#)
+    * [A Data Pipeline Engine with self-serviceable Web UI](#)
 * [Glossary](#glossary)
 
 # Typical Lakehouse and Data Manager

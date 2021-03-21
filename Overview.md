@@ -6,6 +6,7 @@
 * [Data Manager Architecture](#data-manager-architecture)
 * [Glossary](#glossary)
     * [Dataset](#dataset)
+    * [Asset](#asset)
 
 # Typical Lakehouse and Data Manager
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png" />

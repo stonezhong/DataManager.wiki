@@ -40,6 +40,9 @@ With Data Manager,
 * User can schedule data pipeline. Data Manager will run user defined Data Pipeline based on the user defined scheduling
 * Data pipeline can consume dataset, and produce assets and publish dataset and/or asset to the data catalog.
 
+# Data Manager Architecture
+<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/data-manager-overall.png" />
+
 # Glossary
 ## Dataset
 ## Asset

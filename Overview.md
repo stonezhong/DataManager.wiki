@@ -9,7 +9,7 @@
     * [Asset](#asset)
 
 # Typical Lakehouse and Data Manager
-<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png#1" />
+<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png#2" />
 
 
 # Data Manager Features

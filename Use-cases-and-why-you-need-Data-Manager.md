@@ -44,7 +44,7 @@ With Data Manager,
 # Data Manager Architecture
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/data-manager-overall.png#1" />
 
-Hightlights:
+Typical pipeline use case:
 * User create and deploy data application. Then go to Data Manager UI to publish the new Data Application.
 * User create Data Pipeline, then set scheduling information about the new pipeline, include start time, frequency.
 * In Data Manager, a "Data Pipeline Scheduler" (we call it DPS) daemon will pick up the pipeline once it is due.

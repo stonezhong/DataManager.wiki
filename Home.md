@@ -1,7 +1,7 @@
 # Welcome to the Data Manager wiki!
 
 * [Introduction](Data-Manager-Introduction)
-* [Use cases and why you need Data Manager](Use-cases-and-why-you-need-Data-Manager)
+* [Overview](Overview)
 * [User document](Document-one-page)
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
 * [Pipeline Execution Diagram](Pipeline-Execution-Diagram)

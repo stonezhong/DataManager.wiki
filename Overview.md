@@ -40,6 +40,7 @@ With Data Manager,
 * User can build Data Pipeline via Web UI
     * Most of time, users can use Spark-SQL to build data pipeline.
     * In rare cases, users can use Data Application to build data pipeline.
+    * Data Manager creates Airflow DAG that represents the Pipeline automatically.
 * User can schedule data pipeline. Data Manager will run user defined Data Pipeline based on the user defined scheduling
 * Data pipeline can consume dataset, and produce assets and publish dataset and/or asset to the data catalog.
 
@@ -58,13 +59,20 @@ Typical pipeline use case:
 
 # Glossary
 ## Dataset
-A dataset is a collection of assets of the same schema for the same purpose. For details, please see the [definition](https://github.com/stonezhong/DataManager/wiki/Document-one-page#dataset).
+Dataset is a collection of assets of the same schema for the same purpose. For details, please see the [definition](https://github.com/stonezhong/DataManager/wiki/Document-one-page#dataset).
 
 
 ## Asset
 Asset carries data and can be loaded as dataframe in Apache Spark. For details, please see the [definition](https://github.com/stonezhong/DataManager/wiki/Document-one-page#asset).
 
 ## Data Publisher
+Person who publish datasets and assets to the Data Manager.
+
 ## Data Consumer
+Person who need to read data from datasets.
+
 ## Data Application
+A platform agnostic Spark Application built with [spark-etl](https://github.com/stonezhong/spark_etl) package. Data Application can be used when building Data Pipeline
+
 ## Data Pipeline
+Represent a planned sequence of invocation of Data Applications with dependency specified. 

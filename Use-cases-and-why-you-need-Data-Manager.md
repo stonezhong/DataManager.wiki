@@ -42,7 +42,7 @@ With Data Manager,
 * Data pipeline can consume dataset, and produce assets and publish dataset and/or asset to the data catalog.
 
 # Data Manager Architecture
-<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/data-manager-overall.png#1" />
+<img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/data-manager-overall.png" />
 
 Hightlights:
 * User create and deploy data application. Then go to Data Manager UI to publish the new Data Application.

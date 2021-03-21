@@ -44,6 +44,16 @@ With Data Manager,
 # Data Manager Architecture
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/data-manager-overall.png" />
 
+Hightlights:
+* User create and deploy data application. Then go to Data Manager UI to publish the new Data Application.
+* User create Data Pipeline, then set scheduling information about the new pipeline, include start time, frequency.
+* In Data Manager, a "Data Pipeline Scheduler" (we call it DPS) daemon will pick up the pipeline once it is due.
+    * Since we allow user to specify "required asset" in Pipeline, so DPS won't trigger the pipeline if the required assets is not present.
+    * The pipeline execution is handled by Airflow, Data Manager automatically creates Airflow DAG on behalf on the user for all the pipeline.
+    * If the pipeline need to read asset, it will lookup the Data Catalog to find the physical location of the request asset and then load the asset into dataframe from there.
+    * A pipeline may produce asset. After it write the asset to storage, it can publish the asset's physical location back to the data catalog service.
+        * Once a dataset or asset is published, it becomes visible from all data consumers and other pipeline that requires the asset may be unblocked and gets kicked off by the DPS.
+
 # Glossary
 ## Dataset
 ## Asset

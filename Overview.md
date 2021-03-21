@@ -5,6 +5,7 @@
     * [A Data Pipeline Engine with self-serviceable Web UI](#a-data-pipeline-engine-with-self-serviceable-web-ui)
 * [Data Manager Architecture](#data-manager-architecture)
 * [Glossary](#glossary)
+    * [Dataset](#dataset)
 
 # Typical Lakehouse and Data Manager
 <img src="https://data-manager-docs.s3-us-west-2.amazonaws.com/wiki-diagrams/lakehouse.png" />

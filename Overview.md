@@ -58,11 +58,11 @@ Typical pipeline use case:
 
 # Glossary
 ## Dataset
-A dataset is a collection of assets of the same schema for the same purpose. For details, please see the [definition](https://github.com/stonezhong/DataManager/wiki/Document-one-page#dataset)
+A dataset is a collection of assets of the same schema for the same purpose. For details, please see the [definition](https://github.com/stonezhong/DataManager/wiki/Document-one-page#dataset).
 
 
 ## Asset
-An asset is a data object that can be loaded into dataframe in Apache Spark. For example, it can be a file in HDFS, or a object in AWS S3 buckets. It could be a parquet file, csv file, jsonl file, etc.
+Asset carries data and can be loaded as dataframe in Apache Spark. For details, please see the [definition](https://github.com/stonezhong/DataManager/wiki/Document-one-page#asset).
 
 ## Data Publisher
 ## Data Consumer

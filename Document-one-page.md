@@ -70,6 +70,8 @@ It is a string that refers to a dataset. It's format is name:major_version:minor
 <p>Asset belongs to dataset, and is uniquely identified by asset path within the dataset.</p>
 <p>Asset can have many revisions. Given an asset, only the highest revision can be active, while others are deleted. Revision starts at 0 </p>
 
+<p>An asset is a data object that can be loaded into dataframe in Apache Spark. For example, it can be a file in HDFS, or a object in AWS S3 buckets. It could be a parquet file, csv file, jsonl file, etc.</p>
+
 Asset attributes:
 <table>
 <tr>

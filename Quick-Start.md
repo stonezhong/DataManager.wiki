@@ -174,6 +174,7 @@ Now, let's create another pipeline to do some data transformation using SQL stat
             <li>set team to <code>trading</code></li>
             <li>set category to <code>daily-trading</code></li>
             <li>set type to <code>simple-flow</code></li>
+            <li>set "Required assets" to <code>tradings:1.0:1:/{{dt}}</code></li>
         </ul>
     </li>
     <li>In "Tasks" tab:

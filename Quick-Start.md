@@ -53,6 +53,7 @@ Now, let's create a pipeline to ingest the trading sample data.
             <li>set team to <code>trading</code></li>
             <li>set category to <code>daily-trading</code></li>
             <li>set type to <code>simple-flow</code></li>
+            <li>set "required assets" to `tradings:1.0:1:/{{dt}}`</li>
         </ul>
     </li>
     <li>In "Tasks" tab:

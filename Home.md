@@ -11,6 +11,7 @@
 # For Developers
 * [Setup Test Environment for Data Manager Server](Setup-Test-Environment-for-Data-Manager-Server)
 * [Setup Test Environment for dc-client](Setup-Test-Environment-for-dc-client)
+* [UI Test](ui-test)
 * [Data Application Specification](Data-Application-Specification)
 * Howtos
     * [How to setup Data Manager](How-to-setup-Data-Manager)

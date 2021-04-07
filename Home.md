@@ -6,6 +6,8 @@
 * [Data Pipeline Best Practices](Data-Pipeline-Best-Practices)
 * [Pipeline Execution Diagram](Pipeline-Execution-Diagram)
 * [Quick Start](Quick-Start)
+* [Data Lake Concepts](Data-Lake-Concepts)
+
 <br />
 
 # For Developers

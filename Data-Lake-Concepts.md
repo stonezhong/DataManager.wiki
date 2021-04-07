@@ -1,6 +1,7 @@
 # Index
 * [Staging Area](#staging-area)
 * [Dataset](#dataset)
+* [Asset](#asset)
 
 # Staging Area
 This is an area you copy external data into. Usually, you will convert external data into asset. Here are some considerations:
@@ -17,3 +18,14 @@ A dataset is a collection of assets that has the same purpose. For example, it c
 Dataset has major version and minor version, for the same major version and minor version, the schema is the same for all owned assets. And schema change between minor versions are backward compatible.
 
 Here is an example of dataset: name="employee_punch_fact", major_version="1.0", minor_version=1
+
+# Asset
+An asset is the basic unit that carries data, every asset belongs to a dataset. Asset is in a format that can be loaded into Apache Spark dataframe directly in a most efficiently way, for example, parquet format.
+
+Asset can be physically located in various different storage, for example, it could be in HDFS, or AWS S3 buckets or in a table in RDBMS.
+
+Asset is immutable for a given revision. However, change could happen in different revisions. This is common that a pipeline may generate a new revision for an asset if A) the pipeline has a bug result in bad asset and re-run has corrected the bug or B) the asset's upstream asset is updated which triggers the re-calculation of this asset.
+
+
+
+

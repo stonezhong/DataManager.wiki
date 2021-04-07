@@ -14,6 +14,6 @@ Challenges:
 # Dataset
 A dataset is a collection of assets that has the same purpose. For example, it could be "employee check in fact" for a company, that track all the employee check-in, check-out activities.
 
-Dataset has major version and minor version, for the same major version and minor version, the schema is the same. And schema change between minor versions are backward compatible.
+Dataset has major version and minor version, for the same major version and minor version, the schema is the same for all owned assets. And schema change between minor versions are backward compatible.
 
 Here is an example of dataset: name="employee_punch_fact", major_version="1.0", minor_version=1

@@ -1,5 +1,6 @@
 # Index
 * [Staging Area](#staging-area)
+* [Dataset](#dataset)
 
 # Staging Area
 This is an area you copy external data into. Usually, you will convert external data into asset. Here are some considerations:
@@ -10,3 +11,9 @@ This is an area you copy external data into. Usually, you will convert external 
 Challenges:
 * There might be cases the external data is changed while your staging area becomes stale. How to re-stage the data and update the asset downstream all the way to the reports is not easy. Also keep in mind, there should be a window, you only deal with raw data update with the window, for example, the window size should be reasonable, you likely not going to deal with raw data change happened a year ago.
 
+# Dataset
+A dataset is a collection of assets that has the same purpose. For example, it could be "employee check in fact" for a company, that track all the employee check-in, check-out activities.
+
+Dataset has major version and minor version, for the same major version and minor version, the schema is the same. And schema change between minor versions are backward compatible.
+
+Here is an example of dataset: name="employee_punch_fact", major_version="1.0", minor_version=1

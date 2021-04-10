@@ -15,7 +15,7 @@
 * [Setup Test Environment for dc-client](Setup-Test-Environment-for-dc-client)
 * [UI Test](ui-test)
 * [Data Application Specification](Data-Application-Specification)
-* [UI Development Guidance](#ui-development-guidance)
+* [UI Development Guidance](ui-development-guidance)
 * Howtos
     * [How to setup Data Manager](How-to-setup-Data-Manager)
     * [How to build and deploy data applications](How-to-build-and-deploy-data-applications)

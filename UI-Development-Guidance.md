@@ -1,5 +1,6 @@
 # Index
 * [Form Validation](#form-validation)
+* [Help](#help)
 
 # Form Validation
 * UI should validate client's data before submitting to server. (with the understanding that server does not trust client anyway)

@@ -1,4 +1,5 @@
 # Index
+* [Form Validation](#form-validation)
 
 # Form Validation
 * UI should validate client's data before submitting to server.

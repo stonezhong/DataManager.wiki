@@ -1,9 +1,28 @@
 # Indexes
+* Database(#database)
 * [Prepare](#prepare)
     * [Prepare dev machine](#prepare-dev-machine)
     * [Prepare target machine](#prepare-target-machine)
 * [Deploy Data Manager and Data Application to target](#deploy-data-manager-and-data-application-to-target)
 * [Build Data Applications](#build-data-applications)
+
+# Database
+* For dm web app:
+    * You must setup a database server
+    * You must create a database user
+    * You must create a database
+* For airflow:
+    * You must setup a database server
+    * You must create a database user
+    * You must create a database
+
+Here is an example:
+```
+CREATE SCHEMA `beta-dm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
+CREATE SCHEMA `beta-airflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
+```
+
+You need to make sure your mordor config `db.json` matches your settings
 
 # Prepare
 ## Prepare dev machine

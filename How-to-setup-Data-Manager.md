@@ -78,6 +78,7 @@ mordor -a stage -p dmapps -s beta --update-venv
 
 Create Web App Database
 ```
+CREATE SCHEMA `beta-dm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
 ```
 
 

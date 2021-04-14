@@ -1,5 +1,5 @@
 # Indexes
-* Database(#database)
+* [Database](#database)
 * [Prepare](#prepare)
     * [Prepare dev machine](#prepare-dev-machine)
     * [Prepare target machine](#prepare-target-machine)

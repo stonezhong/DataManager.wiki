@@ -76,12 +76,17 @@ mordor -a stage -p dm     -s beta --update-venv
 mordor -a stage -p dmapps -s beta --update-venv
 ```
 
-Initialize
+Create Web App Database
 ```
-mordor -a run -p dm -s test -cmd="-a setup-airflow"
-mordor -a run -p dm -s test -cmd="-a setup-dm"
+```
 
-# when you see "proxy? ", you can press enter if have direct INTERNET connection, or you can type a https proxy, e.g. http://www-proxy-hqdc.us.oracle.com:80
+
+Initialize Web App Database
+```
+eae dm
+python manage.py migrate
+python manage.py makemigrations main
+python manage.py migrate main
 ```
 
 # Start

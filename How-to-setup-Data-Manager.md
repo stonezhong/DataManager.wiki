@@ -76,11 +76,11 @@ mordor -a stage -p dm     -s beta --update-venv
 mordor -a stage -p dmapps -s beta --update-venv
 ```
 
-Create Web App Database
+Create Web App Database and airflow database
 ```
 CREATE SCHEMA `beta-dm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
+CREATE SCHEMA `beta-airflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
 ```
-
 
 Initialize Web App Database
 ```

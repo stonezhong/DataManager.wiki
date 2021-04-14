@@ -95,34 +95,10 @@ mordor -a stage -p dm     -s beta --update-venv
 mordor -a stage -p dmapps -s beta --update-venv
 ```
 
-Create Web App Database and airflow database
+Initialize airflow
 ```
-CREATE SCHEMA `beta-dm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
-CREATE SCHEMA `beta-airflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
-```
-
-Initialize Web App Database
-```
-eae dm
-python manage.py migrate
-python manage.py makemigrations main
-python manage.py migrate main
-```
-
-Create web app admin account
-```
-python manage.py createsuperuser --email stonezhong@hotmail.com --username stonezhong
-```
-
-Create airflow virtual environment
-```bash
-# put this in ~/.bashrc, and run it
-export AIRFLOW_HOME=$HOME/airflow/home
-
-mkdir -p $HOME/airflow/home
-mkdir -p $HOME/airflow/.venv
-mkdir -p $HOME/airflow/home/dags
-ln -s $ENV_HOME/apps/dm/current/airflow/daglib $AIRFLOW_HOME/dags/daglib
+# This will install airflow and initialize airflow
+mordor -a run -p dm -s beta -cmd="-a setup-airflow"
 ```
 
 # Start

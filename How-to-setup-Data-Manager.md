@@ -92,7 +92,7 @@ python manage.py migrate main
 
 Create web app admin account
 ```
-manage.py createsuperuser --email stonezhong@hotmail.com --username stonezhong
+python manage.py createsuperuser --email stonezhong@hotmail.com --username stonezhong
 ```
 
 # Start

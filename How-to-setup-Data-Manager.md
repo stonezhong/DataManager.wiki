@@ -65,17 +65,15 @@ yum install jdk1.8
 First, initialize target for mordor
 ```
 source ~/dm/.venv/bin/activate
-mordor -a init-host -o dmdemo2
+mordor -a init-host -o beta
 ```
 
 Build and deploy
 ```
 cd ~/dm/DataManager/server
-pysassc explorer/templates/css/main.scss explorer/static/css/main.css
-npm install # just need to do it once
-npm run build-prod
-mordor -a stage -p dm -s test --update-venv
-mordor -a stage -p dmapps -s test --update-venv
+DM_STAGE=beta ./build.sh
+mordor -a stage -p dm     -s beta --update-venv
+mordor -a stage -p dmapps -s beta --update-venv
 ```
 
 Initialize

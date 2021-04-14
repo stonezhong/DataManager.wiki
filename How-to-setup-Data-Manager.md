@@ -95,6 +95,17 @@ Create web app admin account
 python manage.py createsuperuser --email stonezhong@hotmail.com --username stonezhong
 ```
 
+Create airflow virtual environment
+```bash
+# put this in ~/.bashrc, and run it
+export AIRFLOW_HOME=$HOME/airflow/home
+
+mkdir -p $HOME/airflow/home
+mkdir -p $HOME/airflow/.venv
+mkdir -p $HOME/airflow/home/dags
+ln -s $ENV_HOME/apps/dm/current/airflow/daglib $AIRFLOW_HOME/dags/daglib
+```
+
 # Start
 ```bash
 # login to the target

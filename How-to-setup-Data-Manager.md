@@ -101,6 +101,12 @@ Initialize airflow
 mordor -a run -p dm -s beta -cmd="-a setup-airflow"
 ```
 
+Initialize dm
+```
+# This will initialize dm web app's database
+mordor -a run -p dm -s beta -cmd="-a setup-dm"
+```
+
 # Start
 ```bash
 # login to the target

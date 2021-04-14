@@ -90,6 +90,11 @@ python manage.py makemigrations main
 python manage.py migrate main
 ```
 
+Create web app admin account
+```
+manage.py createsuperuser --email stonezhong@hotmail.com --username stonezhong
+```
+
 # Start
 ```bash
 # login to the target

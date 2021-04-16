@@ -22,12 +22,21 @@ Here is an example:
 CREATE SCHEMA `beta-dm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
 CREATE SCHEMA `beta-airflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
 
+# create user and grant user permission
 CREATE USER 'airflow'@'localhost' IDENTIFIED BY 'XYZ';
 CREATE USER 'airflow'@'%'         IDENTIFIED BY 'XYZ';
 FLUSH PRIVILEGES;
 
 GRANT ALL ON `beta-airflow`.* TO 'airflow'@'localhost';
 GRANT ALL ON `beta-airflow`.* TO 'airflow'@'%';
+FLUSH PRIVILEGES;
+
+CREATE USER 'dm'@'localhost' IDENTIFIED BY 'XYZ';
+CREATE USER 'dm'@'%'         IDENTIFIED BY 'XYZ';
+FLUSH PRIVILEGES;
+
+GRANT ALL ON `prod_dm`.* TO 'dm'@'localhost';
+GRANT ALL ON `prod_dm`.* TO 'dm'@'%';
 FLUSH PRIVILEGES;
 ```
 

@@ -18,8 +18,17 @@
 
 Here is an example:
 ```
+# create database
 CREATE SCHEMA `beta-dm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
 CREATE SCHEMA `beta-airflow` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin
+
+CREATE USER 'airflow'@'localhost' IDENTIFIED BY 'XYZ';
+CREATE USER 'airflow'@'%'         IDENTIFIED BY 'XYZ';
+FLUSH PRIVILEGES;
+
+GRANT ALL ON `beta-airflow`.* TO 'airflow'@'localhost';
+GRANT ALL ON `beta-airflow`.* TO 'airflow'@'%';
+FLUSH PRIVILEGES;
 ```
 
 You need to make sure your mordor config `db.json` matches your settings

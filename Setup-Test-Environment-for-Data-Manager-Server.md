@@ -48,5 +48,5 @@ You can also get the code coverage data:
 ```
 python -m coverage run --source="." manage.py test
 # Then run command below to generate report
-coverage html
+python -m coverage html
 ```

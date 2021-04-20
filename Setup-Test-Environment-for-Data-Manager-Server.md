@@ -43,3 +43,8 @@ Ran 17 tests in 1.224s
 OK
 Destroying test database for alias 'default'...
 ```
+
+You can also get the code coverage data:
+```
+python -m coverage run --source="." manage.py test
+```

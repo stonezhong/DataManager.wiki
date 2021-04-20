@@ -21,6 +21,10 @@ mordor -a init-hosot -o trentor
 
 # deploy the code
 mordor -a stage -p dm -s test --update-venv
+
+# After you done with mordor stage, you can remove the link "current" and re-create it, do this, you do not need to stage every time you update the code!
+ln -s /home/stonezhong/dm/DataManager/server current
+
 ```
 
 # Run tests
